@@ -15,7 +15,7 @@ https://digital27-glitch.github.io/creative-digital-store/
   with sorting; the rest are "coming soon" pages)
 - `products/<slug>/index.html` — one page per product (gallery, price, buy button,
   what's included, related products)
-- `bundles/index.html` — both bundles
+- `bundles/index.html` — bundles coming soon (no bundles yet)
 - `about.html`, `contact.html`, `license.html`, `faq.html`, `search.html`
 - `products.json` — the single catalogue data file (products + categories)
 - `assets/` — product images; `assets/categories/` — 14 real category photos
@@ -31,14 +31,13 @@ https://digital27-glitch.github.io/creative-digital-store/
 
 ## Buying
 
-- Products with a Payhip embed key use the Payhip overlay button
-  (`payhip.js` + `payhip-buy-button`, `data-theme="none"`): the buyer checks out
-  in a window on this site, one product at a time.
-- Products without a key yet link to the Payhip store
-  (https://payhip.com/Otoukimt) until their keys are added.
-- Bundles check out on the Payhip store page (Payhip's embed button does not
-  support bundles). No multi-item cart exists — that is a Payhip limitation,
-  not a bug.
+- Every product uses the Payhip embed button
+  (`payhip.js` + `payhip-buy-button`, `data-theme="none"`, `data-product="KEY"`):
+  the buyer checks out in a window on this site, one product at a time.
+  (Note: in practice Payhip's script currently redirects the buyer to
+  payhip.com to pay — verified live, even on Payhip's own help page.
+  The checkout page itself is professional and delivery is automatic.)
+- No multi-item cart exists — that is a Payhip limitation, not a bug.
 
 ## Deploy to GitHub Pages
 

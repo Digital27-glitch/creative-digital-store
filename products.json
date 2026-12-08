@@ -6,26 +6,26 @@
     {
       "slug": "svg-cutting-files",
       "name": "SVG Cutting Files",
-      "status": "live",
+      "status": "soon",
       "desc": "Single-colour SVG cutting files for Cricut & Silhouette — vinyl, stickers, shirts, mugs and paper crafts.",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 7
+      "product_count": 0
     },
     {
       "slug": "colorful-prints",
       "name": "Colorful Prints",
-      "status": "live",
+      "status": "soon",
       "desc": "Full-colour Moroccan-inspired print art — high-resolution PNGs for walls, sublimation and gifts.",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 7
+      "product_count": 0
     },
     {
       "slug": "planners",
       "name": "Planners & Journals",
-      "status": "soon",
+      "status": "live",
       "desc": "Printable daily, weekly and monthly planners, journals, habit trackers and calendars — plan your days beautifully.",
       "image": "assets/categories/planners.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "templates",
@@ -46,10 +46,10 @@
     {
       "slug": "books",
       "name": "Books & eBooks",
-      "status": "soon",
-      "desc": "Ebooks and digital books. Our first book, Echo of the Mountain, is coming to this store soon.",
+      "status": "live",
+      "desc": "Ebooks and digital books. Our first book, Echo of the Mountain, is available now as an ebook.",
       "image": "assets/categories/books.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "stickers",
@@ -94,10 +94,10 @@
     {
       "slug": "social-media",
       "name": "Social Media Templates",
-      "status": "soon",
+      "status": "live",
       "desc": "Instagram and Facebook post, story and banner templates — ready to customize and post.",
       "image": "assets/categories/social-media.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "coloring-pages",
@@ -110,324 +110,101 @@
     {
       "slug": "spreadsheets",
       "name": "Spreadsheets & Budget Trackers",
-      "status": "soon",
+      "status": "live",
       "desc": "Budget trackers and spreadsheets for Excel and Google Sheets — take control of your money.",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 0
+      "product_count": 1
     }
   ],
   "products": [
     {
-      "slug": "moroccan-zellige-star",
-      "name": "Moroccan Zellige Star — SVG",
-      "category": "svg-cutting-files",
-      "category_label": "SVG Cutting Files",
-      "price": 3,
-      "image": "assets/moroccan-zellige-star.svg",
-      "file": "1 SVG file",
-      "payhip_key": "xrGHj",
-      "buy_type": "embed",
-      "description": "Eight-pointed zellige star tile motif. Single-colour line art for Cricut & Silhouette cutting, vinyl, stickers and cards.",
-      "included": [
-        "SVG file — moroccan-zellige-star.svg",
-        "Single-colour line art, transparent background",
-        "Works with Cricut, Silhouette and other cutting machines"
-      ],
-      "gallery": [
-        "assets/moroccan-zellige-star.svg",
-        "assets/preview-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "floral-mandala",
-      "name": "Floral Mandala — SVG",
-      "category": "svg-cutting-files",
-      "category_label": "SVG Cutting Files",
-      "price": 3,
-      "image": "assets/floral-mandala.svg",
-      "file": "1 SVG file",
-      "payhip_key": "ZA18w",
-      "buy_type": "embed",
-      "description": "Symmetrical floral mandala line art. Perfect for t-shirts, mugs, decals, wall art and paper crafts.",
-      "included": [
-        "SVG file — floral-mandala.svg",
-        "Single-colour line art, transparent background",
-        "Works with Cricut, Silhouette and other cutting machines"
-      ],
-      "gallery": [
-        "assets/floral-mandala.svg",
-        "assets/preview-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "eucalyptus-branch",
-      "name": "Eucalyptus Branch — SVG",
-      "category": "svg-cutting-files",
-      "category_label": "SVG Cutting Files",
-      "price": 3,
-      "image": "assets/botanical-eucalyptus.svg",
-      "file": "1 SVG file",
-      "payhip_key": "5ekOh",
-      "buy_type": "embed",
-      "description": "Delicate eucalyptus branch line art. A botanical favourite for invitations, labels and home decor.",
-      "included": [
-        "SVG file — botanical-eucalyptus.svg",
-        "Single-colour line art, transparent background",
-        "Works with Cricut, Silhouette and other cutting machines"
-      ],
-      "gallery": [
-        "assets/botanical-eucalyptus.svg",
-        "assets/preview-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "crescent-moon-stars",
-      "name": "Crescent Moon & Stars — SVG",
-      "category": "svg-cutting-files",
-      "category_label": "SVG Cutting Files",
-      "price": 3,
-      "image": "assets/crescent-moon-stars.svg",
-      "file": "1 SVG file",
-      "payhip_key": "1W4IG",
-      "buy_type": "embed",
-      "description": "Celestial crescent moon with stars. Ideal for nursery decor, Ramadan crafts, mugs and apparel.",
-      "included": [
-        "SVG file — crescent-moon-stars.svg",
-        "Single-colour line art, transparent background",
-        "Works with Cricut, Silhouette and other cutting machines"
-      ],
-      "gallery": [
-        "assets/crescent-moon-stars.svg",
-        "assets/preview-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "boho-rainbow-sun",
-      "name": "Boho Rainbow & Sun — SVG",
-      "category": "svg-cutting-files",
-      "category_label": "SVG Cutting Files",
-      "price": 3,
-      "image": "assets/boho-rainbow.svg",
-      "file": "1 SVG file",
-      "payhip_key": "GPXsx",
-      "buy_type": "embed",
-      "description": "Boho rainbow with a rising sun. Warm and minimal — great for kids' rooms, shirts and stickers.",
-      "included": [
-        "SVG file — boho-rainbow.svg",
-        "Single-colour line art, transparent background",
-        "Works with Cricut, Silhouette and other cutting machines"
-      ],
-      "gallery": [
-        "assets/boho-rainbow.svg",
-        "assets/preview-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "moroccan-arch-frame",
-      "name": "Moroccan Arch Frame — SVG",
-      "category": "svg-cutting-files",
-      "category_label": "SVG Cutting Files",
-      "price": 3,
-      "image": "assets/moroccan-arch-frame.svg",
-      "file": "1 SVG file",
-      "payhip_key": "tVdGY",
-      "buy_type": "embed",
-      "description": "Moroccan horseshoe arch frame with a geometric border. Beautiful for signs, prints and invitations.",
-      "included": [
-        "SVG file — moroccan-arch-frame.svg",
-        "Single-colour line art, transparent background",
-        "Works with Cricut, Silhouette and other cutting machines"
-      ],
-      "gallery": [
-        "assets/moroccan-arch-frame.svg",
-        "assets/preview-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "colorful-zellige-pattern",
-      "name": "Colorful Zellige Pattern — PNG",
-      "category": "colorful-prints",
-      "category_label": "Colorful Prints",
-      "price": 3,
-      "image": "assets/colorful-zellige-pattern.png",
-      "file": "1 PNG file (1600 x 1600 px)",
-      "payhip_key": null,
-      "buy_type": "payhip",
-      "description": "Vibrant zellige eight-pointed stars in turquoise, cobalt blue, saffron and terracotta. High-resolution print art.",
-      "included": [
-        "High-resolution PNG — 1600 x 1600 px",
-        "Ready for printing, sublimation and digital use",
-        "Instant download after payment"
-      ],
-      "gallery": [
-        "assets/colorful-zellige-pattern.png",
-        "assets/preview2-colorful-1820x1214.png",
-        "assets/preview3-usage-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "marrakech-door",
-      "name": "Marrakech Door — PNG",
-      "category": "colorful-prints",
-      "category_label": "Colorful Prints",
-      "price": 3,
-      "image": "assets/marrakech-door.png",
-      "file": "1 PNG file (1600 x 1600 px)",
-      "payhip_key": null,
-      "buy_type": "payhip",
-      "description": "Ornate arched doorway with teal zellige tilework and carved plaster. A statement piece for any wall.",
-      "included": [
-        "High-resolution PNG — 1600 x 1600 px",
-        "Ready for printing, sublimation and digital use",
-        "Instant download after payment"
-      ],
-      "gallery": [
-        "assets/marrakech-door.png",
-        "assets/preview2-colorful-1820x1214.png",
-        "assets/preview3-usage-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "atlas-mountains-sunset",
-      "name": "Atlas Mountains at Sunset — PNG",
-      "category": "colorful-prints",
-      "category_label": "Colorful Prints",
-      "price": 3,
-      "image": "assets/atlas-mountains-sunset.png",
-      "file": "1 PNG file (1600 x 1600 px)",
-      "payhip_key": null,
-      "buy_type": "payhip",
-      "description": "The Atlas Mountains under a purple, orange and pink sunset sky. Calm, dramatic and full of colour.",
-      "included": [
-        "High-resolution PNG — 1600 x 1600 px",
-        "Ready for printing, sublimation and digital use",
-        "Instant download after payment"
-      ],
-      "gallery": [
-        "assets/atlas-mountains-sunset.png",
-        "assets/preview2-colorful-1820x1214.png",
-        "assets/preview3-usage-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "moroccan-lanterns",
-      "name": "Moroccan Lanterns — PNG",
-      "category": "colorful-prints",
-      "category_label": "Colorful Prints",
-      "price": 3,
-      "image": "assets/moroccan-lanterns.png",
-      "file": "1 PNG file (1600 x 1600 px)",
-      "payhip_key": null,
-      "buy_type": "payhip",
-      "description": "Glowing colourful lanterns with intricate metalwork on deep teal. Warm light for any room.",
-      "included": [
-        "High-resolution PNG — 1600 x 1600 px",
-        "Ready for printing, sublimation and digital use",
-        "Instant download after payment"
-      ],
-      "gallery": [
-        "assets/moroccan-lanterns.png",
-        "assets/preview2-colorful-1820x1214.png",
-        "assets/preview3-usage-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "moroccan-mosaic",
-      "name": "Moroccan Mosaic — PNG",
-      "category": "colorful-prints",
-      "category_label": "Colorful Prints",
-      "price": 3,
-      "image": "assets/moroccan-mosaic.png",
-      "file": "1 PNG file (1600 x 1600 px)",
-      "payhip_key": null,
-      "buy_type": "payhip",
-      "description": "Moroccan mosaic tilework in blue, green, yellow and white. A bold pattern for prints and sublimation.",
-      "included": [
-        "High-resolution PNG — 1600 x 1600 px",
-        "Ready for printing, sublimation and digital use",
-        "Instant download after payment"
-      ],
-      "gallery": [
-        "assets/moroccan-mosaic.png",
-        "assets/preview2-colorful-1820x1214.png",
-        "assets/preview3-usage-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "desert-caravan-sunset",
-      "name": "Desert Caravan at Sunset — PNG",
-      "category": "colorful-prints",
-      "category_label": "Colorful Prints",
-      "price": 3,
-      "image": "assets/desert-caravan.png",
-      "file": "1 PNG file (1600 x 1600 px)",
-      "payhip_key": null,
-      "buy_type": "payhip",
-      "description": "A camel caravan crossing golden dunes at golden hour. A journey captured in warm desert light.",
-      "included": [
-        "High-resolution PNG — 1600 x 1600 px",
-        "Ready for printing, sublimation and digital use",
-        "Instant download after payment"
-      ],
-      "gallery": [
-        "assets/desert-caravan.png",
-        "assets/preview2-colorful-1820x1214.png",
-        "assets/preview3-usage-1820x1214.png"
-      ],
-      "badge": null
-    },
-    {
-      "slug": "complete-svg-bundle",
-      "name": "Complete SVG Bundle — All 6 Cutting Files",
-      "category": "bundles",
-      "category_label": "Bundles",
+      "slug": "adhd-planner-2027",
+      "name": "ADHD-Friendly Digital Planner 2027",
+      "category": "planners",
+      "category_label": "Planners & Journals",
       "price": 9,
-      "image": "assets/bundle-svg-preview.png",
-      "file": "ZIP with 6 SVG files",
-      "payhip_key": "89TBu",
+      "image": "assets/adhd-planner-2027-cover.png",
+      "file": "ZIP with 100-page PDF + 300 sticker PNGs + 5 covers",
+      "payhip_key": "U8CB3",
       "buy_type": "embed",
-      "description": "All 6 Moroccan-inspired SVG cutting files in one ZIP — zellige star, mandala, eucalyptus, crescent & stars, boho rainbow and arch frame. Save 50% vs buying separately.",
+      "description": "100-page hyperlinked digital planner for 2027 for GoodNotes and Notability. Daily, weekly, monthly and yearly views, habit tracker, budget tracker, meal planner, goal pages, plus 300 digital stickers and 5 covers.",
       "included": [
-        "All 6 SVG cutting files in one ZIP",
-        "Single-colour line art, transparent backgrounds",
-        "Works with Cricut, Silhouette and other cutting machines"
+        "100-page hyperlinked PDF for GoodNotes & Notability",
+        "Daily, weekly, monthly and yearly views for 2027",
+        "Habit tracker, budget tracker, meal planner and goal pages",
+        "300 digital sticker PNGs + 5 cover designs"
       ],
       "gallery": [
-        "assets/bundle-svg-preview.png"
+        "assets/adhd-planner-2027-cover.png"
       ],
-      "badge": "Best value — save $9"
+      "badge": null
     },
     {
-      "slug": "complete-colorful-prints-bundle",
-      "name": "Complete Colorful Prints Bundle — All 6 PNGs",
-      "category": "bundles",
-      "category_label": "Bundles",
-      "price": 12,
-      "image": "assets/bundle-prints-preview.png",
-      "file": "ZIP with 6 PNG files",
-      "payhip_key": null,
-      "buy_type": "payhip",
-      "description": "All 6 full-colour Moroccan print designs in one ZIP — zellige pattern, Marrakech door, Atlas sunset, lanterns, mosaic and desert caravan. Save 50% vs buying separately.",
+      "slug": "money-planner-2027",
+      "name": "Complete Money Planner Spreadsheet 2027",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 9,
+      "image": "assets/money-planner-2027-cover.png",
+      "file": "ZIP with spreadsheet + quick-start guide",
+      "payhip_key": "fNKDk",
+      "buy_type": "embed",
+      "description": "Complete money planner spreadsheet for 2027 with 12 tabs: monthly dashboard, annual budget, bill tracker, debt snowball payoff, savings goals, paycheck planner, subscriptions tracker, net worth and more. Works in Excel and Google Sheets. Includes a quick-start guide.",
       "included": [
-        "All 6 full-colour print designs in one ZIP",
-        "High-resolution PNGs — 1600 x 1600 px each",
-        "Ready for printing, sublimation and digital use"
+        "Excel spreadsheet (.xlsx) with 12 tabs",
+        "Monthly dashboard, annual budget, bill tracker, debt snowball payoff, savings goals and more",
+        "Works in Excel and Google Sheets",
+        "3-page quick-start guide (PDF)"
       ],
       "gallery": [
-        "assets/bundle-prints-preview.png"
+        "assets/money-planner-2027-cover.png"
       ],
-      "badge": "Best value — save $6"
+      "badge": null
+    },
+    {
+      "slug": "instagram-kit-coaches",
+      "name": "Instagram Content Kit for Coaches & Creators — 60 Templates",
+      "category": "social-media",
+      "category_label": "Social Media Templates",
+      "price": 12,
+      "image": "assets/instagram-kit-coaches-cover.png",
+      "file": "ZIP with 80 PNGs + editable PPTX + usage guide",
+      "payhip_key": "7BQAw",
+      "buy_type": "embed",
+      "description": "60 Instagram templates for coaches and creators: 30 feed posts, 20 stories, 10 carousels. High-resolution PNG files plus an editable PowerPoint source (80 slides) and a usage guide.",
+      "included": [
+        "60 templates: 30 feed posts, 20 stories, 10 carousels (3 slides each)",
+        "High-resolution PNG files (1080 x 1350 / 1080 x 1920)",
+        "Editable PowerPoint source — 80 slides",
+        "4-page usage guide (PDF)"
+      ],
+      "gallery": [
+        "assets/instagram-kit-coaches-cover.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "echo-of-the-mountain",
+      "name": "Echo of the Mountain",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 6.49,
+      "image": "assets/echo-of-the-mountain-cover.png",
+      "file": "EPUB ebook file",
+      "payhip_key": "IPKbH",
+      "buy_type": "embed",
+      "description": "When Emily and Yousef's marriage begins to fracture under the weight of two careers, two cultures, and the question of children, they agree on one last chance: a journey to Yousef's remote village in Morocco's Atlas Mountains, the place that shaped him and that Emily has never truly understood. But the mountains have other plans. A sudden storm strands them far from the road, and they find shelter with a mountain family whose warmth, faith, and traditions challenge everything Emily believed about freedom, love, and family. Through the eyes of a shepherd boy named Ali and the quiet wisdom of his mother, Khadija, Emily begins to see her husband — and herself — in a new light. Echo of the Mountain is a tender, sweeping story of a marriage tested by distance and difference, and of the unexpected grace that can be found in a stranger's home. A contemporary romance and cross-cultural family saga about belonging, forgiveness, and the long road back to each other — from the Atlas Mountains to Marrakech.",
+      "included": [
+        "EPUB ebook — Echo of the Mountain, by Rachid Sayagh",
+        "Contemporary romance / cross-cultural family saga",
+        "ISBN 978-1-326-15240-6",
+        "Declared accessible (WCAG 2.0 Level AA)",
+        "Instant download after payment"
+      ],
+      "gallery": [
+        "assets/echo-of-the-mountain-cover.png"
+      ],
+      "badge": null
     }
   ]
 }

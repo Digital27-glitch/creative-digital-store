@@ -3,216 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Creative Digital — Digital Downloads: SVGs, Prints, Planners, Templates &amp; More</title>
+  <title>Creative Digital — Digital Downloads: SVGs, Prints, Planners, Templates & More</title>
   <meta name="description" content="Creative Digital is a general digital-products store: SVG cutting files, colorful print art, planners, templates, CVs, books, stickers, PNG images and more. Pay securely and download instantly.">
   <link rel="stylesheet" href="styles.css">
+  <script src="https://payhip.com/payhip.js"></script>
+
+<script>
+  function loadCatalogue(cb) {
+    fetch("__PREFIX__products.json").then(function (r) { return r.json(); })
+      .then(function (data) { cb(data.products || []); })
+      .catch(function () { cb([]); });
+  }
+  function matchProducts(list, q) {
+    q = q.trim().toLowerCase();
+    if (q.length < 2) return [];
+    return list.filter(function (p) {
+      return (p.name + " " + p.category_label + " " + p.description)
+        .toLowerCase().indexOf(q) !== -1;
+    });
+  }
+</script>
 </head>
 <body>
-
-<header>
-  <div class="header-inner">
-    <a class="logo" href="#">Creative <span>Digital</span></a>
-    <nav id="main-nav" aria-label="Main navigation">
-      <a href="#categories">Categories</a>
-      <a href="#products">Products</a>
-      <a href="#how">How it works</a>
-    </nav>
-    <div class="header-actions">
-      <a class="nav-cta" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener"><span class="cta-full">Visit our Payhip store</span><span class="cta-short">Payhip store</span></a>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-</header>
-
-<!-- Hero -->
-<section class="hero">
-  <h1>Digital products, ready to download.</h1>
-  <p>SVG cutting files, colorful print art, planners, templates, CVs, books, stickers, PNG images — and more on the way. Pay once, download instantly, use forever.</p>
-  <a class="btn" href="#products">Shop featured products ↓</a>
-  <div class="hero-note">Secure checkout with PayPal &amp; cards &nbsp;•&nbsp; Instant delivery &nbsp;•&nbsp; New categories added regularly</div>
-</section>
-
-<!-- Categories -->
-<section id="categories">
-  <div class="container">
-    <h2>Browse by category</h2>
-    <p class="section-sub">Two collections are live today. The rest are on the way — check back soon.</p>
-    <div class="cat-grid" id="category-grid"><!-- rendered by script --></div>
-  </div>
-</section>
-
-<!-- Products -->
-<section id="products" style="padding-top: 0;">
-  <div class="container">
-    <h2>Featured products</h2>
-    <p class="section-sub">Every design below is an original digital download. Click a product to buy it securely — your file is delivered instantly after payment.</p>
-
-    <div class="filters" id="filters">
-      <button class="filter-btn active" data-filter="all">All products</button>
-      <button class="filter-btn" data-filter="svg">SVG Cutting Files</button>
-      <button class="filter-btn" data-filter="prints">Colorful Prints</button>
-      <button class="filter-btn" data-filter="bundles">Bundles — best value</button>
-    </div>
-
-    <div class="product-grid" id="product-grid"><!-- rendered by script --></div>
-  </div>
-</section>
-
-<!-- How it works -->
-<section class="how" id="how">
-  <div class="container">
-    <h2 style="text-align:center;">How it works</h2>
-    <p class="section-sub" style="text-align:center; margin-left:auto; margin-right:auto;">Three simple steps — no account, no waiting, no shipping.</p>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">1</div>
-        <h3>Choose a design</h3>
-        <p>Pick a single design or a money-saving bundle from the collections above.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">2</div>
-        <h3>Pay securely</h3>
-        <p>Checkout is handled by Payhip and PayPal — pay with PayPal or any major card.</p>
-      </div>
-      <div class="step">
-        <div class="step-num">3</div>
-        <h3>Download instantly</h3>
-        <p>Your files are delivered right after payment. Download, print, cut, create.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Trust strip -->
-<div class="trust">
-  <span><strong>✓</strong> Instant download</span>
-  <span><strong>✓</strong> Secure PayPal checkout</span>
-  <span><strong>✓</strong> Personal &amp; commercial licences available</span>
-  <span><strong>✓</strong> Original artwork</span>
-</div>
-
-<!-- Footer -->
-<footer>
-  <div class="container">
-    <div>
-      <h4>Creative Digital</h4>
-      <p style="margin:0; max-width:320px;">A general digital-products store: designs, planners, templates, CVs, books, stickers, PNG images and more.</p>
-    </div>
-    <div>
-      <h4>Categories</h4>
-      <ul>
-        <li>SVG Cutting Files</li>
-        <li>Colorful Prints</li>
-        <li>Planners — coming soon</li>
-        <li>Templates — coming soon</li>
-        <li>CV &amp; Resume — coming soon</li>
-        <li>Books — coming soon</li>
-        <li>Stickers — coming soon</li>
-        <li>PNG Images — coming soon</li>
-      </ul>
-    </div>
-    <div>
-      <h4>Shop</h4>
-      <ul>
-        <li><a href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Our Payhip store</a></li>
-        <li><a href="#products">Featured products</a></li>
-        <li><a href="#how">How it works</a></li>
-      </ul>
-    </div>
-    <p class="footer-note">© 2026 Creative Digital. All designs are original digital downloads for personal and commercial craft use — please do not resell or redistribute the files themselves. Prices in USD.</p>
-  </div>
-</footer>
-
-<script src="products.js"></script>
+<header><div class="header-inner"><a class="logo" href="index.html">Creative <span>Digital</span></a><nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="categories/">Categories</a><a href="bundles/">Bundles</a><a href="about.html">About</a><a href="faq.html">FAQ</a></nav><div class="header-actions"><a class="nav-cta" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener"><span class="cta-full">Visit our Payhip store</span><span class="cta-short">Payhip store</span></a><button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button></div></div></header>
+<main>
+<section class="hero"><h1>Digital products, ready to download.</h1><p>SVG cutting files, colorful print art, planners, templates, CVs, books, stickers, PNG images — and more on the way. Pay once, download instantly, use forever.</p><form class="search-box" action="search.html" method="get" role="search"><input type="search" id="home-search" name="q" placeholder="Search designs, prints, bundles…" aria-label="Search products" autocomplete="off"><button class="btn" type="submit">Search</button></form><div id="search-results" class="search-results"></div><div class="hero-note">Secure checkout with PayPal &amp; cards &nbsp;•&nbsp; Instant delivery &nbsp;•&nbsp; New categories added regularly</div></section><div class="trust"><span>Instant download</span><span>Secure PayPal checkout</span><span>Personal &amp; commercial licences available</span><span>Original artwork</span></div><section><div class="container"><h2>Browse by category</h2><p class="section-sub">Two collections are live today. The rest are on the way — check back soon.</p><div class="cat-grid"><a class="cat-card" href="categories/svg-cutting-files/"><img class="cat-photo" src="assets/categories/svg-cutting-files.jpg" alt="SVG Cutting Files" loading="lazy"><div class="cat-body"><h3>SVG Cutting Files</h3><p>Single-colour SVG cutting files for Cricut & Silhouette — vinyl, stickers, shirts, mugs and paper crafts.</p><span class="cat-tag tag-live">7 products</span></div></a><a class="cat-card" href="categories/colorful-prints/"><img class="cat-photo" src="assets/categories/colorful-prints.jpg" alt="Colorful Prints" loading="lazy"><div class="cat-body"><h3>Colorful Prints</h3><p>Full-colour Moroccan-inspired print art — high-resolution PNGs for walls, sublimation and gifts.</p><span class="cat-tag tag-live">7 products</span></div></a><a class="cat-card" href="categories/planners/"><img class="cat-photo" src="assets/categories/planners.jpg" alt="Planners & Journals" loading="lazy"><div class="cat-body"><h3>Planners & Journals</h3><p>Printable daily, weekly and monthly planners, journals, habit trackers and calendars — plan your days beautifully.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/templates/"><img class="cat-photo" src="assets/categories/templates.jpg" alt="Templates" loading="lazy"><div class="cat-body"><h3>Templates</h3><p>Ready-made templates for business, school and home — flyers, presentations, invoices, checklists and more.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/cv-resume/"><img class="cat-photo" src="assets/categories/cv-resume.jpg" alt="CV & Resume Templates" loading="lazy"><div class="cat-body"><h3>CV & Resume Templates</h3><p>Professional CV and resume templates that get noticed — clean, modern layouts, easy to edit.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/books/"><img class="cat-photo" src="assets/categories/books.jpg" alt="Books & eBooks" loading="lazy"><div class="cat-body"><h3>Books & eBooks</h3><p>Ebooks and digital books. Our first book, Echo of the Mountain, is coming to this store soon.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/stickers/"><img class="cat-photo" src="assets/categories/stickers.jpg" alt="Stickers" loading="lazy"><div class="cat-body"><h3>Stickers</h3><p>Printable sticker packs and sheets for planners, laptops, bottles, notebooks and gifts.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/png-clip-art/"><img class="cat-photo" src="assets/categories/png-clip-art.jpg" alt="PNG Images & Clip Art" loading="lazy"><div class="cat-body"><h3>PNG Images & Clip Art</h3><p>Transparent PNG clip art and illustrations for crafts, cards, invitations and digital design.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/fonts/"><img class="cat-photo" src="assets/categories/fonts.jpg" alt="Fonts" loading="lazy"><div class="cat-body"><h3>Fonts</h3><p>Hand-picked display, script and decorative fonts for crafts, branding and invitations.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/patterns/"><img class="cat-photo" src="assets/categories/patterns.jpg" alt="Patterns & Backgrounds" loading="lazy"><div class="cat-body"><h3>Patterns & Backgrounds</h3><p>Seamless patterns and backgrounds for print, fabric, wrapping paper and digital design.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/mockups/"><img class="cat-photo" src="assets/categories/mockups.jpg" alt="Mockups" loading="lazy"><div class="cat-body"><h3>Mockups</h3><p>Realistic product, apparel and device mockups to present your designs like a professional.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/social-media/"><img class="cat-photo" src="assets/categories/social-media.jpg" alt="Social Media Templates" loading="lazy"><div class="cat-body"><h3>Social Media Templates</h3><p>Instagram and Facebook post, story and banner templates — ready to customize and post.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/coloring-pages/"><img class="cat-photo" src="assets/categories/coloring-pages.jpg" alt="Coloring Pages" loading="lazy"><div class="cat-body"><h3>Coloring Pages</h3><p>Printable coloring pages for kids and adults — mandalas, animals, flowers and more.</p><span class="cat-tag tag-soon">Coming soon</span></div></a><a class="cat-card" href="categories/spreadsheets/"><img class="cat-photo" src="assets/categories/spreadsheets.jpg" alt="Spreadsheets & Budget Trackers" loading="lazy"><div class="cat-body"><h3>Spreadsheets & Budget Trackers</h3><p>Budget trackers and spreadsheets for Excel and Google Sheets — take control of your money.</p><span class="cat-tag tag-soon">Coming soon</span></div></a></div></div></section><section id="products" style="padding-top: 0;"><div class="container"><h2>Featured products</h2><p class="section-sub">Every design below is an original digital download. Click a product to see it in detail — your file is delivered instantly after payment.</p><div class="product-grid"><article class="product-card"><a href="products/moroccan-zellige-star/"><img class="product-img svg-img" src="assets/moroccan-zellige-star.svg" alt="Moroccan Zellige Star — SVG" loading="lazy"></a><div class="product-body"><div class="product-cat">SVG Cutting Files</div><h3><a href="products/moroccan-zellige-star/">Moroccan Zellige Star — SVG</a></h3><p>Eight-pointed zellige star tile motif. Single-colour line art for Cricut & Silhouette cutting, vinyl, stickers and cards.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a href="https://payhip.com/b/xrGHj" class="payhip-buy-button" data-theme="none">Buy Now — $3</a></div></article><article class="product-card"><a href="products/floral-mandala/"><img class="product-img svg-img" src="assets/floral-mandala.svg" alt="Floral Mandala — SVG" loading="lazy"></a><div class="product-body"><div class="product-cat">SVG Cutting Files</div><h3><a href="products/floral-mandala/">Floral Mandala — SVG</a></h3><p>Symmetrical floral mandala line art. Perfect for t-shirts, mugs, decals, wall art and paper crafts.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a href="https://payhip.com/b/ZA18w" class="payhip-buy-button" data-theme="none">Buy Now — $3</a></div></article><article class="product-card"><a href="products/eucalyptus-branch/"><img class="product-img svg-img" src="assets/botanical-eucalyptus.svg" alt="Eucalyptus Branch — SVG" loading="lazy"></a><div class="product-body"><div class="product-cat">SVG Cutting Files</div><h3><a href="products/eucalyptus-branch/">Eucalyptus Branch — SVG</a></h3><p>Delicate eucalyptus branch line art. A botanical favourite for invitations, labels and home decor.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a href="https://payhip.com/b/5ekOh" class="payhip-buy-button" data-theme="none">Buy Now — $3</a></div></article><article class="product-card"><a href="products/crescent-moon-stars/"><img class="product-img svg-img" src="assets/crescent-moon-stars.svg" alt="Crescent Moon & Stars — SVG" loading="lazy"></a><div class="product-body"><div class="product-cat">SVG Cutting Files</div><h3><a href="products/crescent-moon-stars/">Crescent Moon & Stars — SVG</a></h3><p>Celestial crescent moon with stars. Ideal for nursery decor, Ramadan crafts, mugs and apparel.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a href="https://payhip.com/b/1W4IG" class="payhip-buy-button" data-theme="none">Buy Now — $3</a></div></article><article class="product-card"><a href="products/boho-rainbow-sun/"><img class="product-img svg-img" src="assets/boho-rainbow.svg" alt="Boho Rainbow & Sun — SVG" loading="lazy"></a><div class="product-body"><div class="product-cat">SVG Cutting Files</div><h3><a href="products/boho-rainbow-sun/">Boho Rainbow & Sun — SVG</a></h3><p>Boho rainbow with a rising sun. Warm and minimal — great for kids' rooms, shirts and stickers.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a href="https://payhip.com/b/GPXsx" class="payhip-buy-button" data-theme="none">Buy Now — $3</a></div></article><article class="product-card"><a href="products/moroccan-arch-frame/"><img class="product-img svg-img" src="assets/moroccan-arch-frame.svg" alt="Moroccan Arch Frame — SVG" loading="lazy"></a><div class="product-body"><div class="product-cat">SVG Cutting Files</div><h3><a href="products/moroccan-arch-frame/">Moroccan Arch Frame — SVG</a></h3><p>Moroccan horseshoe arch frame with a geometric border. Beautiful for signs, prints and invitations.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a href="https://payhip.com/b/tVdGY" class="payhip-buy-button" data-theme="none">Buy Now — $3</a></div></article><article class="product-card"><a href="products/colorful-zellige-pattern/"><img class="product-img" src="assets/colorful-zellige-pattern.png" alt="Colorful Zellige Pattern — PNG" loading="lazy"></a><div class="product-body"><div class="product-cat">Colorful Prints</div><h3><a href="products/colorful-zellige-pattern/">Colorful Zellige Pattern — PNG</a></h3><p>Vibrant zellige eight-pointed stars in turquoise, cobalt blue, saffron and terracotta. High-resolution print art.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a class="btn btn-buy" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Buy on Payhip — $3</a></div></article><article class="product-card"><a href="products/marrakech-door/"><img class="product-img" src="assets/marrakech-door.png" alt="Marrakech Door — PNG" loading="lazy"></a><div class="product-body"><div class="product-cat">Colorful Prints</div><h3><a href="products/marrakech-door/">Marrakech Door — PNG</a></h3><p>Ornate arched doorway with teal zellige tilework and carved plaster. A statement piece for any wall.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a class="btn btn-buy" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Buy on Payhip — $3</a></div></article><article class="product-card"><a href="products/atlas-mountains-sunset/"><img class="product-img" src="assets/atlas-mountains-sunset.png" alt="Atlas Mountains at Sunset — PNG" loading="lazy"></a><div class="product-body"><div class="product-cat">Colorful Prints</div><h3><a href="products/atlas-mountains-sunset/">Atlas Mountains at Sunset — PNG</a></h3><p>The Atlas Mountains under a purple, orange and pink sunset sky. Calm, dramatic and full of colour.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a class="btn btn-buy" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Buy on Payhip — $3</a></div></article><article class="product-card"><a href="products/moroccan-lanterns/"><img class="product-img" src="assets/moroccan-lanterns.png" alt="Moroccan Lanterns — PNG" loading="lazy"></a><div class="product-body"><div class="product-cat">Colorful Prints</div><h3><a href="products/moroccan-lanterns/">Moroccan Lanterns — PNG</a></h3><p>Glowing colourful lanterns with intricate metalwork on deep teal. Warm light for any room.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a class="btn btn-buy" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Buy on Payhip — $3</a></div></article><article class="product-card"><a href="products/moroccan-mosaic/"><img class="product-img" src="assets/moroccan-mosaic.png" alt="Moroccan Mosaic — PNG" loading="lazy"></a><div class="product-body"><div class="product-cat">Colorful Prints</div><h3><a href="products/moroccan-mosaic/">Moroccan Mosaic — PNG</a></h3><p>Moroccan mosaic tilework in blue, green, yellow and white. A bold pattern for prints and sublimation.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a class="btn btn-buy" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Buy on Payhip — $3</a></div></article><article class="product-card"><a href="products/desert-caravan-sunset/"><img class="product-img" src="assets/desert-caravan.png" alt="Desert Caravan at Sunset — PNG" loading="lazy"></a><div class="product-body"><div class="product-cat">Colorful Prints</div><h3><a href="products/desert-caravan-sunset/">Desert Caravan at Sunset — PNG</a></h3><p>A camel caravan crossing golden dunes at golden hour. A journey captured in warm desert light.</p><div class="product-foot"><span class="price">$3 <small>USD</small></span></div><a class="btn btn-buy" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Buy on Payhip — $3</a></div></article><article class="product-card"><a href="products/complete-svg-bundle/"><img class="product-img" src="assets/bundle-svg-preview.png" alt="Complete SVG Bundle — All 6 Cutting Files" loading="lazy"></a><div class="product-body"><span class="badge">Best value — save $9</span><div class="product-cat">Bundles</div><h3><a href="products/complete-svg-bundle/">Complete SVG Bundle — All 6 Cutting Files</a></h3><p>All 6 Moroccan-inspired SVG cutting files in one ZIP — zellige star, mandala, eucalyptus, crescent & stars, boho rainbow and arch frame. Save 50% vs buying separately.</p><div class="product-foot"><span class="price">$9 <small>USD</small></span></div><a href="https://payhip.com/b/89TBu" class="payhip-buy-button" data-theme="none">Buy Now — $9</a></div></article><article class="product-card"><a href="products/complete-colorful-prints-bundle/"><img class="product-img" src="assets/bundle-prints-preview.png" alt="Complete Colorful Prints Bundle — All 6 PNGs" loading="lazy"></a><div class="product-body"><span class="badge">Best value — save $6</span><div class="product-cat">Bundles</div><h3><a href="products/complete-colorful-prints-bundle/">Complete Colorful Prints Bundle — All 6 PNGs</a></h3><p>All 6 full-colour Moroccan print designs in one ZIP — zellige pattern, Marrakech door, Atlas sunset, lanterns, mosaic and desert caravan. Save 50% vs buying separately.</p><div class="product-foot"><span class="price">$12 <small>USD</small></span></div><a class="btn btn-buy" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Buy on Payhip — $12</a></div></article></div></div></section><section class="how"><div class="container"><h2 style="text-align:center;">How it works</h2><p class="section-sub" style="text-align:center; margin-left:auto; margin-right:auto;">Three simple steps — no account, no waiting, no shipping.</p><div class="steps"><div class="step"><div class="step-num">1</div><h3>Choose a design</h3><p>Pick a single design or a money-saving bundle from the collections above.</p></div><div class="step"><div class="step-num">2</div><h3>Pay securely</h3><p>Checkout is handled by Payhip and PayPal — pay with PayPal or any major card, right here on this site.</p></div><div class="step"><div class="step-num">3</div><h3>Download instantly</h3><p>Your files are delivered right after payment. Download, print, cut, create.</p></div></div></div></section>
 <script>
-  // ---------- Categories ----------
-  // status "live" = products exist and the card filters the grid.
-  // status "soon" = shown with a "Coming soon" label, no empty page.
-  const CATEGORIES = [
-    { key: "svg",      icon: "✂️", name: "SVG Cutting Files", desc: "Single-colour line art for Cricut & Silhouette.", status: "live" },
-    { key: "prints",   icon: "🎨", name: "Colorful Prints",   desc: "Full-colour art for printing & sublimation.",    status: "live" },
-    { key: "planners", icon: "🗓️", name: "Planners",          desc: "Daily, weekly & monthly planners.",            status: "soon" },
-    { key: "templates",icon: "📄", name: "Templates",         desc: "Ready-made templates for work & life.",        status: "soon" },
-    { key: "cv",       icon: "💼", name: "CV & Resume",       desc: "Professional CV and resume templates.",        status: "soon" },
-    { key: "books",    icon: "📚", name: "Books",             desc: "Ebooks and digital books.",                    status: "soon" },
-    { key: "stickers", icon: "⭐", name: "Stickers",          desc: "Printable sticker packs.",                     status: "soon" },
-    { key: "png",      icon: "🖼️", name: "PNG Images",        desc: "Transparent PNG images & clip art.",           status: "soon" }
-  ];
-
-  const categoryGrid = document.getElementById("category-grid");
-  CATEGORIES.forEach(function (cat) {
-    const el = document.createElement(cat.status === "live" ? "button" : "div");
-    el.className = "cat-card";
-    el.type = "button";
-    el.innerHTML =
-      '<span class="cat-icon">' + cat.icon + "</span>" +
-      "<h3>" + cat.name + "</h3>" +
-      "<p>" + cat.desc + "</p>" +
-      (cat.status === "live"
-        ? '<span class="cat-tag tag-live">● ' + countIn(cat.key) + " products</span>"
-        : '<span class="cat-tag tag-soon">Coming soon</span>');
-    if (cat.status === "live") {
-      el.addEventListener("click", function () {
-        setFilter(cat.key);
-        document.getElementById("products").scrollIntoView({ behavior: "smooth" });
-      });
-    }
-    categoryGrid.appendChild(el);
+  var input = document.getElementById("home-search");
+  var resultsBox = document.getElementById("search-results");
+  var catalogue = [];
+  loadCatalogue(function (list) { catalogue = list; });
+  input.addEventListener("input", function () {
+    var matches = matchProducts(catalogue, input.value).slice(0, 6);
+    if (matches.length === 0) { resultsBox.innerHTML = ""; return; }
+    resultsBox.innerHTML = matches.map(function (p) {
+      return '<a class="search-hit" href="products/' + p.slug + '/">' +
+        '<strong>' + p.name + '</strong><span>' + p.category_label +
+        ' — $' + p.price + '</span></a>';
+    }).join("");
   });
+</script>
 
-  function countIn(key) {
-    return PRODUCTS.filter(function (p) { return p.category === key; }).length;
-  }
+</main>
+<footer><div class="container footer-grid"><div><h4>Creative Digital</h4><p>A general digital-products store: designs, planners, templates, CVs, books, stickers, PNG images and more. Every file is an original digital download.</p><p>Secure payments: PayPal / Visa / Mastercard</p></div><div><h4>Shop</h4><ul><li><a href="categories/svg-cutting-files/">SVG Cutting Files</a></li><li><a href="categories/colorful-prints/">Colorful Prints</a></li><li><a href="categories/planners/">Planners & Journals</a></li><li><a href="categories/templates/">Templates</a></li><li><a href="categories/cv-resume/">CV & Resume Templates</a></li><li><a href="categories/books/">Books & eBooks</a></li><li><a href="categories/stickers/">Stickers</a></li><li><a href="categories/png-clip-art/">PNG Images & Clip Art</a></li><li><a href="categories/fonts/">Fonts</a></li><li><a href="categories/patterns/">Patterns & Backgrounds</a></li><li><a href="categories/mockups/">Mockups</a></li><li><a href="categories/social-media/">Social Media Templates</a></li><li><a href="categories/coloring-pages/">Coloring Pages</a></li><li><a href="categories/spreadsheets/">Spreadsheets & Budget Trackers</a></li></ul></div><div><h4>Help</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="license.html">License</a></li><li><a href="contact.html">Contact</a></li><li><a href="search.html">Search</a></li></ul></div><div><h4>About</h4><ul><li><a href="about.html">About the store</a></li><li><a href="bundles/">Bundles — best value</a></li><li><a href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Our Payhip store</a></li></ul></div></div><p class="footer-note">© 2026 Creative Digital. All designs are original digital downloads for personal and commercial craft use — please do not resell or redistribute the files themselves. Prices in USD.</p></footer>
 
-  // ---------- Product grid ----------
-  const grid = document.getElementById("product-grid");
-  const money = function (n) { return "$" + n.toFixed(2).replace(/\.00$/, ""); };
-
-  function renderProducts(filter) {
-    grid.innerHTML = "";
-    const list = PRODUCTS.filter(function (p) {
-      return filter === "all" || p.category === filter;
-    });
-    if (list.length === 0) {
-      grid.innerHTML = '<div class="empty-note">Nothing here yet — this category is coming soon.</div>';
-      return;
-    }
-    list.forEach(function (p) {
-      const card = document.createElement("article");
-      card.className = "product-card" + (p.category === "bundles" ? " bundle" : "");
-      const isSvg = p.image.slice(-4).toLowerCase() === ".svg";
-      card.innerHTML =
-        '<img class="product-img' + (isSvg ? " svg-img" : "") + '" src="' + p.image + '" alt="' + p.name + '" loading="lazy">' +
-        '<div class="product-body">' +
-          (p.badge ? '<span class="badge">' + p.badge + "</span>" : "") +
-          '<div class="product-cat">' + p.categoryLabel + "</div>" +
-          "<h3>" + p.name + "</h3>" +
-          "<p>" + p.description + "</p>" +
-          '<div class="product-foot"><span class="price">' + money(p.price) + " <small>USD</small></span></div>" +
-          '<a class="btn btn-buy" href="' + p.buyUrl + '" target="_blank" rel="noopener">Buy now — ' + money(p.price) + "</a>" +
-        "</div>";
-      grid.appendChild(card);
-    });
-  }
-
-  // ---------- Filters ----------
-  function setFilter(filter) {
-    document.querySelectorAll(".filter-btn").forEach(function (b) {
-      b.classList.toggle("active", b.dataset.filter === filter);
-    });
-    document.querySelectorAll(".cat-card").forEach(function (c) {
-      c.classList.remove("active");
-    });
-    renderProducts(filter);
-  }
-
-  document.querySelectorAll(".filter-btn").forEach(function (btn) {
-    btn.addEventListener("click", function () { setFilter(btn.dataset.filter); });
-  });
-
-  renderProducts("all");
-
-  // ---------- Mobile nav toggle ----------
+<script>
   var navToggle = document.getElementById("nav-toggle");
   var siteHeader = document.querySelector("header");
   navToggle.addEventListener("click", function () {
@@ -226,5 +61,6 @@
     });
   });
 </script>
+
 </body>
 </html>

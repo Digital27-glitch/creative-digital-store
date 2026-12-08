@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 2
+      "product_count": 3
     },
     {
       "slug": "planners",
@@ -141,7 +141,7 @@
       "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
       "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "courses",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 4
+      "product_count": 5
     }
   ],
   "products": [
@@ -2559,6 +2559,141 @@
         "assets/previews/reading-journal-2027/preview-1.jpg",
         "assets/previews/reading-journal-2027/preview-2.jpg",
         "assets/previews/reading-journal-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "debt-payoff-tracker-2027",
+      "name": "Debt Payoff Tracker Spreadsheet 2027",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 8,
+      "image": "assets/debt-payoff-tracker-2027-cover.png",
+      "file": "ZIP with 7-tab Excel workbook (.xlsx, Excel & Google Sheets) + 3-page Quick-Start Guide PDF + README",
+      "payhip_key": "QHFD2",
+      "buy_type": "embed",
+      "description": "A spreadsheet that shows where you stand and when you could be debt-free. This 7-tab workbook for Excel & Google Sheets starts with a Debt List for every debt — balance, APR and minimum payment — with paid-so-far and current balance updating as you log payments. The Snowball vs Avalanche tab ranks your debts both ways, so you can see which debt each method says to pay first and how long each one takes at its minimum. The Monthly Payment Log records every payment, with monthly totals and a per-debt summary for 2027. The Payoff Progress tab shows balance, paid so far and percentage paid off per debt, plus running totals and charts. The Extra Payment Calculator shows how much time and interest an extra payment saves on one debt, and the Debt-Free Date tab estimates your finish date for all your debts together, with and without an extra payment. Sample data for 5 debts and a year of payments is included — just delete it and add your own. A 3-page quick-start guide explains every tab. This is a tracker and calculator, not financial advice. Instant download, for personal use. Please note: the calculators assume fixed payments, unchanged APRs and no new debt — every figure is an estimate, not a promise. “Paid so far” only counts log rows whose debt name matches the Debt List exactly. Verified by LibreOffice recalculation only, not tested in real Excel or Google Sheets.",
+      "short": "Debt payoff tracker spreadsheet 2027 for Excel & Google Sheets: debt list, Snowball vs Avalanche, payment log, progress charts and a debt-free date estimate.",
+      "seo_title": "Debt Payoff Tracker Spreadsheet 2027 — Snowball & Avalanche",
+      "meta": "Debt payoff tracker spreadsheet 2027 for Excel & Google Sheets: debt list, Snowball vs Avalanche, payment log, progress charts and a debt-free date estimate.",
+      "keywords": [
+        "debt payoff tracker spreadsheet",
+        "debt payoff spreadsheet excel",
+        "snowball vs avalanche debt payoff",
+        "debt payoff planner 2027",
+        "debt tracker spreadsheet google sheets",
+        "debt payoff calculator spreadsheet",
+        "pay off debt tracker",
+        "debt free date calculator",
+        "extra payment calculator debt",
+        "monthly debt payment log",
+        "debt payoff spreadsheet 2027",
+        "debt snowball spreadsheet"
+      ],
+      "included": [
+        "7-tab XLSX workbook (Excel & Google Sheets, no macros)",
+        "Cover & Instructions with live totals",
+        "Debt List with balances, APRs, minimums, paid-so-far and current balance",
+        "Snowball vs Avalanche comparison with months at minimum payment",
+        "Monthly Payment Log with 60 sample rows for Jan–Dec 2027, monthly totals and per-debt summary",
+        "Payoff Progress with running totals and 2 charts",
+        "Extra Payment Calculator with a try-different-amounts table",
+        "Debt-Free Date estimate with blended APR and remaining-balance milestones",
+        "3-page Quick-Start Guide PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/debt-payoff-tracker-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/debt-payoff-tracker-2027/preview-1.jpg",
+        "assets/previews/debt-payoff-tracker-2027/preview-2.jpg",
+        "assets/previews/debt-payoff-tracker-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "valentines-wall-art",
+      "name": "Valentine's Day Printable Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/valentines-wall-art-cover.png",
+      "file": "ZIP with 40 JPG posters (300 DPI, 8 designs in 5 sizes each) + 8 US Letter PDFs + README",
+      "payhip_key": "tx10F",
+      "buy_type": "embed",
+      "description": "Decorate for Valentine's Day in minutes with 8 romantic printable posters, each supplied in 5 frame sizes so one design fits almost any frame you already own. The set mixes sweet typography art — “love you more”, “be mine”, “you & me” and “sweetheart” — with a gold cupid silhouette, a rose bouquet, a heart-and-leaf wreath, an intertwined hearts pattern and a minimal black line-art couple, all in coordinated reds, pinks, gold, sage green and plum. Every poster is a high-resolution 300 DPI JPG, ready to print at home on matte photo paper or card, or at a print shop, and each design also comes as a print-ready US Letter PDF. Hang one above the bed, build a gallery wall, or gift a framed print to your Valentine — no shipping, no waiting, just download, print and frame. Please note: the artwork is flat vector-style art drawn in code — not hand-drawn illustration and not photographs. The cupid silhouette and the line-art couple are deliberately geometric and minimal, and the roses are stylised concentric-petal roses.",
+      "short": "8 romantic Valentine's Day printable posters in 5 frame sizes each — hearts, roses, cupid and sweet typography art to print at home for Valentine's Day.",
+      "seo_title": "Valentine's Day Printable Wall Art — 8 Posters",
+      "meta": "8 romantic Valentine's Day printable posters in 5 frame sizes each — hearts, roses, cupid and sweet typography art to print at home for Valentine's Day.",
+      "keywords": [
+        "valentines day printable wall art",
+        "valentine posters printable",
+        "romantic wall art printable",
+        "love you more poster",
+        "be mine wall art",
+        "valentine gallery wall",
+        "printable valentine decor",
+        "cupid wall art",
+        "hearts printable poster",
+        "rose bouquet poster",
+        "valentine gift printable",
+        "print at home valentine art"
+      ],
+      "included": [
+        "40 JPG posters (300 DPI) — 8 designs in 5 sizes each (4x5, 3x4, 2x3, 5x7, US Letter)",
+        "8 print-ready US Letter PDFs (one per design)",
+        "README with frame-size guide, printing tips and licence"
+      ],
+      "gallery": [
+        "assets/valentines-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/valentines-wall-art/preview-1.jpg",
+        "assets/previews/valentines-wall-art/preview-2.jpg",
+        "assets/previews/valentines-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "easter-egg-hunt-game-pack",
+      "name": "Easter Egg Hunt Game Pack",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/easter-egg-hunt-game-pack-cover.png",
+      "file": "ZIP with 20-page printable PDF (US Letter) + README",
+      "payhip_key": "I5r0V",
+      "buy_type": "embed",
+      "description": "Make Easter Sunday, 28 March 2027, the best hunt yet with this 20-page print-and-play game pack for kids and families. It starts with a host guide that walks you through the whole day, then 8 rhyming clue cards that lead hunters from spot to spot until the golden egg, a 20-item scavenger hunt list, and a blank map template to draw your garden and mark every hiding spot. After the hunt, play Bunny Bingo with four different cards and a caller sheet, test everyone with a 15-question Easter trivia quiz with an answer key, and judge the decorated eggs with three contest scorecards. The pack also includes a golden egg game with a finder certificate, four big printable signs, eight basket tags, a host checklist and a bonus colouring page. Everything prints at home on US Letter paper — just print, cut along the dashed lines and hide the eggs. Please note: the artwork is simple flat vector-style shapes drawn in code — no detailed illustrations, and the colouring page is a simple outline composition. The games were verified by script and visual inspection only; they were not play-tested with real children.",
+      "short": "Easter egg hunt game pack, 20 pages: clue cards, scavenger hunt, bunny bingo, trivia, signs and basket tags, print-and-play for Easter Sunday, 28 March 2027.",
+      "seo_title": "Easter Egg Hunt Game Pack — 20 Printable Games",
+      "meta": "Easter egg hunt game pack, 20 pages: clue cards, scavenger hunt, bunny bingo, trivia, signs and basket tags, print-and-play for Easter Sunday, 28 March 2027.",
+      "keywords": [
+        "easter egg hunt game pack",
+        "easter egg hunt printable",
+        "easter egg hunt clue cards",
+        "easter scavenger hunt printable",
+        "bunny bingo printable",
+        "easter trivia quiz printable",
+        "easter egg hunt signs",
+        "easter basket tags printable",
+        "easter games for kids printable",
+        "easter egg hunt 2027",
+        "printable easter games",
+        "easter party games printable"
+      ],
+      "included": [
+        "20-page US Letter PDF — clue cards, scavenger list, map, 4 bingo cards + caller sheet, scorecards, 15-question trivia + answer key, golden egg game, 4 signs, 8 basket tags, host checklist, colouring page",
+        "README with how-to-play and printing instructions and personal-use licence"
+      ],
+      "gallery": [
+        "assets/easter-egg-hunt-game-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/easter-egg-hunt-game-pack/preview-1.jpg",
+        "assets/previews/easter-egg-hunt-game-pack/preview-2.jpg",
+        "assets/previews/easter-egg-hunt-game-pack/preview-3.jpg"
       ],
       "badge": null
     }

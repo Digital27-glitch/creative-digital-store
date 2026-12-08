@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <title>Moroccan Zellige Eight-Pointed Star</title>
+  <polygon points="150,150 450,150 450,450 150,450"/>
+  <polygon points="300,88 512,300 300,512 88,300"/>
+  <polygon points="420,350 350,420 250,420 180,350 180,250 250,180 350,180 420,250"/>
+  <circle cx="300" cy="300" r="72"/>
+  <circle cx="300" cy="300" r="34"/>
+  <circle cx="300" cy="88" r="12"/>
+  <circle cx="512" cy="300" r="12"/>
+  <circle cx="300" cy="512" r="12"/>
+  <circle cx="88" cy="300" r="12"/>
+  <circle cx="450" cy="150" r="12"/>
+  <circle cx="450" cy="450" r="12"/>
+  <circle cx="150" cy="450" r="12"/>
+  <circle cx="150" cy="150" r="12"/>
+</svg>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Creative Digital</title>
+  <meta name="description" content="About Creative Digital: a general digital-products store.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://payhip.com/payhip.js"></script>
+</head>
+<body>
+<header><div class="header-inner"><a class="logo" href="index.html">Creative <span>Digital</span></a><nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="categories/">Categories</a><a href="bundles/">Bundles</a><a href="about.html">About</a><a href="faq.html">FAQ</a></nav><div class="header-actions"><a class="nav-cta" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener"><span class="cta-full">Visit our Payhip store</span><span class="cta-short">Payhip store</span></a><button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button></div></div></header>
+<main>
+<section><div class="container info-page"><nav class="breadcrumb"><a href="index.html">Home</a> / About the store</nav><h1>About the store</h1><p>Creative Digital is a general digital-products store. We sell original designs and digital files: SVG cutting files, colorful print art, planners, templates, CVs, books, stickers, PNG images — and more categories are added regularly.</p><p>Every product is an original digital download. There is no shipping and no waiting: after payment your files are delivered instantly, and you can download them right away.</p><h2>How buying works</h2><p>Choose a product, pay securely with PayPal or any major card, and download your files immediately. Single products check out in a window right here on this site; bundles check out on our Payhip store page. Either way, payment and delivery are handled by Payhip and PayPal.</p><h2>What you can do with our files</h2><p>Use them in your personal and commercial craft projects — see our <a href="license.html">License</a> page for the full terms. If you have any question, <a href="contact.html">contact us</a>.</p></div></section>
+</main>
+<footer><div class="container footer-grid"><div><h4>Creative Digital</h4><p>A general digital-products store: designs, planners, templates, CVs, books, stickers, PNG images and more. Every file is an original digital download.</p><p>Secure payments: PayPal / Visa / Mastercard</p></div><div><h4>Shop</h4><ul><li><a href="categories/svg-cutting-files/">SVG Cutting Files</a></li><li><a href="categories/colorful-prints/">Colorful Prints</a></li><li><a href="categories/planners/">Planners & Journals</a></li><li><a href="categories/templates/">Templates</a></li><li><a href="categories/cv-resume/">CV & Resume Templates</a></li><li><a href="categories/books/">Books & eBooks</a></li><li><a href="categories/stickers/">Stickers</a></li><li><a href="categories/png-clip-art/">PNG Images & Clip Art</a></li><li><a href="categories/fonts/">Fonts</a></li><li><a href="categories/patterns/">Patterns & Backgrounds</a></li><li><a href="categories/mockups/">Mockups</a></li><li><a href="categories/social-media/">Social Media Templates</a></li><li><a href="categories/coloring-pages/">Coloring Pages</a></li><li><a href="categories/spreadsheets/">Spreadsheets & Budget Trackers</a></li></ul></div><div><h4>Help</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="license.html">License</a></li><li><a href="contact.html">Contact</a></li><li><a href="search.html">Search</a></li></ul></div><div><h4>About</h4><ul><li><a href="about.html">About the store</a></li><li><a href="bundles/">Bundles — best value</a></li><li><a href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Our Payhip store</a></li></ul></div></div><p class="footer-note">© 2026 Creative Digital. All designs are original digital downloads for personal and commercial craft use — please do not resell or redistribute the files themselves. Prices in USD.</p></footer>
+
+<script>
+  var navToggle = document.getElementById("nav-toggle");
+  var siteHeader = document.querySelector("header");
+  navToggle.addEventListener("click", function () {
+    var open = siteHeader.classList.toggle("nav-open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  document.querySelectorAll("#main-nav a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      siteHeader.classList.remove("nav-open");
+      navToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+</script>
+
+</body>
+</html>

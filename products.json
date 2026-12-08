@@ -121,7 +121,7 @@
       "meta": "Instagram templates for coaches & creators: feed posts, stories and carousels in a warm neutral style, ready to post with an editable PowerPoint source.",
       "alt": "Social Media Templates — Instagram templates for coaches",
       "image": "assets/categories/social-media.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "coloring-pages",
@@ -141,7 +141,7 @@
       "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
       "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 5
+      "product_count": 6
     },
     {
       "slug": "courses",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "cards-stationery",
@@ -3005,6 +3005,139 @@
         "assets/previews/spring-pattern-pack/preview-1.jpg",
         "assets/previews/spring-pattern-pack/preview-2.jpg",
         "assets/previews/spring-pattern-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "wedding-budget-spreadsheet-2027",
+      "name": "2027 Wedding Budget Spreadsheet",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 8,
+      "image": "assets/wedding-budget-spreadsheet-2027-cover.png",
+      "file": "ZIP with 6-tab XLSX workbook (Excel & Google Sheets, no macros) + 3-page Quick-Start Guide PDF + README",
+      "payhip_key": "F814H",
+      "buy_type": "embed",
+      "description": "Plan your whole wedding budget in one spreadsheet. The 6-tab workbook works in Microsoft Excel and Google Sheets, with no macros. Budget by Category splits your total across 12 wedding categories — venue, catering, dress and attire, photography and video, music and DJ, flowers, cake, decor, invitations and stationery, transport, rings and honeymoon — and shows each share of the total and the cost per guest. The Guest-Count Calculator shows what the wedding costs at 50, 80, 100, 120, 150 and 200 guests, and breaks every category down per guest. The Vendor Payment Tracker records every vendor you book, with contract totals, amounts paid, balances and final due dates. Actual vs Budget compares what you planned with what you have actually spent. The Savings Timeline works out how much to save each month before the wedding, with a month-by-month plan and what-if tables. Sample data is included — a $30,000 budget for 120 guests, 12 vendors with $14,050 already paid, and a $3,190-a-month savings plan for a wedding on Saturday 12 June 2027 — so you can see how it works first. Yellow cells are yours to type in; white cells are formulas. Please note: verified by LibreOffice recalculation only, not click-tested in real Excel or Google Sheets. The guest-count calculator assumes catering is the only cost that grows with each extra guest. The savings timeline assumes the same amount is saved every month and vendor prices do not change — it is a plan, not a promise.",
+      "short": "Plan a wedding budget with this 6-tab Excel & Google Sheets spreadsheet: budget by category, guest-count calculator, vendor payment tracker & savings timeline.",
+      "seo_title": "Wedding Budget Spreadsheet 2027 — Plan & Track Costs",
+      "meta": "Plan a wedding budget with this 6-tab Excel & Google Sheets spreadsheet: budget by category, guest-count calculator, vendor payment tracker & savings timeline.",
+      "keywords": [
+        "wedding budget spreadsheet",
+        "wedding budget planner",
+        "wedding budget template excel",
+        "wedding budget tracker",
+        "wedding planning spreadsheet",
+        "wedding cost calculator",
+        "wedding guest count calculator",
+        "wedding vendor payment tracker",
+        "wedding savings plan",
+        "wedding budget worksheet",
+        "wedding planning budget",
+        "bridal budget spreadsheet"
+      ],
+      "included": [
+        "6-tab XLSX workbook (Excel & Google Sheets, no macros)",
+        "3-page Quick-Start Guide PDF",
+        "README"
+      ],
+      "gallery": [
+        "assets/wedding-budget-spreadsheet-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/wedding-budget-spreadsheet-2027/preview-1.jpg",
+        "assets/previews/wedding-budget-spreadsheet-2027/preview-2.jpg",
+        "assets/previews/wedding-budget-spreadsheet-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "spring-social-media-promo-kit",
+      "name": "Spring Social Media Promo Kit — 30 Templates",
+      "category": "social-media",
+      "category_label": "Social Media Templates",
+      "price": 7,
+      "image": "assets/spring-social-media-promo-kit-cover.png",
+      "file": "ZIP with 30 PNG templates (15 posts 1080x1080 + 15 stories 1080x1920) + editable 30-slide PPTX + 3-page guide PDF + README",
+      "payhip_key": "dC0O6",
+      "buy_type": "embed",
+      "description": "Promote your spring sale without starting from a blank page. This kit gives you 30 original social media templates in six pastel colourways: 15 square posts at 1080 by 1080 pixels for the feed and 15 vertical stories at 1080 by 1920 pixels. Six templates cover each of five themes — spring sale, Easter promo, Mother's Day promo, new arrivals and discount countdowns — enough for a whole promo week. Every template has a bold headline, a line for your own offer, a call-to-action button and a space for your shop name, and the stories add a photo box for your product picture. The placeholder lines are yours to fill in: add your own offer, discount and end date, because the kit never invents a price for you. The same 30 templates come as an editable slide deck, one slide per template, with all text in editable text boxes — change the words and colours, then export a slide as a PNG. A three-page guide shows how to use the templates, plans a seven-day promo week around Easter Sunday 28 March 2027 and Mother's Day on Sunday 9 May 2027, and gives caption ideas and a checklist. Please note: the PPTX is an editable approximation of the PNG layouts, not a pixel copy. No Canva link is included — the editable file is PowerPoint (.pptx), which also opens in Keynote and Google Slides. The artwork is flat vector-style illustration, not photos. Story templates have a photo placeholder box for your own product photo, and all numbers in the templates are clearly-marked placeholders — no real prices or discounts are invented.",
+      "short": "30 spring promo templates for small shops: spring sale posts, Easter stories, Mother's Day promos, new arrivals and countdowns — PNGs plus editable slides.",
+      "seo_title": "Spring Social Media Promo Kit - 30 Sale Templates",
+      "meta": "30 spring promo templates for small shops: spring sale posts, Easter stories, Mother's Day promos, new arrivals and countdowns — PNGs plus editable slides.",
+      "keywords": [
+        "spring social media templates",
+        "social media promo kit",
+        "spring sale templates",
+        "instagram sale templates",
+        "easter promo templates",
+        "mother's day promo templates",
+        "small business promo templates",
+        "sale post templates",
+        "story templates for shops",
+        "new arrival templates",
+        "discount countdown templates",
+        "spring marketing templates"
+      ],
+      "included": [
+        "30 PNG templates (15 square posts 1080x1080 + 15 vertical stories 1080x1920)",
+        "Editable 30-slide PPTX with all text in editable text boxes",
+        "3-page Spring Promo Guide PDF",
+        "README with the full template list"
+      ],
+      "gallery": [
+        "assets/spring-social-media-promo-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/spring-social-media-promo-kit/preview-1.jpg",
+        "assets/previews/spring-social-media-promo-kit/preview-2.jpg",
+        "assets/previews/spring-social-media-promo-kit/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "valentines-activity-pack-kids",
+      "name": "Valentine's Day Activity Pack for Kids",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/valentines-activity-pack-kids-cover.png",
+      "file": "ZIP with 24-page US Letter PDF + README",
+      "payhip_key": "qp3oZ",
+      "buy_type": "embed",
+      "description": "Keep little hands busy this Valentine's Day with 24 printable activities made for children ages 4 to 8. The pack opens with three mazes — easy, medium, and tricky — where a bee finds a flower, Cupid finds a big heart, and a teddy bear finds a gift. Three word searches cover love words, sweet treats, and friends and kindness, with eight words in each grid. Four colouring pages feature a big patterned heart, a teddy bear holding a heart, roses in a vase, and heart balloons. Two connect-the-dots puzzles reveal a heart and a flower, and two spot-the-difference pictures each hide five differences to circle. Tracing pages practise hearts, straight, wavy, and zigzag lines, and the words LOVE and I LOVE YOU. A matching game pairs five pictures with their shadows, a counting page adds up rows of hearts, and a draw-your-own Valentine page leaves room for a child's own picture. An I Love You card is ready to colour, cut out, fold, and give, and the pack finishes with an answer key for parents and a Valentine's Day Star certificate. Print at home on US Letter paper and play again and again. Please note: the artwork is simple programmatic line art, not hand-drawn. Mazes are algorithm-generated and difficulty is by grid size only. Word-search words go across, down, or diagonally down-right only — no backwards or upwards words. Not play-tested by a real child, and not tested by physical printing.",
+      "short": "24-page Valentine's Day activity pack for kids ages 4–8: mazes, word searches, colouring, connect-the-dots, spot the difference, tracing and a card to colour.",
+      "seo_title": "Valentine's Day Activity Pack for Kids — 24 Pages",
+      "meta": "24-page Valentine's Day activity pack for kids ages 4–8: mazes, word searches, colouring, connect-the-dots, spot the difference, tracing and a card to colour.",
+      "keywords": [
+        "valentine's day activity pack for kids",
+        "valentines activities for kids printable",
+        "valentine activity pack",
+        "valentines day worksheets for kids",
+        "valentine mazes for kids",
+        "valentine word search for kids",
+        "valentine coloring pages for kids",
+        "valentines day printables for kids",
+        "kids valentine activity book",
+        "valentine connect the dots",
+        "valentine spot the difference",
+        "valentine tracing worksheets"
+      ],
+      "included": [
+        "24-page printable PDF (US Letter)",
+        "3 mazes, 3 word searches, 4 colouring pages",
+        "2 connect-the-dots, 2 spot-the-difference, 2 tracing pages",
+        "Matching game, I Love You card, counting hearts, draw-your-own Valentine",
+        "Answer key + Valentine's Day Star certificate",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/valentines-activity-pack-kids-cover.png"
+      ],
+      "previews": [
+        "assets/previews/valentines-activity-pack-kids/preview-1.jpg",
+        "assets/previews/valentines-activity-pack-kids/preview-2.jpg",
+        "assets/previews/valentines-activity-pack-kids/preview-3.jpg"
       ],
       "badge": null
     }

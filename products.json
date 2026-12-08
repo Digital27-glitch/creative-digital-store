@@ -71,7 +71,7 @@
       "meta": "Digital planner stickers for GoodNotes & Notability: 300 functional PNG stickers with transparent backgrounds, plus printable sheets. Instant download.",
       "alt": "Stickers — digital planner sticker packs",
       "image": "assets/categories/stickers.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "png-clip-art",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 8
+      "product_count": 9
     },
     {
       "slug": "spreadsheets",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 17
+      "product_count": 18
     }
   ],
   "products": [
@@ -4897,6 +4897,137 @@
         "assets/previews/christmas-party-games/preview-1.jpg",
         "assets/previews/christmas-party-games/preview-2.jpg",
         "assets/previews/christmas-party-games/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "valentines-party-kit",
+      "name": "Valentine's Day Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/valentines-party-kit-cover.png",
+      "file": "ZIP with 20-page US Letter PDF + 66 individual PNGs (300 DPI) + README",
+      "payhip_key": "a5JM3",
+      "buy_type": "embed",
+      "description": "Throw a sweet Valentine's Day party without starting from scratch. This printable kit gives you everything in one download: two fill-in invitations, a 24-flag \"Happy Valentine's Day\" banner, 24 cupcake toppers in 8 designs, four half-fold thank-you cards, 12 photo booth props, six table signs, 24 gift tags, two party posters and a step-by-step print and cut guide. Every piece is drawn in a matching set of reds, pinks, white and soft gold, with hearts, roses, doves, a friendly little cupid, love letters, chocolates and balloons. Print the 20-page US Letter PDF at home at 100% scale, cut along the dashed lines, and assemble with string or ribbon, toothpicks and wooden sticks — everything you need is listed in the guide. You also get 66 individual 300 DPI PNGs, so you can print single pieces without reprinting the whole kit. The cut-out pieces have transparent backgrounds. No date or year is printed anywhere, so you can use the kit again every Valentine's Day. Perfect for a classroom party, a family celebration, a Galentine's get-together or a sweetheart dinner at home. Personal use. Please note: the artwork is flat vector-style illustration drawn in code, not hand-drawn art and not photographs. The wording is printed as part of each design and cannot be edited; the invitations and thank-you cards have blank lines to fill in by hand. Gift-tag PNGs cover 4 designs in 2 colourways each — the third colourway of each design is in the PDF only. The kit was not tested by physical printing. You supply the string or ribbon for the banner, toothpicks for the toppers and sticks for the props.",
+      "short": "Printable Valentine's Day party kit: 20-page PDF + 66 PNGs with invitations, banner, cupcake toppers, photo booth props, table signs, gift tags and posters.",
+      "seo_title": "Valentine's Day Party Printable Kit — 20-Page PDF + 66 PNGs",
+      "meta": "Printable Valentine's Day party kit: 20-page PDF + 66 PNGs with invitations, banner, cupcake toppers, photo booth props, table signs, gift tags and posters.",
+      "keywords": [
+        "valentine's day party printable kit",
+        "valentine party decorations printable",
+        "happy valentine's day banner printable",
+        "valentine cupcake toppers printable",
+        "valentine photo booth props printable",
+        "valentine gift tags printable",
+        "valentine thank you cards printable",
+        "valentine table signs printable",
+        "valentine invitations printable",
+        "be mine party printables",
+        "valentine posters printable",
+        "valentine print and cut guide"
+      ],
+      "included": [
+        "20-page US Letter PDF — invitations, banner, toppers, cards, props, signs, tags, posters, print & cut guide",
+        "66 individual 300 DPI PNGs (gift tags' third colourway is PDF only)",
+        "README with printing, cutting and assembly instructions and licence"
+      ],
+      "gallery": [
+        "assets/valentines-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/valentines-party-kit/preview-1.jpg",
+        "assets/previews/valentines-party-kit/preview-2.jpg",
+        "assets/previews/valentines-party-kit/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "ramadan-coloring-pages",
+      "name": "Ramadan Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/ramadan-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480×3508, 300 DPI) + A4 + US Letter PDFs + README",
+      "payhip_key": "EoGUK",
+      "buy_type": "embed",
+      "description": "Celebrate Ramadan and Eid with 25 printable colouring pages made for kids. Each page has bold black outlines that are easy to colour with crayons, coloured pencils or markers, and every design is festive Islamic art: crescent moons and stars, ornate Ramadan lanterns, mosques with domes and minarets, a date palm and bowls of dates, a teapot with cups, prayer beads, a prayer mat with a geometric border, a star-pattern mandala, arch windows and full geometric tile patterns. Four pages have big outline words to colour in: Ramadan Kareem, Eid Mubarak, Ramadan and Eid. You get every page as a high-resolution 300 DPI JPG plus a 25-page A4 PDF and a 25-page US Letter PDF, so you can print one page or the whole set. Perfect for Ramadan evenings, Eid celebrations, classroom activities and family time. There are no images of people and no religious text, and no date is printed on any page, so the set works every Ramadan and every Eid. Please note: the artwork is simple programmatic line art, not hand-drawn illustration, and some pages are intentionally sparse. The mosque domes are rounded rather than sharply pointed onion domes. The US Letter PDF is the A4 artwork resized, so margins differ slightly. No live print test was done.",
+      "short": "25 Ramadan colouring pages for kids: mosques, lanterns, crescents, dates, a teapot, prayer beads and geometric stars. Print at home in A4 or US Letter, 300 DPI.",
+      "seo_title": "Ramadan Coloring Pages for Kids – 25 Printable Pages",
+      "meta": "25 Ramadan colouring pages for kids: mosques, lanterns, crescents, dates, a teapot, prayer beads and geometric stars. Print at home in A4 or US Letter, 300 DPI.",
+      "keywords": [
+        "ramadan coloring pages",
+        "ramadan coloring pages for kids",
+        "printable ramadan coloring pages",
+        "eid coloring pages",
+        "mosque coloring pages",
+        "ramadan lantern coloring page",
+        "islamic coloring pages for kids",
+        "ramadan activities for kids",
+        "ramadan printables for kids",
+        "crescent moon coloring page",
+        "eid mubarak coloring page",
+        "ramadan kareem coloring pages"
+      ],
+      "included": [
+        "25 colouring pages as 300 DPI JPGs (2480×3508)",
+        "25-page A4 PDF + 25-page US Letter PDF",
+        "4 lettering pages: Ramadan Kareem, Eid Mubarak, Ramadan, Eid",
+        "README with printing tips"
+      ],
+      "gallery": [
+        "assets/ramadan-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/ramadan-coloring-pages/preview-1.jpg",
+        "assets/previews/ramadan-coloring-pages/preview-2.jpg",
+        "assets/previews/ramadan-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "valentines-stickers",
+      "name": "Valentine's Day Digital Stickers — 200 Stickers",
+      "category": "stickers",
+      "category_label": "Stickers",
+      "price": 5,
+      "image": "assets/valentines-stickers-cover.png",
+      "file": "ZIP with 200 transparent PNGs (1200×1200) + 10-page sheets PDF + README",
+      "payhip_key": "XufBq",
+      "buy_type": "embed",
+      "description": "Fill your Valentine's Day planner, journal, cards and crafts with 200 romantic digital stickers. Every sticker has a transparent background, so it sits cleanly on any page, and the set is organised into ten sets of twenty: smiling and patterned hearts, roses and bouquets, friendly cupids with bows and arrows, love letters sealed with heart wax stamps, heart-tipped arrows and bows, chocolate boxes and candy hearts with sweet words, teddy bears holding hearts and roses, heart and diamond rings, doves and lovebirds, and heart balloons, gift boxes and champagne flutes — plus \"Happy Valentine's Day\" and \"I LOVE YOU\" lettering stickers. Each sticker is a flat vector-style illustration in reds, pinks, white, soft gold and deep plum, with small hearts, stars and dots scattered through the set. You get all 200 stickers as 1200×1200 transparent PNGs, plus a ten-page printable PDF with twenty stickers per US Letter sheet and dashed cut guides, so you can also print and cut them at home. No year is printed on any sticker, so the set works every Valentine's Day. Perfect for GoodNotes and Notability planners, Valentine's cards, scrapbooks, gift tags and classroom crafts. Please note: the stickers are 1200×1200, not 2000×2000. The artwork is flat vector-style illustration drawn in code, not hand-drawn artwork and not photographs. The printable sheets embed 400 px thumbnails (about 260 DPI at sheet scale). No print test or GoodNotes/Notability import test was done.",
+      "short": "200 Valentine's Day stickers with transparent backgrounds: hearts, roses, cupids, love letters, arrows, chocolates, teddy bears, rings, doves and balloons.",
+      "seo_title": "Valentine's Day Stickers – 200 Transparent PNGs",
+      "meta": "200 Valentine's Day stickers with transparent backgrounds: hearts, roses, cupids, love letters, arrows, chocolates, teddy bears, rings, doves and balloons.",
+      "keywords": [
+        "valentine's day digital stickers",
+        "valentines stickers png",
+        "transparent valentine stickers",
+        "heart stickers",
+        "rose stickers",
+        "cupid stickers",
+        "teddy bear stickers",
+        "valentine stickers for planners",
+        "printable valentine stickers",
+        "digital stickers for goodnotes",
+        "love letter stickers",
+        "valentine's day clipart"
+      ],
+      "included": [
+        "200 transparent PNG stickers at 1200×1200 px in 10 sets of 20",
+        "10-page printable sheets PDF (US Letter, 20 stickers per sheet, dashed cut guides)",
+        "README with GoodNotes/Notability and print-and-cut instructions",
+        "10 themes: hearts, roses, cupids, love letters, arrows & bows, chocolates, teddy bears, rings, doves, balloons"
+      ],
+      "gallery": [
+        "assets/valentines-stickers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/valentines-stickers/preview-1.jpg",
+        "assets/previews/valentines-stickers/preview-2.jpg",
+        "assets/previews/valentines-stickers/preview-3.jpg"
       ],
       "badge": null
     }

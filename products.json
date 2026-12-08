@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 6
+      "product_count": 8
     },
     {
       "slug": "templates",
@@ -61,7 +61,7 @@
       "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
       "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "stickers",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 1
+      "product_count": 2
     }
   ],
   "products": [
@@ -1614,6 +1614,184 @@
         "assets/previews/easter-svg-bundle/preview-1.jpg",
         "assets/previews/easter-svg-bundle/preview-2.jpg",
         "assets/previews/easter-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "gratitude-journal-2027",
+      "name": "Gratitude & Self-Care Journal 2027",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 7,
+      "image": "assets/gratitude-journal-2027-cover.png",
+      "file": "ZIP with 109-page printable journal PDF (US Letter) + README",
+      "payhip_key": "1FPpT",
+      "buy_type": "embed",
+      "description": "Take five quiet minutes a day for yourself. This 109-page printable Gratitude & Self-Care Journal 2027 guides you through 90 undated days. Each daily page has space for three things you are grateful for, a 1-to-5 mood circle, five gentle self-care tick boxes — drink water, move your body, rest, connect with someone, do something kind for yourself — one short rotating writing prompt and one line about your day. After every seven days, a weekly reflection page asks for your best and hardest moments, what you learned, a gratitude highlight and an intention for the week ahead. After Days 30, 60 and 90, a monthly check-in reviews your mood, the habits you kept and what you want to keep doing. A closing page celebrates your 90 days. The journal is undated, so you can start any day in 2027, and it is low-ink friendly — mostly white pages with thin lines that print cleanly in black and white. Print it at home on US Letter paper and keep it in a binder, or print extra daily pages to keep going after Day 90. Please note: all 90 daily pages share one layout, with 15 rotating writing prompts (each used 6 times) — they are not 90 unique designs. The journal is a printable PDF for US Letter paper; it was not tested inside GoodNotes or Notability, so it is sold as a printable, not as a digital planner app file.",
+      "short": "109-page printable gratitude & self-care journal 2027: 90 undated daily pages, gratitude, mood & self-care check-ins, 13 weekly reflections, 3 monthly reviews.",
+      "seo_title": "Gratitude & Self-Care Journal 2027 — 90-Day Printable",
+      "meta": "109-page printable gratitude & self-care journal 2027: 90 undated daily pages, gratitude, mood & self-care check-ins, 13 weekly reflections, 3 monthly reviews.",
+      "keywords": [
+        "gratitude journal 2027",
+        "printable gratitude journal",
+        "self care journal printable",
+        "90 day gratitude journal",
+        "daily gratitude journal pdf",
+        "undated gratitude journal",
+        "self-care journal 2027",
+        "mindfulness journal printable",
+        "gratitude journal for women",
+        "mental health journal printable",
+        "daily self care planner",
+        "printable journal pdf"
+      ],
+      "included": [
+        "109-page undated printable gratitude & self-care journal PDF (US Letter) + README with printing instructions",
+        "90 daily pages with gratitude lines, mood scale, self-care check-ins and rotating prompts",
+        "13 weekly reflections",
+        "3 monthly check-ins and a closing page"
+      ],
+      "gallery": [
+        "assets/gratitude-journal-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/gratitude-journal-2027/preview-1.jpg",
+        "assets/previews/gratitude-journal-2027/preview-2.jpg",
+        "assets/previews/gratitude-journal-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "baby-milestone-cards",
+      "name": "Baby Milestone Cards",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 5,
+      "image": "assets/baby-milestone-cards-cover.png",
+      "file": "ZIP with 7-page printable PDF (US Letter) + README",
+      "payhip_key": "ItvDq",
+      "buy_type": "embed",
+      "description": "Capture every milestone of baby's first year with this set of 24 printable milestone cards. The set includes 12 month cards — One month old through Twelve months old, each with a big number and a simple drawn motif — plus 8 firsts: first smile, first tooth, first word, first steps, first haircut, first foods, first bath and first birthday. Four holiday cards complete the set: first Christmas, first Halloween, first Easter and first Valentine's Day. Each card has a soft pastel background — sage for the months, warm peach for the firsts and dusty rose for the holidays — with a small motif and a line to write the date on. Print at home on cardstock at 100% scale, cut along the dashed lines, and place the card beside your baby for a photo you will treasure. Every card measures 4.25 x 5.5 inches when cut, and the set prints on six US Letter pages plus one instructions page with printing, cutting and photo tips. A lovely keepsake for your own family, and a thoughtful gift for a baby shower or a new parent.",
+      "short": "Celebrate baby's first year with 24 printable milestone cards: 12 month cards, 8 first moments and 4 holidays. Print on cardstock, cut and photograph.",
+      "seo_title": "Baby Milestone Cards — 24 Printable First-Year Cards",
+      "meta": "Celebrate baby's first year with 24 printable milestone cards: 12 month cards, 8 first moments and 4 holidays. Print on cardstock, cut and photograph.",
+      "keywords": [
+        "baby milestone cards",
+        "printable milestone cards",
+        "baby first year cards",
+        "monthly milestone cards",
+        "baby month cards printable",
+        "first year photo cards",
+        "baby shower gift printable",
+        "newborn milestone cards",
+        "baby firsts cards",
+        "monthly baby cards",
+        "baby photo props printable",
+        "first birthday milestone card"
+      ],
+      "included": [
+        "7-page printable PDF (US Letter) + README with printing, cutting and photo tips",
+        "24 milestone cards: 12 month cards (1–12 months)",
+        "8 firsts (smile, tooth, word, steps, haircut, foods, bath, birthday)",
+        "4 holidays (Christmas, Halloween, Easter, Valentine's Day)",
+        "4 cards per page, cut along the dashed lines"
+      ],
+      "gallery": [
+        "assets/baby-milestone-cards-cover.png"
+      ],
+      "previews": [
+        "assets/previews/baby-milestone-cards/preview-1.jpg",
+        "assets/previews/baby-milestone-cards/preview-2.jpg",
+        "assets/previews/baby-milestone-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "digital-bookmarks-bundle",
+      "name": "Digital Bookmarks Bundle",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 5,
+      "image": "assets/digital-bookmarks-bundle-cover.png",
+      "file": "ZIP with 8-page printable PDF (US Letter) + 20 transparent PNGs (300 DPI) + README",
+      "payhip_key": "ircmG",
+      "buy_type": "embed",
+      "description": "Mark your place in style with this bundle of 20 printable bookmarks in two sizes. Ten standard bookmarks measure 2 x 7 inches and fit most paperbacks and novels; ten wide bookmarks measure 2.5 x 8.5 inches and suit larger books, textbooks and coffee-table books. Every bookmark has its own colour and its own hand-drawn motif — an open book, a leaf, a star, a crescent moon, a coffee cup, glasses, a feather, a flower, a key or a lantern — so no two are alike. Ten bookmarks carry public-domain classic quotes, credited to their authors: Jane Austen, Mark Twain, Emily Dickinson, Henry David Thoreau, Ralph Waldo Emerson, Oscar Wilde, Louisa May Alcott, Virginia Woolf, Joseph Addison and William Shakespeare. The other ten carry short original lines written for this bundle, such as \"Just one more chapter\" and \"Lost in a good book\". Print the 8-page PDF at 100 percent on US Letter paper, cut along the dashed lines, and punch the marked hole for a ribbon if you like. The bundle also includes all 20 bookmarks as individual transparent-background PNGs at 300 DPI, for digital planners, journals and craft projects. Please note: the 10 motif drawings are shared across the 20 bookmarks (each used twice) — what makes each bookmark distinct is its own colour and quote. The bookmarks have a marked punch hole, but no ribbon is included; add your own if you like.",
+      "short": "20 printable bookmarks in 2 sizes — standard 2 x 7 in and wide 2.5 x 8.5 in — with 10 classic quotes and 10 original lines. PDF + 20 transparent 300 DPI PNGs.",
+      "seo_title": "Digital Bookmarks Bundle — 20 Printable Bookmarks, 2 Sizes",
+      "meta": "20 printable bookmarks in 2 sizes — standard 2 x 7 in and wide 2.5 x 8.5 in — with 10 classic quotes and 10 original lines. PDF + 20 transparent 300 DPI PNGs.",
+      "keywords": [
+        "printable bookmarks",
+        "digital bookmarks",
+        "bookmarks printable pdf",
+        "book lover gift",
+        "printable bookmarks for adults",
+        "bookish bookmarks",
+        "reading quote bookmarks",
+        "bookmarks for book lovers",
+        "cute bookmarks printable",
+        "diy bookmarks printable",
+        "reading bookmarks",
+        "bookworm gift printable"
+      ],
+      "included": [
+        "8-page printable PDF (US Letter) with 20 bookmarks in 2 sizes",
+        "10 standard 2 x 7 in and 10 wide 2.5 x 8.5 in",
+        "20 individual transparent-background PNGs at 300 DPI (600 x 2100 px and 750 x 2550 px)",
+        "README with printing and cutting instructions"
+      ],
+      "gallery": [
+        "assets/digital-bookmarks-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/digital-bookmarks-bundle/preview-1.jpg",
+        "assets/previews/digital-bookmarks-bundle/preview-2.jpg",
+        "assets/previews/digital-bookmarks-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "home-organization-binder",
+      "name": "Home Organization Binder",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/home-organization-binder-cover.png",
+      "file": "ZIP with 26-page printable binder PDF (US Letter) + README",
+      "payhip_key": "EoGAV",
+      "buy_type": "embed",
+      "description": "Keep your whole home running smoothly with one binder. This 26-page printable Home Organization Binder brings together everything a busy household needs: a daily cleaning routine, a weekly cleaning schedule with a Monday-to-Sunday task grid, a monthly checklist and seasonal deep-clean lists for spring, summer, autumn and winter. Room-by-room checklists cover the kitchen, bathroom, bedroom and living room, and two weekly chore charts — one for adults and one for kids, with star boxes and a reward line — share the work fairly. Home records include a maintenance log, an appliance inventory with warranty dates, and a home improvement project planner. The food pages plan the week: a Monday-to-Sunday meal planner, a categorised grocery list, pantry and fridge inventories and a favourite recipes index. An expenses tracker and an important dates page keep money and birthdays under control. The binder is undated, so it works for any year and any home, and it is low-ink friendly — mostly white pages, thin grey lines and one muted teal accent, with no solid colour blocks, so it prints cheaply in black and white too. Print it at home on US Letter paper and reprint the weekly pages whenever you need them. Please note: each log table (maintenance, appliance, pantry, fridge, recipes, expenses and important dates) has only 12 rows — print extra copies of those pages if you need more.",
+      "short": "Organize your home with this 26-page undated printable home binder: cleaning schedules, chore charts, maintenance logs, meal planner, grocery lists and more.",
+      "seo_title": "Home Organization Binder — Printable, Low-Ink, Undated",
+      "meta": "Organize your home with this 26-page undated printable home binder: cleaning schedules, chore charts, maintenance logs, meal planner, grocery lists and more.",
+      "keywords": [
+        "home organization binder",
+        "printable home binder",
+        "home management binder",
+        "cleaning schedule printable",
+        "chore chart printable",
+        "home maintenance log",
+        "meal planner printable",
+        "grocery list printable",
+        "low ink planner",
+        "undated home planner",
+        "household binder printable",
+        "home binder pdf"
+      ],
+      "included": [
+        "26-page undated printable home organization binder PDF (US Letter) + README with printing instructions",
+        "Cleaning schedules, room-by-room checklists",
+        "Chore charts for adults and kids",
+        "Maintenance and appliance logs, project planner",
+        "Meal planner, grocery and inventory lists, recipes index, expenses tracker and notes pages"
+      ],
+      "gallery": [
+        "assets/home-organization-binder-cover.png"
+      ],
+      "previews": [
+        "assets/previews/home-organization-binder/preview-1.jpg",
+        "assets/previews/home-organization-binder/preview-2.jpg",
+        "assets/previews/home-organization-binder/preview-3.jpg"
       ],
       "badge": null
     }

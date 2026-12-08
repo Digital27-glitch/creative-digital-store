@@ -226,8 +226,8 @@ section h2 { font-size: 1.7rem; margin: 0 0 8px; letter-spacing: -0.5px; }
 .product-card.bundle { border: 2px solid var(--saffron); }
 .product-img {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
   display: block;
   background: #fff;
 }
@@ -377,14 +377,14 @@ footer li { margin-bottom: 6px; }
 /* Category tiles with real photos (replaces the old emoji tiles). */
 .cat-card { padding: 0; overflow: hidden; display: block; color: var(--ink); }
 .cat-card:hover { text-decoration: none; }
-.cat-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.cat-photo { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
 .cat-body { padding: 16px 18px 18px; }
 .cat-body h3 { margin: 0 0 4px; font-size: 1.05rem; }
 .cat-body p { margin: 0; color: var(--muted); font-size: 0.88rem; }
 
 /* Category page hero + sort row */
 .cat-hero { display: flex; gap: 24px; align-items: center; margin-bottom: 28px; }
-.cat-hero img { width: 100%; max-width: 320px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+.cat-hero img { width: 100%; max-width: 320px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
 .cat-hero h1 { margin: 0 0 8px; }
 .cat-hero p { margin: 0; color: var(--muted); max-width: 560px; }
 .sort-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 20px; color: var(--muted); font-size: 0.92rem; }
@@ -397,11 +397,11 @@ footer li { margin-bottom: 6px; }
 
 /* Product detail page (Creative Market / Envato layout) */
 .product-detail { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: start; }
-.pd-main { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+.pd-main { width: 100%; aspect-ratio: 3 / 2; object-fit: contain; display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
 .pd-main.svg-img { object-fit: contain; padding: 24px; }
 .pd-thumbs { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
 .pd-thumb { width: 76px; height: 76px; padding: 0; border: 2px solid var(--line); border-radius: 10px; overflow: hidden; cursor: pointer; background: #fff; }
-.pd-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pd-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .pd-thumb.active { border-color: var(--teal); }
 .pd-info h1 { margin: 0 0 10px; font-size: 1.7rem; letter-spacing: -0.5px; line-height: 1.25; }
 .pd-price { font-size: 1.6rem; margin-bottom: 16px; }

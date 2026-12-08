@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 9
+      "product_count": 10
     },
     {
       "slug": "templates",
@@ -141,7 +141,7 @@
       "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
       "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "courses",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 3
+      "product_count": 4
     }
   ],
   "products": [
@@ -2102,6 +2102,141 @@
         "assets/previews/sewing-pattern-pack/preview-1.jpg",
         "assets/previews/sewing-pattern-pack/preview-2.jpg",
         "assets/previews/sewing-pattern-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "freelancer-spreadsheet",
+      "name": "Freelancer Income & Expense Spreadsheet 2027",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 9,
+      "image": "assets/freelancer-spreadsheet-cover.png",
+      "file": "ZIP with 7-tab Excel workbook (.xlsx, Excel & Google Sheets) + 3-page Quick-Start Guide PDF + README",
+      "payhip_key": "LaBGx",
+      "buy_type": "embed",
+      "description": "Keep your freelance money organised all year with one simple spreadsheet. This 2027 workbook tracks everything a freelancer needs in one file: every payment you receive, every business expense, what each client owes you, and a rough estimate of the tax to set aside each quarter. The Income Log records date, client, description, category, amount and whether you have been paid, while the Expense Log does the same for costs and flags which ones are tax-deductible. The Client Tracker works out the amount billed from rate and hours, and shows the balance still due. The Tax Estimate tab pulls your real totals, applies a tax rate you choose, and gives you a quarterly payment amount with due dates. A monthly dashboard shows income, expenses and net profit for each month, and the annual summary gives you the whole year at a glance. It works in Microsoft Excel and Google Sheets, with no macros. The workbook comes with sample entries from January to June 2027 so you can see how it works — delete them and add your own. The tax estimate is a simple calculator, not tax advice. Please note: sample data covers January to June 2027 only — July to December show $0.00 on the dashboard until you add your own entries. Log ranges are fixed at rows 5–22, so insert rows above the TOTAL row to add more entries. No invoice generation and no multi-currency support.",
+      "short": "Freelancer income & expense spreadsheet for 2027: track income, expenses, clients and estimated tax in Excel or Google Sheets, with a monthly dashboard.",
+      "seo_title": "Freelancer Income & Expense Spreadsheet 2027 - Excel",
+      "meta": "Freelancer income & expense spreadsheet for 2027: track income, expenses, clients and estimated tax in Excel or Google Sheets, with a monthly dashboard.",
+      "keywords": [
+        "freelancer income expense spreadsheet",
+        "freelance spreadsheet 2027",
+        "income expense tracker excel",
+        "freelancer tax spreadsheet",
+        "freelance bookkeeping spreadsheet",
+        "google sheets income tracker",
+        "freelancer expense tracker",
+        "self employed income tracker",
+        "freelance client tracker spreadsheet",
+        "quarterly tax estimate spreadsheet",
+        "freelancer finance spreadsheet",
+        "small business income expense spreadsheet"
+      ],
+      "included": [
+        "Excel workbook (.xlsx, works in Excel and Google Sheets) with 7 tabs — Cover & Instructions, Income Log, Expense Log, Client Tracker, Tax Estimate, Monthly Dashboard, Annual Summary",
+        "18 sample income rows and 18 sample expense rows (Jan–Jun 2027), 8 sample clients",
+        "Quarterly tax estimate calculator with due dates",
+        "3-page Quick-Start Guide PDF and README"
+      ],
+      "gallery": [
+        "assets/freelancer-spreadsheet-cover.png"
+      ],
+      "previews": [
+        "assets/previews/freelancer-spreadsheet/preview-1.jpg",
+        "assets/previews/freelancer-spreadsheet/preview-2.jpg",
+        "assets/previews/freelancer-spreadsheet/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "birthday-invitation-pack",
+      "name": "Birthday Invitation Template Pack — 12 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/birthday-invitation-pack-cover.png",
+      "file": "ZIP with 12-page invitation PDF (US Letter) + 12 individual PNGs (1500 × 2100, 300 DPI) + README",
+      "payhip_key": "P7MHR",
+      "buy_type": "embed",
+      "description": "Make every birthday feel special with 12 original printable invitation designs in one pack. Each design is a 5 by 7 inch card with a headline, a party line and four blank fill-in lines for name, date, time and place, so you just print, write in the details and hand them out. The themes cover almost any party: balloons and confetti, rainbow and clouds, birthday cake and candles, stars and moon, floral garden, tropical pineapple, friendly dinosaurs, race cars, space rockets, a princess crown, a pirate treasure map and an elegant gold and black design for an adult birthday. You get all 12 cards in a single 12-page US Letter PDF with a dashed cut guide on every page, plus each card as its own 300 DPI PNG if you prefer to print one design at 5 by 7 inches. Print at home on cardstock, cut along the guide, and your invitations are ready — no design skills needed. For personal use. Please note: the fill-in lines are blank ruled lines for handwriting — the PDF has no editable text fields and there is no editable source file. The artwork is programmatic flat illustration, not hand-drawn, and the PNGs are raster images, not vector. Not tested by physical printing — do a plain-paper test print first.",
+      "short": "12 printable birthday invitation templates with blank fill-in lines for name, date, time and place. Print at home on US Letter paper and cut out 5 x 7 in cards.",
+      "seo_title": "Birthday Invitation Templates - 12 Printable Designs",
+      "meta": "12 printable birthday invitation templates with blank fill-in lines for name, date, time and place. Print at home on US Letter paper and cut out 5 x 7 in cards.",
+      "keywords": [
+        "birthday invitation template printable",
+        "printable birthday invitations",
+        "birthday invitation cards printable",
+        "5x7 birthday invitation",
+        "birthday party invitation template",
+        "kids birthday invitation printable",
+        "dinosaur birthday invitation",
+        "pirate birthday invitation",
+        "princess birthday invitation",
+        "space birthday invitation",
+        "elegant birthday invitation",
+        "blank birthday invitation printable"
+      ],
+      "included": [
+        "12-page US Letter PDF (one 5 x 7 in invitation per page, with dashed cut guide)",
+        "12 individual PNG files (1500 x 2100 px, 300 DPI) — balloons, rainbow, cake, stars and moon, floral, tropical, dinosaurs, race cars, space, princess crown, pirate treasure map, elegant gold and black",
+        "README with printing and fill-in instructions"
+      ],
+      "gallery": [
+        "assets/birthday-invitation-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/birthday-invitation-pack/preview-1.jpg",
+        "assets/previews/birthday-invitation-pack/preview-2.jpg",
+        "assets/previews/birthday-invitation-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "habit-tracker-bundle-2027",
+      "name": "2027 Habit Tracker Bundle — Printable",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 5,
+      "image": "assets/habit-tracker-bundle-2027-cover.png",
+      "file": "ZIP with 28-page printable habit tracker PDF (US Letter) + README",
+      "payhip_key": "cV03P",
+      "buy_type": "embed",
+      "description": "Build better habits in 2027 with a printable bundle made only for habit tracking. This 28-page US Letter PDF opens with a year-at-a-glance page showing all twelve months of 2027, then gives you one tracker page for every month — each with a real 2027 calendar, eight blank habit rows to fill in with your own habits, a monthly focus and reward box, and a monthly wins line. Four undated weekly trackers cover any week of the year, and the 30-day and 66-day challenge pages help you start one habit with a clear finish line and a reward. Morning and evening routine trackers keep your daily bookends on track, while the mood and energy tracker and the water and sleep tracker show how your habits connect to how you feel. A habit ideas list with thirty suggestions across health, mind, home, money and social life helps you choose, and the monthly review page closes the loop. Print the pages you need at home, tick a box each day, and watch the year fill up. Instant download, for personal use. Please note: the eight habit rows on each monthly tracker are blank for you to fill in, with a maximum of eight habits per month. The 66-day challenge is a popular guideline, not a guarantee. The mood, water and sleep trackers use 31 day rows for every month — cross out the extra days in shorter months. Not tested by physical printing.",
+      "short": "Printable 2027 habit tracker bundle: 12 monthly trackers with 2027 calendars, weekly trackers, 30- and 66-day challenges, routines, mood, water and sleep pages.",
+      "seo_title": "2027 Habit Tracker Bundle — Printable Monthly Trackers",
+      "meta": "Printable 2027 habit tracker bundle: 12 monthly trackers with 2027 calendars, weekly trackers, 30- and 66-day challenges, routines, mood, water and sleep pages.",
+      "keywords": [
+        "2027 habit tracker printable",
+        "habit tracker bundle printable",
+        "monthly habit tracker 2027",
+        "printable habit tracker pdf",
+        "daily habit tracker printable",
+        "weekly habit tracker printable",
+        "30 day habit challenge printable",
+        "66 day habit challenge",
+        "morning routine tracker printable",
+        "mood tracker printable",
+        "water tracker printable",
+        "habit tracker 2027 pdf"
+      ],
+      "included": [
+        "28-page printable PDF (US Letter)",
+        "Year-at-a-glance overview",
+        "12 monthly habit trackers with real 2027 calendars",
+        "4 undated weekly trackers",
+        "30-day and 66-day habit challenges",
+        "Morning & evening routine trackers",
+        "Mood & energy tracker, water & sleep tracker",
+        "30 habit ideas, monthly review page, notes page"
+      ],
+      "gallery": [
+        "assets/habit-tracker-bundle-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/habit-tracker-bundle-2027/preview-1.jpg",
+        "assets/previews/habit-tracker-bundle-2027/preview-2.jpg",
+        "assets/previews/habit-tracker-bundle-2027/preview-3.jpg"
       ],
       "badge": null
     }

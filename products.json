@@ -1,0 +1,433 @@
+{
+  "store": "Creative Digital",
+  "currency": "USD",
+  "payhip_store": "https://payhip.com/Otoukimt",
+  "categories": [
+    {
+      "slug": "svg-cutting-files",
+      "name": "SVG Cutting Files",
+      "status": "live",
+      "desc": "Single-colour SVG cutting files for Cricut & Silhouette — vinyl, stickers, shirts, mugs and paper crafts.",
+      "image": "assets/categories/svg-cutting-files.jpg",
+      "product_count": 7
+    },
+    {
+      "slug": "colorful-prints",
+      "name": "Colorful Prints",
+      "status": "live",
+      "desc": "Full-colour Moroccan-inspired print art — high-resolution PNGs for walls, sublimation and gifts.",
+      "image": "assets/categories/colorful-prints.jpg",
+      "product_count": 7
+    },
+    {
+      "slug": "planners",
+      "name": "Planners & Journals",
+      "status": "soon",
+      "desc": "Printable daily, weekly and monthly planners, journals, habit trackers and calendars — plan your days beautifully.",
+      "image": "assets/categories/planners.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "templates",
+      "name": "Templates",
+      "status": "soon",
+      "desc": "Ready-made templates for business, school and home — flyers, presentations, invoices, checklists and more.",
+      "image": "assets/categories/templates.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "cv-resume",
+      "name": "CV & Resume Templates",
+      "status": "soon",
+      "desc": "Professional CV and resume templates that get noticed — clean, modern layouts, easy to edit.",
+      "image": "assets/categories/cv-resume.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "books",
+      "name": "Books & eBooks",
+      "status": "soon",
+      "desc": "Ebooks and digital books. Our first book, Echo of the Mountain, is coming to this store soon.",
+      "image": "assets/categories/books.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "stickers",
+      "name": "Stickers",
+      "status": "soon",
+      "desc": "Printable sticker packs and sheets for planners, laptops, bottles, notebooks and gifts.",
+      "image": "assets/categories/stickers.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "png-clip-art",
+      "name": "PNG Images & Clip Art",
+      "status": "soon",
+      "desc": "Transparent PNG clip art and illustrations for crafts, cards, invitations and digital design.",
+      "image": "assets/categories/png-clip-art.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "fonts",
+      "name": "Fonts",
+      "status": "soon",
+      "desc": "Hand-picked display, script and decorative fonts for crafts, branding and invitations.",
+      "image": "assets/categories/fonts.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "patterns",
+      "name": "Patterns & Backgrounds",
+      "status": "soon",
+      "desc": "Seamless patterns and backgrounds for print, fabric, wrapping paper and digital design.",
+      "image": "assets/categories/patterns.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "mockups",
+      "name": "Mockups",
+      "status": "soon",
+      "desc": "Realistic product, apparel and device mockups to present your designs like a professional.",
+      "image": "assets/categories/mockups.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "social-media",
+      "name": "Social Media Templates",
+      "status": "soon",
+      "desc": "Instagram and Facebook post, story and banner templates — ready to customize and post.",
+      "image": "assets/categories/social-media.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "coloring-pages",
+      "name": "Coloring Pages",
+      "status": "soon",
+      "desc": "Printable coloring pages for kids and adults — mandalas, animals, flowers and more.",
+      "image": "assets/categories/coloring-pages.jpg",
+      "product_count": 0
+    },
+    {
+      "slug": "spreadsheets",
+      "name": "Spreadsheets & Budget Trackers",
+      "status": "soon",
+      "desc": "Budget trackers and spreadsheets for Excel and Google Sheets — take control of your money.",
+      "image": "assets/categories/spreadsheets.jpg",
+      "product_count": 0
+    }
+  ],
+  "products": [
+    {
+      "slug": "moroccan-zellige-star",
+      "name": "Moroccan Zellige Star — SVG",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 3,
+      "image": "assets/moroccan-zellige-star.svg",
+      "file": "1 SVG file",
+      "payhip_key": "xrGHj",
+      "buy_type": "embed",
+      "description": "Eight-pointed zellige star tile motif. Single-colour line art for Cricut & Silhouette cutting, vinyl, stickers and cards.",
+      "included": [
+        "SVG file — moroccan-zellige-star.svg",
+        "Single-colour line art, transparent background",
+        "Works with Cricut, Silhouette and other cutting machines"
+      ],
+      "gallery": [
+        "assets/moroccan-zellige-star.svg",
+        "assets/preview-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "floral-mandala",
+      "name": "Floral Mandala — SVG",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 3,
+      "image": "assets/floral-mandala.svg",
+      "file": "1 SVG file",
+      "payhip_key": "ZA18w",
+      "buy_type": "embed",
+      "description": "Symmetrical floral mandala line art. Perfect for t-shirts, mugs, decals, wall art and paper crafts.",
+      "included": [
+        "SVG file — floral-mandala.svg",
+        "Single-colour line art, transparent background",
+        "Works with Cricut, Silhouette and other cutting machines"
+      ],
+      "gallery": [
+        "assets/floral-mandala.svg",
+        "assets/preview-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "eucalyptus-branch",
+      "name": "Eucalyptus Branch — SVG",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 3,
+      "image": "assets/botanical-eucalyptus.svg",
+      "file": "1 SVG file",
+      "payhip_key": "5ekOh",
+      "buy_type": "embed",
+      "description": "Delicate eucalyptus branch line art. A botanical favourite for invitations, labels and home decor.",
+      "included": [
+        "SVG file — botanical-eucalyptus.svg",
+        "Single-colour line art, transparent background",
+        "Works with Cricut, Silhouette and other cutting machines"
+      ],
+      "gallery": [
+        "assets/botanical-eucalyptus.svg",
+        "assets/preview-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "crescent-moon-stars",
+      "name": "Crescent Moon & Stars — SVG",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 3,
+      "image": "assets/crescent-moon-stars.svg",
+      "file": "1 SVG file",
+      "payhip_key": "1W4IG",
+      "buy_type": "embed",
+      "description": "Celestial crescent moon with stars. Ideal for nursery decor, Ramadan crafts, mugs and apparel.",
+      "included": [
+        "SVG file — crescent-moon-stars.svg",
+        "Single-colour line art, transparent background",
+        "Works with Cricut, Silhouette and other cutting machines"
+      ],
+      "gallery": [
+        "assets/crescent-moon-stars.svg",
+        "assets/preview-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "boho-rainbow-sun",
+      "name": "Boho Rainbow & Sun — SVG",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 3,
+      "image": "assets/boho-rainbow.svg",
+      "file": "1 SVG file",
+      "payhip_key": "GPXsx",
+      "buy_type": "embed",
+      "description": "Boho rainbow with a rising sun. Warm and minimal — great for kids' rooms, shirts and stickers.",
+      "included": [
+        "SVG file — boho-rainbow.svg",
+        "Single-colour line art, transparent background",
+        "Works with Cricut, Silhouette and other cutting machines"
+      ],
+      "gallery": [
+        "assets/boho-rainbow.svg",
+        "assets/preview-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "moroccan-arch-frame",
+      "name": "Moroccan Arch Frame — SVG",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 3,
+      "image": "assets/moroccan-arch-frame.svg",
+      "file": "1 SVG file",
+      "payhip_key": "tVdGY",
+      "buy_type": "embed",
+      "description": "Moroccan horseshoe arch frame with a geometric border. Beautiful for signs, prints and invitations.",
+      "included": [
+        "SVG file — moroccan-arch-frame.svg",
+        "Single-colour line art, transparent background",
+        "Works with Cricut, Silhouette and other cutting machines"
+      ],
+      "gallery": [
+        "assets/moroccan-arch-frame.svg",
+        "assets/preview-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "colorful-zellige-pattern",
+      "name": "Colorful Zellige Pattern — PNG",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 3,
+      "image": "assets/colorful-zellige-pattern.png",
+      "file": "1 PNG file (1600 x 1600 px)",
+      "payhip_key": null,
+      "buy_type": "payhip",
+      "description": "Vibrant zellige eight-pointed stars in turquoise, cobalt blue, saffron and terracotta. High-resolution print art.",
+      "included": [
+        "High-resolution PNG — 1600 x 1600 px",
+        "Ready for printing, sublimation and digital use",
+        "Instant download after payment"
+      ],
+      "gallery": [
+        "assets/colorful-zellige-pattern.png",
+        "assets/preview2-colorful-1820x1214.png",
+        "assets/preview3-usage-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "marrakech-door",
+      "name": "Marrakech Door — PNG",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 3,
+      "image": "assets/marrakech-door.png",
+      "file": "1 PNG file (1600 x 1600 px)",
+      "payhip_key": null,
+      "buy_type": "payhip",
+      "description": "Ornate arched doorway with teal zellige tilework and carved plaster. A statement piece for any wall.",
+      "included": [
+        "High-resolution PNG — 1600 x 1600 px",
+        "Ready for printing, sublimation and digital use",
+        "Instant download after payment"
+      ],
+      "gallery": [
+        "assets/marrakech-door.png",
+        "assets/preview2-colorful-1820x1214.png",
+        "assets/preview3-usage-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "atlas-mountains-sunset",
+      "name": "Atlas Mountains at Sunset — PNG",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 3,
+      "image": "assets/atlas-mountains-sunset.png",
+      "file": "1 PNG file (1600 x 1600 px)",
+      "payhip_key": null,
+      "buy_type": "payhip",
+      "description": "The Atlas Mountains under a purple, orange and pink sunset sky. Calm, dramatic and full of colour.",
+      "included": [
+        "High-resolution PNG — 1600 x 1600 px",
+        "Ready for printing, sublimation and digital use",
+        "Instant download after payment"
+      ],
+      "gallery": [
+        "assets/atlas-mountains-sunset.png",
+        "assets/preview2-colorful-1820x1214.png",
+        "assets/preview3-usage-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "moroccan-lanterns",
+      "name": "Moroccan Lanterns — PNG",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 3,
+      "image": "assets/moroccan-lanterns.png",
+      "file": "1 PNG file (1600 x 1600 px)",
+      "payhip_key": null,
+      "buy_type": "payhip",
+      "description": "Glowing colourful lanterns with intricate metalwork on deep teal. Warm light for any room.",
+      "included": [
+        "High-resolution PNG — 1600 x 1600 px",
+        "Ready for printing, sublimation and digital use",
+        "Instant download after payment"
+      ],
+      "gallery": [
+        "assets/moroccan-lanterns.png",
+        "assets/preview2-colorful-1820x1214.png",
+        "assets/preview3-usage-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "moroccan-mosaic",
+      "name": "Moroccan Mosaic — PNG",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 3,
+      "image": "assets/moroccan-mosaic.png",
+      "file": "1 PNG file (1600 x 1600 px)",
+      "payhip_key": null,
+      "buy_type": "payhip",
+      "description": "Moroccan mosaic tilework in blue, green, yellow and white. A bold pattern for prints and sublimation.",
+      "included": [
+        "High-resolution PNG — 1600 x 1600 px",
+        "Ready for printing, sublimation and digital use",
+        "Instant download after payment"
+      ],
+      "gallery": [
+        "assets/moroccan-mosaic.png",
+        "assets/preview2-colorful-1820x1214.png",
+        "assets/preview3-usage-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "desert-caravan-sunset",
+      "name": "Desert Caravan at Sunset — PNG",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 3,
+      "image": "assets/desert-caravan.png",
+      "file": "1 PNG file (1600 x 1600 px)",
+      "payhip_key": null,
+      "buy_type": "payhip",
+      "description": "A camel caravan crossing golden dunes at golden hour. A journey captured in warm desert light.",
+      "included": [
+        "High-resolution PNG — 1600 x 1600 px",
+        "Ready for printing, sublimation and digital use",
+        "Instant download after payment"
+      ],
+      "gallery": [
+        "assets/desert-caravan.png",
+        "assets/preview2-colorful-1820x1214.png",
+        "assets/preview3-usage-1820x1214.png"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "complete-svg-bundle",
+      "name": "Complete SVG Bundle — All 6 Cutting Files",
+      "category": "bundles",
+      "category_label": "Bundles",
+      "price": 9,
+      "image": "assets/bundle-svg-preview.png",
+      "file": "ZIP with 6 SVG files",
+      "payhip_key": "89TBu",
+      "buy_type": "embed",
+      "description": "All 6 Moroccan-inspired SVG cutting files in one ZIP — zellige star, mandala, eucalyptus, crescent & stars, boho rainbow and arch frame. Save 50% vs buying separately.",
+      "included": [
+        "All 6 SVG cutting files in one ZIP",
+        "Single-colour line art, transparent backgrounds",
+        "Works with Cricut, Silhouette and other cutting machines"
+      ],
+      "gallery": [
+        "assets/bundle-svg-preview.png"
+      ],
+      "badge": "Best value — save $9"
+    },
+    {
+      "slug": "complete-colorful-prints-bundle",
+      "name": "Complete Colorful Prints Bundle — All 6 PNGs",
+      "category": "bundles",
+      "category_label": "Bundles",
+      "price": 12,
+      "image": "assets/bundle-prints-preview.png",
+      "file": "ZIP with 6 PNG files",
+      "payhip_key": null,
+      "buy_type": "payhip",
+      "description": "All 6 full-colour Moroccan print designs in one ZIP — zellige pattern, Marrakech door, Atlas sunset, lanterns, mosaic and desert caravan. Save 50% vs buying separately.",
+      "included": [
+        "All 6 full-colour print designs in one ZIP",
+        "High-resolution PNGs — 1600 x 1600 px each",
+        "Ready for printing, sublimation and digital use"
+      ],
+      "gallery": [
+        "assets/bundle-prints-preview.png"
+      ],
+      "badge": "Best value — save $6"
+    }
+  ]
+}

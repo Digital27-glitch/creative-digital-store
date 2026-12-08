@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "planners",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 5
+      "product_count": 6
     },
     {
       "slug": "spreadsheets",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "cards-stationery",
@@ -3886,6 +3886,139 @@
         "assets/previews/fourth-of-july-svg-bundle/preview-1.jpg",
         "assets/previews/fourth-of-july-svg-bundle/preview-2.jpg",
         "assets/previews/fourth-of-july-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "road-trip-activity-pack",
+      "name": "Road Trip Activity Pack for Kids — 24 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/road-trip-activity-pack-cover.png",
+      "file": "ZIP with 24-page US Letter PDF + README",
+      "payhip_key": "Gvjyx",
+      "buy_type": "embed",
+      "description": "Keep children busy on the road with this 24-page car-trip activity pack for ages 4 to 10. The license-plate game lists all 50 US states to spot, and road-trip bingo has 24 words plus a FREE space. A 12-item scavenger hunt and an I Spy page — five cars, three trucks, six trees, four road signs, and three clouds — keep eyes on the window. Two word searches cover on-the-road and car-trip words, with eight words in each grid, and two mazes send the car to the gas station and then to the hotel. Three colouring pages feature a car on the road, a camper van, and road signs and mountains. Children can connect the dots to reveal a car, fill in two travel journal pages, and draw in four blank frames from the drawing prompts. Eight I Spy cards cut out for car games, plus a word scramble, finish the pattern, colour by number, and a 12-card memory game, with an answer key for parents and a Road Trip Star certificate. Print at home on US Letter paper. The artwork is simple line art, and the pack has not been play-tested by a real child. Please note: the artwork is simple programmatic line art, not hand-drawn. Younger children may need a grown-up's help with the trickier maze and the word searches. The trees are three overlapping circles on a trunk, by design for ages 4–10.",
+      "short": "24-page road trip activity pack for ages 4–10: license-plate game, bingo, scavenger hunt, word searches, mazes, colouring pages, travel journals, certificate.",
+      "seo_title": "Road Trip Activity Pack for Kids — 24 Pages",
+      "meta": "24-page road trip activity pack for ages 4–10: license-plate game, bingo, scavenger hunt, word searches, mazes, colouring pages, travel journals, certificate.",
+      "keywords": [
+        "road trip activity pack kids",
+        "car trip activities for kids printable",
+        "road trip bingo for kids",
+        "license plate game printable",
+        "kids travel journal printable",
+        "road trip scavenger hunt kids",
+        "car activities for kids ages 4-10",
+        "road trip word search kids",
+        "kids road trip colouring pages",
+        "travel activity pack kids printable",
+        "road trip games for kids car",
+        "printable road trip pack kids"
+      ],
+      "included": [
+        "24-page printable PDF (US Letter)",
+        "License-plate game with all 50 US states, bingo, scavenger hunt",
+        "2 word searches, 2 mazes, 3 colouring pages, connect the dots",
+        "Travel journals, drawing prompts, memory game, answer key + Road Trip Star certificate",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/road-trip-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/road-trip-activity-pack/preview-1.jpg",
+        "assets/previews/road-trip-activity-pack/preview-2.jpg",
+        "assets/previews/road-trip-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "fathers-day-coloring-pages",
+      "name": "Father's Day Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/fathers-day-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (300 DPI) + A4 + US Letter PDFs (25 pages each) + README",
+      "payhip_key": "K7j84",
+      "buy_type": "embed",
+      "description": "Celebrate Dad with 25 original Father's Day colouring pages, ready to print at home. Every page is a clean black outline on white, drawn for crayons, coloured pencils and markers, with no grey shading and no colour to work around. The set includes big neckties and bow ties, handlebar moustaches in six styles, a tool bench with a hammer, wrench, screwdriver, saw and toolbox, a kettle barbecue grill, fishing rods with fish and waves, a generic sedan, a steaming coffee mug with beans, gift boxes, a crown and stars. Six pages have large outline letters to colour in: Best Dad, Happy Father's Day, Love You Dad, Thank You Dad, World's Best Dad and Dad, plus a moustache mandala, a tie rack and a wreath page. Each page comes as a 300 DPI JPG at 2480 by 3508 pixels, and the whole set is also included as a 25-page A4 PDF and a 25-page US Letter PDF, so you can print one page or the whole book. Perfect for Father's Day cards, classroom gifts, dad's day parties and keepsakes. Please note: the pages are simple programmatic line art, not hand-drawn. Some pages are intentionally sparse, and overlapping outlines are part of the style. The US Letter PDF is A4 artwork resized, so its margins differ slightly from the A4 PDF. No live print test was done.",
+      "short": "25 Father's Day colouring pages for kids: ties, moustaches, tools, grills, fishing, cars, gifts and Best Dad lettering, in A4 and US Letter PDFs at 300 DPI.",
+      "seo_title": "Father's Day Coloring Pages — 25 Pages for Kids",
+      "meta": "25 Father's Day colouring pages for kids: ties, moustaches, tools, grills, fishing, cars, gifts and Best Dad lettering, in A4 and US Letter PDFs at 300 DPI.",
+      "keywords": [
+        "fathers day coloring pages",
+        "father's day colouring pages printable",
+        "best dad coloring page",
+        "happy fathers day coloring pages",
+        "fathers day coloring pages for kids",
+        "printable fathers day coloring pages",
+        "dad coloring page",
+        "fathers day coloring book printable",
+        "moustache coloring page",
+        "fishing coloring page for dad",
+        "tie coloring page",
+        "thank you dad coloring page"
+      ],
+      "included": [
+        "25 individual JPGs (2480×3508, 300 DPI)",
+        "25-page A4 PDF + 25-page US Letter PDF",
+        "Best Dad lettering pages for colouring",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/fathers-day-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/fathers-day-coloring-pages/preview-1.jpg",
+        "assets/previews/fathers-day-coloring-pages/preview-2.jpg",
+        "assets/previews/fathers-day-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-wall-art",
+      "name": "Summer Printable Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/summer-wall-art-cover.png",
+      "file": "ZIP with 40 JPGs (300 DPI, 8 designs × 5 ratios) + 8 US Letter PDFs + README",
+      "payhip_key": "D9aZl",
+      "buy_type": "embed",
+      "description": "Brighten any room with 8 original printable summer posters, each in 5 sizes to fit the frames you already own. The set includes a smiling sun over blue waves that says \"Sunshine\", a palm tree beach scene with a beach ball that says \"Beach Day\", a tall glass of fresh lemonade with a lemon wheel and a striped straw, big \"Hello SUMMER\" lettering with sun, sea and sand, a striped beach umbrella scene with a bucket and towel that says \"Summer Vibes\", a striped surfboard that says \"Ride the Waves\", two ice cream cones and a popsicle that say \"Sweet Summer\", and a seashell and starfish arrangement that says \"Beach Treasures\". Every poster is a 300 DPI JPG in 4x5, 3x4, 2x3, 5x7 and US Letter ratios, plus a ready-to-print one-page US Letter PDF per design. At full 300 DPI sharpness the files print at 8 by 10, 8 by 10.7, 8 by 12, 8.3 by 11.7 and 8.5 by 11 inches, and each ratio also fits larger standard frames. They suit living rooms, bedrooms, kids' rooms, classrooms and beach houses. The art is flat programmatic illustration in bright summer colours, not hand-drawn or photographic. Please note: larger frame sizes are ratio guidance only — printing above the native 300 DPI size means lower DPI. No live print test was done.",
+      "short": "8 bright summer wall art posters in 5 sizes each: smiling sun, palm beach, lemonade, Hello Summer lettering, umbrella, surfboard, ice cream, seashells.",
+      "seo_title": "Summer Printable Wall Art - 8 Posters, 5 Sizes Each",
+      "meta": "8 bright summer wall art posters in 5 sizes each: smiling sun, palm beach, lemonade, Hello Summer lettering, umbrella, surfboard, ice cream, seashells.",
+      "keywords": [
+        "summer wall art printable",
+        "summer posters printable",
+        "beach wall art printable",
+        "hello summer poster",
+        "summer printable art",
+        "beach poster print",
+        "summer home decor printable",
+        "palm tree wall art",
+        "lemonade poster print",
+        "surfboard wall art",
+        "seashell wall art",
+        "summer classroom decor"
+      ],
+      "included": [
+        "40 JPGs (300 DPI, 8 designs × 5 ratios)",
+        "8 ready-to-print one-page US Letter PDFs",
+        "Native 300 DPI print sizes 8×10 to 8.5×11 in",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/summer-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-wall-art/preview-1.jpg",
+        "assets/previews/summer-wall-art/preview-2.jpg",
+        "assets/previews/summer-wall-art/preview-3.jpg"
       ],
       "badge": null
     }

@@ -101,7 +101,7 @@
       "meta": "Seamless digital papers: Mediterranean olives, lemons and Moroccan tiles, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
       "alt": "Patterns & Backgrounds — Mediterranean seamless digital papers",
       "image": "assets/categories/patterns.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "mockups",
@@ -141,7 +141,7 @@
       "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
       "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "courses",
@@ -161,6 +161,16 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
+      "product_count": 1
+    },
+    {
+      "slug": "cards-stationery",
+      "name": "Cards & Stationery",
+      "status": "live",
+      "desc": "Printable greeting cards, gift tags and stationery — half-fold cards with inside messages and matching tags for gifts, flowers and celebrations.",
+      "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
+      "alt": "Cards & Stationery — printable greeting cards and gift tags",
+      "image": "assets/categories/cards-stationery.jpg",
       "product_count": 1
     }
   ],
@@ -1203,6 +1213,140 @@
         "assets/previews/small-business-kit/preview-2.jpg",
         "assets/previews/small-business-kit/preview-3.jpg",
         "assets/previews/small-business-kit/preview-4.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "valentines-cards",
+      "name": "Valentine's Day Printable Cards & Gift Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 5,
+      "image": "assets/valentines-cards-cover.png",
+      "file": "ZIP with 2 print-ready PDFs (13-page cards PDF + 3-page tags PDF) + 24 individual 300 DPI PNGs",
+      "payhip_key": "Y6b4l",
+      "buy_type": "embed",
+      "description": "Say it with a card you printed yourself. This set gives you 24 Valentine's Day designs in one matching palette of blush pink, deep red, cream and sage: 12 half-fold greeting cards and 12 gift tags. Each card prints on one US Letter sheet — the front design on the top half and a short inside message on the bottom half, with a dashed fold line, folding to a generous 8.5 by 5.5 inches. Messages include Happy Valentine's Day, Be Mine, With Love, You Are Loved, My Valentine, Love You Always, Forever Yours, To My Sweetheart, All My Love, You and Me, Sweetheart and XOXO, each with its own inside message. The 12 gift tags print 9 to a sheet with cut guides, a marked punch hole and To and From lines, ready for gifts, gift bags, flowers and chocolate boxes. You also get every design as an individual 300 DPI PNG, so you can print single cards or tags, or use them in your own craft projects. Print at home on card or heavy paper, as many times as you like, for personal use. A sweet, simple way to make Valentine's Day, 14 February 2027, feel personal. Please note: the artwork is programmatic vector-style illustration, not hand-drawn art; the card art is raster inside the PDFs, so the wording cannot be edited; and the half-fold cards are larger than standard A2 size.",
+      "short": "24 printable Valentine's Day cards and gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags. Print at home on US Letter paper.",
+      "seo_title": "Valentine's Day Printable Cards & Gift Tags — 24 Designs",
+      "meta": "24 printable Valentine's Day cards and gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags. Print at home on US Letter paper.",
+      "keywords": [
+        "valentines day cards printable",
+        "printable valentines cards",
+        "valentines day gift tags printable",
+        "valentines cards print at home",
+        "valentines day cards for him",
+        "valentines day cards for her",
+        "printable gift tags valentines",
+        "half fold valentines card",
+        "valentines day printables",
+        "valentines card with inside message",
+        "romantic valentines cards printable",
+        "valentines tags to from"
+      ],
+      "included": [
+        "2 print-ready PDFs (13-page cards PDF + 3-page tags PDF, US Letter)",
+        "12 half-fold cards with inside messages",
+        "12 gift tags with To/From lines",
+        "24 individual 300 DPI PNGs"
+      ],
+      "gallery": [
+        "assets/valentines-cards-cover.png"
+      ],
+      "previews": [
+        "assets/previews/valentines-cards/preview-1.jpg",
+        "assets/previews/valentines-cards/preview-2.jpg",
+        "assets/previews/valentines-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "savings-challenge",
+      "name": "Savings Challenge Bundle",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 6,
+      "image": "assets/savings-challenge-cover.png",
+      "file": "ZIP with 14-page printable savings-challenge PDF (US Letter)",
+      "payhip_key": "g9SEb",
+      "buy_type": "embed",
+      "description": "Start saving with a challenge that fits your budget. This 14-page Savings Challenge Bundle gives you seven printable savings challenges in one download: the classic 52-week challenge, where you save $1 in week 1, $2 in week 2 and so on up to $52 in week 52 — $1,378 saved in a year; the 100-envelope challenge, where you fill envelopes numbered $1 to $100 and save $5,050; a gentle 30-day challenge that adds up to $465; a monthly tracker that saves $1,200 over 12 months at $100 a month; a payday challenge of $40 from each of 26 paydays, worth $1,040; a 60-day $5-a-day challenge worth $300; and an emergency-fund tracker that builds a $1,000 safety net in 20 steps of $50. A 30-day no-spend tracker and a savings-goals page round out the bundle. Every tracker has checkboxes and a date line so you can tick off each save as you go. Print at home on US Letter paper and reprint the pages whenever you start a challenge again. Instant download, for personal use. Please note: this is a print-and-write bundle — it is NOT hyperlinked and NOT fillable. All amounts are plain US dollars, and the no-spend tracker has no pre-printed total — write in your own.",
+      "short": "Printable savings challenge bundle: 52-week challenge ($1,378), 100-envelope challenge ($5,050), plus 30-day, monthly and payday trackers. Print at home.",
+      "seo_title": "Savings Challenge Bundle | 52-Week & 100-Envelope Trackers",
+      "meta": "Printable savings challenge bundle: 52-week challenge ($1,378), 100-envelope challenge ($5,050), plus 30-day, monthly and payday trackers. Print at home.",
+      "keywords": [
+        "savings challenge bundle",
+        "52 week savings challenge printable",
+        "100 envelope challenge",
+        "30 day savings challenge",
+        "monthly savings tracker",
+        "emergency fund tracker",
+        "payday savings challenge",
+        "no spend tracker printable",
+        "savings tracker printable",
+        "money saving challenge pdf",
+        "printable savings challenge",
+        "save money challenge"
+      ],
+      "included": [
+        "14-page printable PDF (US Letter)",
+        "52-week challenge",
+        "100-envelope challenge",
+        "30-day, monthly, payday & 60-day challenges",
+        "emergency fund & no-spend trackers",
+        "savings goals page"
+      ],
+      "gallery": [
+        "assets/savings-challenge-cover.png"
+      ],
+      "previews": [
+        "assets/previews/savings-challenge/preview-1.jpg",
+        "assets/previews/savings-challenge/preview-2.jpg",
+        "assets/previews/savings-challenge/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "vintage-botanical-papers",
+      "name": "Vintage Botanical Digital Papers",
+      "category": "patterns",
+      "category_label": "Patterns & Backgrounds",
+      "price": 5,
+      "image": "assets/vintage-botanical-papers-cover.png",
+      "file": "ZIP with 24 JPG digital papers (3600×3600 px, 300 DPI) + contact sheet",
+      "payhip_key": "1DJtb",
+      "buy_type": "embed",
+      "description": "Bring an old herbarium into your crafts with this set of 24 vintage botanical digital papers. Each sheet is a full 3600×3600 JPG at 300 DPI, in a muted palette of faded greens, dusty rose, cream and sepia. Four plant families share the set — ferns and eucalyptus, roses and peonies, lavender and wildflowers, and berries and branches — each in six different layouts: a classic repeating pattern, a dense mini pattern, a large-scale detail sheet, a framed centrepiece, a corner-sprig paper, and a scattered-sprig paper. Use them as scrapbook backgrounds, junk journal pages, card fronts, gift wrap, decoupage, or digital collage layers. The pattern, framed, corner and scatter designs tile cleanly edge to edge; the four large-scale detail sheets are best used as single sheets rather than tiled. Print at home on any paper you like, or use them straight in your design software. Instant download, for personal use.",
+      "short": "24 vintage botanical digital papers in faded greens, dusty rose, cream and sepia: ferns, roses, lavender, wildflowers and berries. 3600×3600 JPGs at 300 DPI.",
+      "seo_title": "Vintage Botanical Digital Papers | 24 JPGs, 3600×3600",
+      "meta": "24 vintage botanical digital papers in faded greens, dusty rose, cream and sepia: ferns, roses, lavender, wildflowers and berries. 3600×3600 JPGs at 300 DPI.",
+      "keywords": [
+        "vintage botanical digital paper",
+        "botanical scrapbook paper",
+        "vintage floral digital paper",
+        "junk journal paper",
+        "herbarium digital paper",
+        "botanical background JPG",
+        "vintage rose paper",
+        "lavender digital paper",
+        "fern scrapbook paper",
+        "printable botanical paper",
+        "vintage ephemera paper",
+        "floral digital paper pack"
+      ],
+      "included": [
+        "24 JPG digital papers (3600×3600 px, 300 DPI)",
+        "4 plant families × 6 layouts",
+        "contact sheet showing all 24 designs"
+      ],
+      "gallery": [
+        "assets/vintage-botanical-papers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/vintage-botanical-papers/preview-1.jpg",
+        "assets/previews/vintage-botanical-papers/preview-2.jpg",
+        "assets/previews/vintage-botanical-papers/preview-3.jpg",
+        "assets/previews/vintage-botanical-papers/preview-4.jpg"
       ],
       "badge": null
     }

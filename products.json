@@ -6,114 +6,152 @@
     {
       "slug": "svg-cutting-files",
       "name": "SVG Cutting Files",
-      "status": "soon",
+      "status": "live",
       "desc": "Single-colour SVG cutting files for Cricut & Silhouette — vinyl, stickers, shirts, mugs and paper crafts.",
+      "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
+      "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "colorful-prints",
       "name": "Colorful Prints",
-      "status": "soon",
-      "desc": "Full-colour Moroccan-inspired print art — high-resolution PNGs for walls, sublimation and gifts.",
+      "status": "live",
+      "desc": "Full-colour printable wall art — coordinated poster sets in 5 print sizes at 300 DPI for walls, gifts and home decor.",
+      "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
+      "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "planners",
       "name": "Planners & Journals",
       "status": "live",
       "desc": "Printable daily, weekly and monthly planners, journals, habit trackers and calendars — plan your days beautifully.",
+      "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
+      "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "templates",
       "name": "Templates",
-      "status": "soon",
+      "status": "live",
       "desc": "Ready-made templates for business, school and home — flyers, presentations, invoices, checklists and more.",
+      "meta": "Business templates: investor-ready pitch decks in 6 colour themes, 40 slides each, editable PowerPoint + PDF. Present with confidence.",
+      "alt": "Templates — business pitch deck templates",
       "image": "assets/categories/templates.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "cv-resume",
       "name": "CV & Resume Templates",
-      "status": "soon",
+      "status": "live",
       "desc": "Professional CV and resume templates that get noticed — clean, modern layouts, easy to edit.",
+      "meta": "ATS-friendly resume templates: 5 designs with matching cover letters and references pages in Word & PDF, US Letter & A4. Land more interviews.",
+      "alt": "CV & Resume Templates — ATS-friendly resume designs",
       "image": "assets/categories/cv-resume.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "books",
       "name": "Books & eBooks",
       "status": "live",
       "desc": "Ebooks and digital books. Our first book, Echo of the Mountain, is available now as an ebook.",
+      "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
+      "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
       "product_count": 1
     },
     {
       "slug": "stickers",
       "name": "Stickers",
-      "status": "soon",
+      "status": "live",
       "desc": "Printable sticker packs and sheets for planners, laptops, bottles, notebooks and gifts.",
+      "meta": "Digital planner stickers for GoodNotes & Notability: 300 functional PNG stickers with transparent backgrounds, plus printable sheets. Instant download.",
+      "alt": "Stickers — digital planner sticker packs",
       "image": "assets/categories/stickers.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "png-clip-art",
       "name": "PNG Images & Clip Art",
-      "status": "soon",
+      "status": "live",
       "desc": "Transparent PNG clip art and illustrations for crafts, cards, invitations and digital design.",
+      "meta": "Transparent PNG clip art: watercolor wildflowers and more at 300 DPI. Ready for crafts, invitations, sublimation and digital design.",
+      "alt": "PNG Images & Clip Art — watercolor wildflower clipart",
       "image": "assets/categories/png-clip-art.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "fonts",
       "name": "Fonts",
-      "status": "soon",
-      "desc": "Hand-picked display, script and decorative fonts for crafts, branding and invitations.",
+      "status": "live",
+      "desc": "Hand-lettered script alphabet artwork — individual letter SVGs and monogram frames for Cricut, invitations and gifts. Letter artwork, not an installable font.",
+      "meta": "Hand-lettered script alphabet artwork: individual letter SVGs and monogram frames for Cricut, invitations and gifts. Letter artwork, not a font.",
+      "alt": "Fonts — hand-lettered script alphabet artwork",
       "image": "assets/categories/fonts.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "patterns",
       "name": "Patterns & Backgrounds",
-      "status": "soon",
+      "status": "live",
       "desc": "Seamless patterns and backgrounds for print, fabric, wrapping paper and digital design.",
+      "meta": "Seamless digital papers: Mediterranean olives, lemons and Moroccan tiles, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
+      "alt": "Patterns & Backgrounds — Mediterranean seamless digital papers",
       "image": "assets/categories/patterns.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "mockups",
       "name": "Mockups",
-      "status": "soon",
+      "status": "live",
       "desc": "Realistic product, apparel and device mockups to present your designs like a professional.",
+      "meta": "T-shirt mockups: flat lay, folded and hanger shots of a plain unbranded tee, with transparent placement overlays for Canva & Photoshop.",
+      "alt": "Mockups — flat-lay t-shirt mockups",
       "image": "assets/categories/mockups.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "social-media",
       "name": "Social Media Templates",
       "status": "live",
       "desc": "Instagram and Facebook post, story and banner templates — ready to customize and post.",
+      "meta": "Instagram templates for coaches & creators: feed posts, stories and carousels in a warm neutral style, ready to post with an editable PowerPoint source.",
+      "alt": "Social Media Templates — Instagram templates for coaches",
       "image": "assets/categories/social-media.jpg",
       "product_count": 1
     },
     {
       "slug": "coloring-pages",
       "name": "Coloring Pages",
-      "status": "soon",
+      "status": "live",
       "desc": "Printable coloring pages for kids and adults — mandalas, animals, flowers and more.",
+      "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
+      "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 0
+      "product_count": 1
     },
     {
       "slug": "spreadsheets",
       "name": "Spreadsheets & Budget Trackers",
       "status": "live",
       "desc": "Budget trackers and spreadsheets for Excel and Google Sheets — take control of your money.",
+      "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
+      "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
       "product_count": 1
+    },
+    {
+      "slug": "courses",
+      "name": "Courses",
+      "status": "live",
+      "desc": "Original mini-courses: written PDF lessons plus printable worksheets — no video. Learn planning, spreadsheets and selling digital products.",
+      "meta": "Original mini-courses: written PDF lessons + printable worksheets — no video. Learn planning, spreadsheets and selling digital products.",
+      "alt": "Courses — original PDF mini-courses",
+      "image": "assets/categories/courses.jpg",
+      "product_count": 3
     }
   ],
   "products": [
@@ -127,7 +165,24 @@
       "file": "ZIP with 100-page PDF + 300 sticker PNGs + 5 covers",
       "payhip_key": "U8CB3",
       "buy_type": "embed",
-      "description": "100-page hyperlinked digital planner for 2027 for GoodNotes and Notability. Daily, weekly, monthly and yearly views, habit tracker, budget tracker, meal planner, goal pages, plus 300 digital stickers and 5 covers.",
+      "description": "Stay organised in 2027 with a digital planner built for the way ADHD brains work. This 100-page hyperlinked PDF is made for GoodNotes and Notability on iPad: tap the top navigation bar to jump between Home, Year, Months, Weeks, Days, Trackers and Notes — over 1,000 working links keep everything one tap away. Plan your year at a glance, then zoom into 12 monthly pages, 24 weekly spreads and 24 daily pages with Top 3 priorities, hourly schedules, gratitude and mood check-ins. Undated daily, weekly and monthly templates can be copied as often as you like. Habit, budget, savings and debt trackers, meal planners, goal pages, brain dumps, sleep and mood logs, a reading log and a Year in Review round out the year. You also get 300 pre-cropped transparent stickers — labels, shapes, washi tape, date covers and icons — and 5 calm cover designs to choose from. Dated pages are sampled across the year (24 daily and 24 weekly pages) with undated templates for the rest, so the planner stays light and fast. Instant download; no shipping, no waiting.",
+      "short": "Hyperlinked ADHD digital planner for 2027: 100 pages for GoodNotes & Notability, with daily, weekly & monthly views, habit & budget trackers, and 300 stickers.",
+      "seo_title": "ADHD Digital Planner 2027 - Hyperlinked PDF for GoodNotes",
+      "meta": "Hyperlinked ADHD digital planner for 2027: 100 pages for GoodNotes & Notability, with daily, weekly & monthly views, habit & budget trackers, and 300 stickers.",
+      "keywords": [
+        "adhd planner",
+        "digital planner 2027",
+        "hyperlinked planner",
+        "goodnotes planner",
+        "notability planner",
+        "adhd planner pdf",
+        "digital planner ipad",
+        "planner with stickers",
+        "daily planner 2027",
+        "weekly planner digital",
+        "habit tracker planner",
+        "budget planner pdf"
+      ],
       "included": [
         "100-page hyperlinked PDF for GoodNotes & Notability",
         "Daily, weekly, monthly and yearly views for 2027",
@@ -136,6 +191,12 @@
       ],
       "gallery": [
         "assets/adhd-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/adhd-planner-2027/preview-1.jpg",
+        "assets/previews/adhd-planner-2027/preview-2.jpg",
+        "assets/previews/adhd-planner-2027/preview-3.jpg",
+        "assets/previews/adhd-planner-2027/preview-4.jpg"
       ],
       "badge": null
     },
@@ -149,7 +210,24 @@
       "file": "ZIP with spreadsheet + quick-start guide",
       "payhip_key": "fNKDk",
       "buy_type": "embed",
-      "description": "Complete money planner spreadsheet for 2027 with 12 tabs: monthly dashboard, annual budget, bill tracker, debt snowball payoff, savings goals, paycheck planner, subscriptions tracker, net worth and more. Works in Excel and Google Sheets. Includes a quick-start guide.",
+      "description": "Take control of your money in 2027 with one workbook that does the maths for you. This 12-tab spreadsheet works in Excel and Google Sheets: a Monthly Dashboard that updates from your expense log, an Annual Budget across 3 income and 12 expense categories, a Bill Tracker with overdue flags, a Debt Snowball payoff plan, Savings Goals with months-to-goal, a Paycheck Planner, a Subscriptions Tracker that shows what cancelling saves you, Net Worth tracking, an Expense Log, an Emergency Fund planner and a Yearly Summary. All 363 formulas were recalculated and verified error-free, and every function used is Google Sheets compatible — no macros, no Excel-only tricks. Realistic sample data is already filled in so you can see how it works, with yellow cells marking where your own numbers go. A 3-page quick-start guide walks you through setup, importing into Google Sheets, and replacing the sample data. Just open it, add your numbers, and watch the year take shape.",
+      "short": "Take control of your money in 2027: a 12-tab budget spreadsheet for Excel & Google Sheets with a dashboard, bill tracker, debt snowball and savings goals.",
+      "seo_title": "Money Planner Spreadsheet 2027 - Excel & Google Sheets",
+      "meta": "Take control of your money in 2027: a 12-tab budget spreadsheet for Excel & Google Sheets with a dashboard, bill tracker, debt snowball and savings goals.",
+      "keywords": [
+        "budget spreadsheet",
+        "money planner 2027",
+        "excel budget template",
+        "google sheets budget",
+        "debt snowball spreadsheet",
+        "savings tracker",
+        "bill tracker spreadsheet",
+        "paycheck planner",
+        "net worth tracker",
+        "personal finance spreadsheet",
+        "monthly budget template",
+        "expense tracker excel"
+      ],
       "included": [
         "Excel spreadsheet (.xlsx) with 12 tabs",
         "Monthly dashboard, annual budget, bill tracker, debt snowball payoff, savings goals and more",
@@ -158,6 +236,11 @@
       ],
       "gallery": [
         "assets/money-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/money-planner-2027/preview-1.jpg",
+        "assets/previews/money-planner-2027/preview-2.jpg",
+        "assets/previews/money-planner-2027/preview-3.jpg"
       ],
       "badge": null
     },
@@ -171,7 +254,24 @@
       "file": "ZIP with 80 PNGs + editable PPTX + usage guide",
       "payhip_key": "7BQAw",
       "buy_type": "embed",
-      "description": "60 Instagram templates for coaches and creators: 30 feed posts, 20 stories, 10 carousels. High-resolution PNG files plus an editable PowerPoint source (80 slides) and a usage guide.",
+      "description": "Post consistently without staring at a blank screen. This kit gives coaches and creators 60 ready-to-use Instagram designs in a warm, neutral style — cream, beige, terracotta and sage — so your feed looks calm, professional and unmistakably yours. You get 30 feed posts (quotes, tip lists, prompts, mini-lessons and calls to action), 20 stories (polls, Q&A, link stickers, countdowns, tips, quotes and behind-the-scenes frames) and 10 three-slide carousels on topics like morning habits, beating burnout, content pillars and pricing your services. Every design arrives as a high-resolution PNG (feed and carousels 1080×1350, stories 1080×1920), plus a fully editable 80-slide PowerPoint source — one slide per image, so you can change the text, colours and your handle in minutes. A 4-page usage guide covers customising, exporting and a 4-week posting plan. Just add your brand name and handle, and start posting.",
+      "short": "60 Instagram templates for coaches & creators: 30 feed posts, 20 stories and 10 carousels as high-res PNGs, plus an editable 80-slide PowerPoint source.",
+      "seo_title": "Instagram Templates for Coaches - 60 Post & Story Designs",
+      "meta": "60 Instagram templates for coaches & creators: 30 feed posts, 20 stories and 10 carousels as high-res PNGs, plus an editable 80-slide PowerPoint source.",
+      "keywords": [
+        "instagram templates",
+        "instagram post templates",
+        "instagram story templates",
+        "instagram carousel templates",
+        "coach instagram kit",
+        "content creator templates",
+        "social media templates",
+        "instagram kit for coaches",
+        "editable instagram templates",
+        "instagram templates powerpoint",
+        "instagram growth templates",
+        "instagram templates bundle"
+      ],
       "included": [
         "60 templates: 30 feed posts, 20 stories, 10 carousels (3 slides each)",
         "High-resolution PNG files (1080 x 1350 / 1080 x 1920)",
@@ -180,6 +280,11 @@
       ],
       "gallery": [
         "assets/instagram-kit-coaches-cover.png"
+      ],
+      "previews": [
+        "assets/previews/instagram-kit-coaches/preview-1.jpg",
+        "assets/previews/instagram-kit-coaches/preview-2.jpg",
+        "assets/previews/instagram-kit-coaches/preview-3.jpg"
       ],
       "badge": null
     },
@@ -194,6 +299,23 @@
       "payhip_key": "IPKbH",
       "buy_type": "embed",
       "description": "When Emily and Yousef's marriage begins to fracture under the weight of two careers, two cultures, and the question of children, they agree on one last chance: a journey to Yousef's remote village in Morocco's Atlas Mountains, the place that shaped him and that Emily has never truly understood. But the mountains have other plans. A sudden storm strands them far from the road, and they find shelter with a mountain family whose warmth, faith, and traditions challenge everything Emily believed about freedom, love, and family. Through the eyes of a shepherd boy named Ali and the quiet wisdom of his mother, Khadija, Emily begins to see her husband — and herself — in a new light. Echo of the Mountain is a tender, sweeping story of a marriage tested by distance and difference, and of the unexpected grace that can be found in a stranger's home. A contemporary romance and cross-cultural family saga about belonging, forgiveness, and the long road back to each other — from the Atlas Mountains to Marrakech.",
+      "short": "A contemporary romance and cross-cultural family saga: when Emily and Yousef's marriage begins to fracture, one last journey to his Atlas Mountain village — and a storm that strands them with a mountain family — changes everything. From the Atlas Mountains to Marrakech.",
+      "seo_title": "Echo of the Mountain - A Contemporary Romance Novel",
+      "meta": "A marriage on the edge. A storm in the Atlas Mountains. A mountain family that changes everything. Contemporary romance and family saga by Rachid Sayagh.",
+      "keywords": [
+        "echo of the mountain",
+        "contemporary romance novel",
+        "multicultural romance",
+        "interracial romance books",
+        "morocco novel",
+        "atlas mountains fiction",
+        "marriage reconciliation novel",
+        "family saga books",
+        "literary fiction",
+        "cross cultural romance",
+        "moroccan culture fiction",
+        "rachid sayagh"
+      ],
       "included": [
         "EPUB ebook — Echo of the Mountain, by Rachid Sayagh",
         "Contemporary romance / cross-cultural family saga",
@@ -203,6 +325,607 @@
       ],
       "gallery": [
         "assets/echo-of-the-mountain-cover.png"
+      ],
+      "previews": [
+        "assets/previews/echo-of-the-mountain/preview-1.jpg",
+        "assets/previews/echo-of-the-mountain/preview-2.jpg",
+        "assets/previews/echo-of-the-mountain/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "quotes-svg-bundle",
+      "name": "Inspirational Quotes SVG Bundle — 50 Motivational Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 9,
+      "image": "assets/quotes-svg-bundle-cover.png",
+      "file": "ZIP with 50 designs in SVG, PNG, DXF & EPS + PDF preview sheet",
+      "payhip_key": "eMJBF",
+      "buy_type": "embed",
+      "description": "Fill your shop, your shirts and your walls with words people want to keep. This bundle packs 50 original inspirational quote designs — motivational, faith, family and funny — each supplied in four formats: SVG, PNG, DXF and EPS, 200 files in total. Every design is a clean, single-colour, cut-ready file that works with Cricut, Silhouette and other cutting machines, and the PNGs are ready for print, sublimation and digital use. Turn them into t-shirts, mugs, tumblers, decals, signs, cards, tote bags and framed prints, or sell the finished items in your own shop. A full PDF preview sheet shows all 50 designs at a glance, so you always know exactly what you are getting. No trademarked phrases, no clip-art clutter — just honest, well-drawn lettering that cuts cleanly the first time. Instant download; made for finished products you sell as well as gifts.",
+      "short": "50 original inspirational quote cut files for Cricut & Silhouette: motivational, faith, family and funny designs in SVG, PNG, DXF and EPS formats. Ready to cut.",
+      "seo_title": "Inspirational Quote SVG Bundle - 50 Cut Files for Cricut",
+      "meta": "50 original inspirational quote cut files for Cricut & Silhouette: motivational, faith, family and funny designs in SVG, PNG, DXF and EPS formats. Ready to cut.",
+      "keywords": [
+        "quote svg",
+        "inspirational svg bundle",
+        "motivational svg",
+        "svg bundle cricut",
+        "cricut svg files",
+        "silhouette svg",
+        "quote cut files",
+        "faith svg",
+        "funny quote svg",
+        "family quote svg",
+        "svg png dxf eps",
+        "vinyl decal svg"
+      ],
+      "included": [
+        "50 designs × SVG + PNG + DXF + EPS (200 files)",
+        "PDF preview sheet of all 50 designs"
+      ],
+      "gallery": [
+        "assets/quotes-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/quotes-svg-bundle/preview-1.jpg",
+        "assets/previews/quotes-svg-bundle/preview-2.jpg",
+        "assets/previews/quotes-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "boho-wall-art",
+      "name": "Boho Gallery Wall Art Set — 10 Coordinated Printable Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 9,
+      "image": "assets/boho-wall-art-cover.png",
+      "file": "2 ZIPs: 50 JPGs (10 designs × 5 sizes) + 10 PDFs + hanging guide",
+      "payhip_key": "aFusn",
+      "buy_type": "embed",
+      "description": "Give your walls a calm, collected look in an afternoon. This set of 10 coordinated boho posters shares one warm palette — terracotta, sage, sand, muted gold and cream — so the pieces hang together beautifully as a gallery wall or stand alone in any room. The designs mix sun arches, eucalyptus and pampas in vases, rainbows, palms, moons, wildflowers and a desert sunset, with a Moroccan arch window for a touch of wanderlust. Every poster comes in five print sizes (2:3, 3:4, 4:5, 11:14 and A4) as true 300 DPI JPGs, plus a matching PDF for each design, so you can print at home, at a print shop or online — up to 12×18 inches. A 4-page hanging guide shows three gallery layouts, the palette and step-by-step hanging tips. Download instantly, print, frame and enjoy.",
+      "short": "10 coordinated boho wall art posters in 5 print sizes at 300 DPI: terracotta, sage and sand botanical prints to build a gallery wall. Instant download.",
+      "seo_title": "Boho Gallery Wall Art Set - 10 Printable Posters 300 DPI",
+      "meta": "10 coordinated boho wall art posters in 5 print sizes at 300 DPI: terracotta, sage and sand botanical prints to build a gallery wall. Instant download.",
+      "keywords": [
+        "boho wall art",
+        "printable wall art",
+        "gallery wall set",
+        "boho posters printable",
+        "botanical wall art",
+        "terracotta wall art",
+        "boho home decor",
+        "printable posters",
+        "wall art set of 10",
+        "sage green wall art",
+        "boho nursery art",
+        "digital wall art download"
+      ],
+      "included": [
+        "10 designs × 5 print sizes (50 JPGs at 300 DPI + PDFs)",
+        "4-page hanging guide"
+      ],
+      "gallery": [
+        "assets/boho-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/boho-wall-art/preview-1.jpg",
+        "assets/previews/boho-wall-art/preview-2.jpg",
+        "assets/previews/boho-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "pitch-deck",
+      "name": "Modern Business Pitch Deck Template — 40 Slides",
+      "category": "templates",
+      "category_label": "Templates",
+      "price": 12,
+      "image": "assets/pitch-deck-cover.png",
+      "file": "ZIP with 6 PPTX + 6 PDFs (40 slides each) + usage guide",
+      "payhip_key": "Ogtny",
+      "buy_type": "embed",
+      "description": "Walk into your next investor meeting with a deck that looks like it cost a fortune. This template gives you 40 complete slides covering everything investors expect: cover, agenda, the problem, the problem in numbers, your solution, how it works, market opportunity and growth, product overview, key features, business model, revenue streams, traction, growth charts, key metrics, go-to-market, customer acquisition, competitive landscape, positioning, and more. You get the full deck in six colour themes — Midnight Navy, Emerald Growth, Sunset Coral, Royal Purple, Slate & Amber and Ocean Blue — each as an editable PowerPoint file and a matching PDF, so you can pick the look that fits your brand and present from either format. All slides are 16:9 widescreen with clean, standard fonts that open correctly anywhere. A 4-page usage guide lists every slide and the exact colour codes. Edit the text, drop in your numbers and logo, and present.",
+      "short": "Investor-ready 40-slide business pitch deck template in 6 colour themes: problem, solution, market, business model, traction and financials. PowerPoint + PDF.",
+      "seo_title": "Business Pitch Deck Template - 40 Slides, 6 Color Themes",
+      "meta": "Investor-ready 40-slide business pitch deck template in 6 colour themes: problem, solution, market, business model, traction and financials. PowerPoint + PDF.",
+      "keywords": [
+        "pitch deck template",
+        "business pitch deck",
+        "startup pitch deck",
+        "investor pitch deck",
+        "powerpoint pitch deck",
+        "pitch deck pptx",
+        "startup presentation template",
+        "business plan presentation",
+        "pitch deck slides",
+        "investor presentation template",
+        "modern pitch deck",
+        "pitch deck design"
+      ],
+      "included": [
+        "40 slides × 6 colour themes (6 PPTX + 6 PDFs)",
+        "4-page usage guide"
+      ],
+      "gallery": [
+        "assets/pitch-deck-cover.png"
+      ],
+      "previews": [
+        "assets/previews/pitch-deck/preview-1.jpg",
+        "assets/previews/pitch-deck/preview-2.jpg",
+        "assets/previews/pitch-deck/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "resume-bundle",
+      "name": "ATS-Friendly Resume Bundle — 5 Designs + Cover Letters",
+      "category": "cv-resume",
+      "category_label": "CV & Resume Templates",
+      "price": 7,
+      "image": "assets/resume-bundle-cover.png",
+      "file": "ZIP with 5 designs × (resume + cover letter + references) in DOCX + PDF, US Letter & A4",
+      "payhip_key": "bpCBD",
+      "buy_type": "embed",
+      "description": "Get past the robots and in front of real people. This bundle gives you five complete, ATS-friendly resume designs — minimalist, modern two-column, executive serif, tech/developer and creative — each built with clean layouts that applicant tracking systems can actually read. Every design includes a matching one-page resume, cover letter and references page, in both editable Word (DOCX) and ready-to-send PDF, in US Letter and A4 sizes. Each one is filled with realistic example content for a different profession — marketing manager, UX designer, operations VP, software engineer and brand designer — so you can see how a strong resume reads, then replace the text with your own story. No fancy tables or graphics that break in Word or confuse the software. Just clear, professional documents that help you land more interviews.",
+      "short": "5 ATS-friendly resume templates with matching cover letters and references pages in Word & PDF, US Letter & A4. Five modern designs, for every career.",
+      "seo_title": "ATS Resume Template Bundle - 5 Designs + Cover Letters",
+      "meta": "5 ATS-friendly resume templates with matching cover letters and references pages in Word & PDF, US Letter & A4. Five modern designs, for every career.",
+      "keywords": [
+        "resume template",
+        "ats resume template",
+        "professional resume template",
+        "cv template",
+        "resume bundle",
+        "cover letter template",
+        "modern resume template",
+        "executive resume template",
+        "resume template word",
+        "resume pdf template",
+        "job application template",
+        "resume references template"
+      ],
+      "included": [
+        "5 designs × resume + cover letter + references page",
+        "DOCX + PDF",
+        "US Letter & A4"
+      ],
+      "gallery": [
+        "assets/resume-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/resume-bundle/preview-1.jpg",
+        "assets/previews/resume-bundle/preview-2.jpg",
+        "assets/previews/resume-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "planner-stickers",
+      "name": "Functional Planner Sticker Pack — 300 Digital Stickers + 10 Printable Sheets",
+      "category": "stickers",
+      "category_label": "Stickers",
+      "price": 6,
+      "image": "assets/planner-stickers-cover.png",
+      "file": "ZIP with 300 sticker PNGs + 20 printable PDF sheets",
+      "payhip_key": "NPe2T",
+      "buy_type": "embed",
+      "description": "Make planning feel good. This pack gives you 300 functional digital stickers, pre-cropped with true transparent backgrounds, ready to drop into GoodNotes, Notability or any iPad planner. They are organised into ten useful sets: bill-due labels, habit tracker labels, mood labels, meal labels, to-do boxes, washi tape strips, date covers, appointment flags, priority markers and checkboxes — in a soft 10-colour pastel palette that suits any planner. Every sticker is flat, clean vector-style artwork with no white edges, so it sits neatly on any page. You also get 20 printable PDF sticker sheets — ten designs in both A4 and US Letter — so you can print and cut the same stickers for a paper planner. Decorate your days, flag what matters and never miss a bill again.",
+      "short": "300 digital planner stickers for GoodNotes & Notability: bill-due, habit, mood, meal and to-do labels, washi tape and date covers. Plus printable sheets.",
+      "seo_title": "Digital Planner Stickers - 300 PNGs for GoodNotes & iPad",
+      "meta": "300 digital planner stickers for GoodNotes & Notability: bill-due, habit, mood, meal and to-do labels, washi tape and date covers. Plus printable sheets.",
+      "keywords": [
+        "digital planner stickers",
+        "goodnotes stickers",
+        "planner stickers png",
+        "digital stickers",
+        "functional stickers",
+        "ipad planner stickers",
+        "printable planner stickers",
+        "washi tape stickers",
+        "habit tracker stickers",
+        "digital sticker pack",
+        "notability stickers",
+        "planner sticker bundle"
+      ],
+      "included": [
+        "300 transparent PNG stickers (10 categories)",
+        "20 printable PDF sticker sheets (A4 + US Letter)"
+      ],
+      "gallery": [
+        "assets/planner-stickers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/planner-stickers/preview-1.jpg",
+        "assets/previews/planner-stickers/preview-2.jpg",
+        "assets/previews/planner-stickers/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "wildflower-clipart",
+      "name": "Watercolor Wildflower Clipart Bundle — 60 Transparent PNGs",
+      "category": "png-clip-art",
+      "category_label": "PNG Images & Clip Art",
+      "price": 5,
+      "image": "assets/wildflower-clipart-cover.png",
+      "file": "ZIP files with 60 transparent PNGs (~3,000 px, 300 DPI) + preview sheet",
+      "payhip_key": "SQuE2",
+      "buy_type": "embed",
+      "description": "Bring a wildflower meadow to your next project. This bundle holds 60 watercolour wildflower PNGs with true transparent backgrounds — no white boxes to cut around. The collection covers 16 subjects: lavender, wild rose, daisy, poppy, eucalyptus, fern, wheat, peony, buttercup, tulip, berry sprigs, cosmos, cornflower, leafy branches, butterflies and full bouquets, each in original, flipped and rotated versions, plus 12 ready-made posies and bouquets. Every image is around 3,000 pixels at 300 DPI, so it stays crisp on invitations, greeting cards, wedding stationery, sublimation blanks, scrapbook pages and social posts. The soft, consistent watercolour style means the flowers mix and match beautifully across a whole project. Download, drop them onto your design, and let the flowers do the talking.",
+      "short": "60 watercolor wildflower PNGs with transparent backgrounds: lavender, roses, daisies, poppies, eucalyptus and more at 300 DPI for crafts & invitations.",
+      "seo_title": "Watercolor Wildflower Clipart - 60 Transparent PNGs",
+      "meta": "60 watercolor wildflower PNGs with transparent backgrounds: lavender, roses, daisies, poppies, eucalyptus and more at 300 DPI for crafts & invitations.",
+      "keywords": [
+        "watercolor clipart",
+        "wildflower clipart",
+        "floral png",
+        "watercolor flowers png",
+        "transparent floral clipart",
+        "wildflower png",
+        "botanical clipart",
+        "flower clipart bundle",
+        "watercolor wildflowers",
+        "floral sublimation png",
+        "wedding floral clipart",
+        "spring flower png"
+      ],
+      "included": [
+        "60 transparent PNGs (~3,000 px, 300 DPI)",
+        "16 wildflower subjects + 12 posies and bouquets"
+      ],
+      "gallery": [
+        "assets/wildflower-clipart-cover.png"
+      ],
+      "previews": [
+        "assets/previews/wildflower-clipart/preview-1.jpg",
+        "assets/previews/wildflower-clipart/preview-2.jpg",
+        "assets/previews/wildflower-clipart/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "script-alphabet",
+      "name": "Hand-Lettered Script Alphabet SVG Pack — A–Z, a–z, 0–9 + Monograms",
+      "category": "fonts",
+      "category_label": "Fonts",
+      "price": 7,
+      "image": "assets/script-alphabet-cover.png",
+      "file": "ZIP with 62 letters as SVG + PNG, 26 monogram frames + specimen PDF",
+      "payhip_key": "eUpPa",
+      "buy_type": "embed",
+      "description": "Spell it beautifully. This pack gives you a complete hand-lettered script alphabet — all 62 letters, A–Z, a–z and 0–9 — as individual SVG vector files and transparent PNGs, plus 26 matching monogram frames, one for every letter. The flowing, hand-drawn lettering is made for wedding invitations, monogrammed gifts, name signs, cake toppers, shirts, mugs and Cricut projects: just pick the letters you need and arrange them in Canva, Cricut Design Space or Illustrator. A specimen PDF shows the full alphabet at a glance. Please note: this is a pack of individual letter artwork, not an installable font — you place each letter yourself, which also means every letter stays perfectly editable as a vector. One honest, beautiful alphabet, ready for your next personal project.",
+      "short": "Hand-lettered script alphabet as SVG & PNG: all 62 letters A–Z, a–z, 0–9 plus 26 monogram frames for Cricut, invitations and gifts. A beautiful script set.",
+      "seo_title": "Hand Lettered Script Alphabet SVG Pack - A-Z Monograms",
+      "meta": "Hand-lettered script alphabet as SVG & PNG: all 62 letters A–Z, a–z, 0–9 plus 26 monogram frames for Cricut, invitations and gifts. A beautiful script set.",
+      "keywords": [
+        "script alphabet svg",
+        "hand lettered alphabet",
+        "monogram svg",
+        "script letters svg",
+        "alphabet svg bundle",
+        "calligraphy letters svg",
+        "wedding monogram svg",
+        "letter svg cricut",
+        "script monogram",
+        "alphabet clipart",
+        "hand lettered svg",
+        "initial letter svg"
+      ],
+      "included": [
+        "62 letters (A–Z, a–z, 0–9) as SVG + transparent PNG",
+        "26 monogram frames",
+        "Specimen PDF"
+      ],
+      "gallery": [
+        "assets/script-alphabet-cover.png"
+      ],
+      "previews": [
+        "assets/previews/script-alphabet/preview-1.jpg",
+        "assets/previews/script-alphabet/preview-2.jpg",
+        "assets/previews/script-alphabet/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "mediterranean-patterns",
+      "name": "Mediterranean Olive & Lemon Seamless Pattern Pack — 24 Digital Papers",
+      "category": "patterns",
+      "category_label": "Patterns & Backgrounds",
+      "price": 5,
+      "image": "assets/mediterranean-patterns-cover.png",
+      "file": "ZIP with 24 patterns in JPG + PNG (12×12 in, 300 DPI) + previews",
+      "payhip_key": "09a5h",
+      "buy_type": "embed",
+      "description": "Cover anything in Mediterranean sunshine. This pack holds 24 seamless digital papers in a fixed Mediterranean palette — olive green, lemon yellow, terracotta, cream and deep blue. Inside you will find olive branches, lemons and citrus slices, Moroccan eight-point star tiles, blue-and-white azulejo tiles, quatrefoil lattices, scallops, stripes, checker tiles and leafy vines. Every pattern is a true repeat tile at 12×12 inches and 300 DPI, supplied in both JPG and PNG, and every one was tile-tested — 24 out of 24 passed with no visible seam — so it repeats cleanly at any size in Photoshop, Illustrator or Canva. A seamless-test preview and a labelled contact sheet of all 24 patterns are included. Use them for scrapbooking, wrapping paper, fabric, sublimation, invitations and digital design. Just set the pattern scale in your app and let it repeat.",
+      "short": "24 seamless Mediterranean digital papers: olives, lemons, Moroccan tiles and citrus prints, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
+      "seo_title": "Mediterranean Seamless Patterns - 24 Digital Papers 300DPI",
+      "meta": "24 seamless Mediterranean digital papers: olives, lemons, Moroccan tiles and citrus prints, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
+      "keywords": [
+        "seamless patterns",
+        "digital paper pack",
+        "mediterranean pattern",
+        "lemon pattern",
+        "olive pattern",
+        "seamless digital paper",
+        "moroccan pattern",
+        "citrus pattern",
+        "tile pattern",
+        "scrapbook paper digital",
+        "pattern paper bundle",
+        "azulejo pattern"
+      ],
+      "included": [
+        "24 patterns × JPG + PNG (12×12 in, 300 DPI)",
+        "Seamless-test preview",
+        "Labelled contact sheet"
+      ],
+      "gallery": [
+        "assets/mediterranean-patterns-cover.png"
+      ],
+      "previews": [
+        "assets/previews/mediterranean-patterns/preview-1.jpg",
+        "assets/previews/mediterranean-patterns/preview-2.jpg",
+        "assets/previews/mediterranean-patterns/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "tshirt-mockups",
+      "name": "Flat-Lay T-Shirt Mockup Pack — 30 Studio Mockups",
+      "category": "mockups",
+      "category_label": "Mockups",
+      "price": 7,
+      "image": "assets/tshirt-mockups-cover.png",
+      "file": "ZIP with 30 JPG mockups + 30 placement overlays + how-to guide",
+      "payhip_key": "ZSKsB",
+      "buy_type": "embed",
+      "description": "Show your designs on a shirt that looks real. This pack gives you 30 high-resolution mockups of a plain, unbranded classic crew-neck t-shirt — flat lays, folded stacks and hanger shots in white, grey, sage, sand and navy, on clean neutral backgrounds. Every mockup comes with a matched transparent PNG placement overlay, so you can drop your design exactly onto the chest area in Canva or Photoshop and see instantly how it will look. A one-page how-to guide walks you through the process. The mockup photos are AI-generated images of a generic, unbranded tee — they are not photographs of a real garment and carry no brand names — which makes them a fast, affordable way to present print-on-demand designs, Etsy listings and client previews. Download, place your design, and publish.",
+      "short": "30 t-shirt mockups of a plain crew-neck tee: flat lay, folded stacks and hanger shots, with transparent placement overlays for Canva & Photoshop. High-res JPGs.",
+      "seo_title": "T-Shirt Mockup Pack - 30 Flat Lay & Hanger Mockups",
+      "meta": "30 t-shirt mockups of a plain crew-neck tee: flat lay, folded stacks and hanger shots, with transparent placement overlays for Canva & Photoshop. High-res JPGs.",
+      "keywords": [
+        "tshirt mockup",
+        "t-shirt mockup pack",
+        "flat lay mockup",
+        "shirt mockup",
+        "apparel mockup",
+        "mockup bundle",
+        "tshirt mockup jpg",
+        "clothing mockup",
+        "hanger mockup",
+        "folded shirt mockup",
+        "print on demand mockup",
+        "mockup for canva"
+      ],
+      "included": [
+        "30 high-res JPG mockups",
+        "30 matched transparent PNG placement overlays",
+        "1-page how-to guide"
+      ],
+      "gallery": [
+        "assets/tshirt-mockups-cover.png"
+      ],
+      "previews": [
+        "assets/previews/tshirt-mockups/preview-1.jpg",
+        "assets/previews/tshirt-mockups/preview-2.jpg",
+        "assets/previews/tshirt-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "coloring-book",
+      "name": "Cozy & Bold Easy Coloring Book — 50 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 4,
+      "image": "assets/coloring-book-cover.png",
+      "file": "ZIP files with A4 + US Letter PDFs (50 pages each) + 50 JPGs",
+      "payhip_key": "hm4a1",
+      "buy_type": "embed",
+      "description": "Slow down with a colouring book made for relaxed, happy colouring. This book holds 50 bold-and-easy pages — cute animals like cats, dogs, rabbits, owls, bears and pandas, plus cozy cottages, teapots, cupcakes, gardens, pumpkin patches, snowmen, beaches and hot-air balloons. Every page is bold black line art with thick outlines and big, closed shapes: pure black and white, no grey shading, no tiny fiddly details, no text on the pages. It is made for kids, for adults who colour to unwind, and for anyone who likes a page they can finish in one sitting. You get the full book as print-ready PDFs in both A4 and US Letter, plus all 50 pages as individual 300 DPI JPGs, so you can print the whole book or just your favourites, again and again.",
+      "short": "50 bold and easy coloring pages: cute cozy animals, cottages, kitchens, gardens and seasonal scenes. Pure black-and-white line art, PDF + JPG at 300 DPI.",
+      "seo_title": "Cozy Coloring Book - 50 Easy Bold Pages for Kids & Adults",
+      "meta": "50 bold and easy coloring pages: cute cozy animals, cottages, kitchens, gardens and seasonal scenes. Pure black-and-white line art, PDF + JPG at 300 DPI.",
+      "keywords": [
+        "coloring book pdf",
+        "coloring pages printable",
+        "easy coloring pages",
+        "bold coloring pages",
+        "cozy coloring book",
+        "coloring pages for adults",
+        "coloring pages for kids",
+        "printable coloring book",
+        "cute coloring pages",
+        "animal coloring pages",
+        "simple coloring pages",
+        "coloring book download"
+      ],
+      "included": [
+        "50-page PDF in A4 + US Letter",
+        "50 individual JPGs (300 DPI)"
+      ],
+      "gallery": [
+        "assets/coloring-book-cover.png"
+      ],
+      "previews": [
+        "assets/previews/coloring-book/preview-1.jpg",
+        "assets/previews/coloring-book/preview-2.jpg",
+        "assets/previews/coloring-book/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "master-digital-planner",
+      "name": "Master Your Digital Planner",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/master-digital-planner-cover.png",
+      "file": "ZIP with course PDF (12 lessons) + worksheets PDF",
+      "payhip_key": "sERIA",
+      "buy_type": "embed",
+      "description": "Finally use your digital planner every day — instead of letting it sit unused on your iPad. This 12-lesson course teaches you a simple daily and weekly system for a hyperlinked planner in GoodNotes or Notability: set it up, choose covers and tabs, plan each day with Top 3 priorities and time-blocking, run a weekly review, set monthly goals, and track habits, budgets and money inside the planner. You also learn to use digital stickers well, fix common mistakes, and build a 10-minute daily habit that sticks — then finish with a 30-day starter plan. Every lesson ends with a short practical exercise, and the 6-page worksheet pack gives you printable daily, weekly, habit-tracker, monthly-goal and 30-day sheets. Please note: this is a TEXT / PDF course — written lessons you read at your own pace, plus printable worksheets. It contains NO video lessons and NO live sessions, and it does not include a planner file. Instant download; learn on your own schedule.",
+      "short": "Use your hyperlinked digital planner in GoodNotes & Notability: 12 written lessons, daily & weekly routines, habit & budget tracking, plus worksheets.",
+      "seo_title": "Master Your Digital Planner - GoodNotes & Notability Course",
+      "meta": "Use your hyperlinked digital planner in GoodNotes & Notability: 12 written lessons, daily & weekly routines, habit & budget tracking, plus worksheets.",
+      "keywords": [
+        "digital planner course",
+        "goodnotes course",
+        "notability course",
+        "hyperlinked planner guide",
+        "digital planner tutorial",
+        "ipad planner course",
+        "daily planning system",
+        "weekly planning routine",
+        "habit tracker guide",
+        "digital planner pdf",
+        "planner setup guide",
+        "goodnotes planner tips"
+      ],
+      "included": [
+        "15-page course PDF (12 lessons)",
+        "6-page printable worksheets PDF"
+      ],
+      "gallery": [
+        "assets/master-digital-planner-cover.png"
+      ],
+      "previews": [
+        "assets/previews/master-digital-planner/preview-1.jpg",
+        "assets/previews/master-digital-planner/preview-2.jpg",
+        "assets/previews/master-digital-planner/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "excel-sheets-beginners",
+      "name": "Excel & Google Sheets for Beginners",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/excel-sheets-beginners-cover.png",
+      "file": "ZIP with course PDF (12 lessons) + worksheets PDF",
+      "payhip_key": "Qj9Tl",
+      "buy_type": "embed",
+      "description": "Stop guessing in spreadsheets. This beginner course teaches Excel and Google Sheets step by step, with real numbers and worked examples you can follow along. Across 12 written lessons you learn cells, rows and formatting, your first formulas (SUM, AVERAGE, COUNT, MIN, MAX), percentages, currency and dates, IF and VLOOKUP/XLOOKUP, sorting, filtering and conditional formatting — then you build three real trackers: a monthly budget, a bill and subscription tracker, and a savings-goal tracker — and finish with charts that tell the story. Each lesson has a worked example and a practice task, and the worksheets include 10 formula exercises with a full answer key plus blank budget, bill-tracker and savings-goal templates. Please note: this is a TEXT / PDF course — written lessons you read at your own pace, plus printable worksheets. It contains NO video lessons, and it does not include ready-made spreadsheet files — you learn by building your own. Instant download.",
+      "short": "Learn Excel & Google Sheets step by step: 12 written lessons with real numbers, formulas, budgets, bill & savings trackers and charts. Worksheets with answers.",
+      "seo_title": "Excel & Google Sheets for Beginners - 12-Lesson PDF Course",
+      "meta": "Learn Excel & Google Sheets step by step: 12 written lessons with real numbers, formulas, budgets, bill & savings trackers and charts. Worksheets with answers.",
+      "keywords": [
+        "excel for beginners",
+        "google sheets for beginners",
+        "excel course pdf",
+        "spreadsheet course",
+        "learn excel",
+        "google sheets tutorial",
+        "excel formulas for beginners",
+        "budget spreadsheet tutorial",
+        "bill tracker spreadsheet",
+        "savings tracker excel",
+        "excel charts tutorial",
+        "spreadsheet beginners guide"
+      ],
+      "included": [
+        "16-page course PDF (12 lessons + function cheat sheet & glossary)",
+        "4-page worksheets PDF with answer key"
+      ],
+      "gallery": [
+        "assets/excel-sheets-beginners-cover.png"
+      ],
+      "previews": [
+        "assets/previews/excel-sheets-beginners/preview-1.jpg",
+        "assets/previews/excel-sheets-beginners/preview-2.jpg",
+        "assets/previews/excel-sheets-beginners/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "start-selling-digital-products",
+      "name": "Start Selling Digital Products",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/start-selling-digital-products-cover.png",
+      "file": "ZIP with course PDF (12 lessons) + worksheets PDF",
+      "payhip_key": "EKXOh",
+      "buy_type": "embed",
+      "description": "Turn an idea into your first digital product — without hype and without false promises. This beginner course walks you through the whole journey in 12 written lessons: what digital products are, finding an idea people actually want, choosing your first product type, creating it with free tools, making it look professional, pricing it, writing a listing that sells, choosing where to sell, launching to find your first 10 buyers, handling delivery, questions and reviews, and growing with a second product or bundle — ending with a 30-day action plan. Every lesson has clear steps, real examples, a tip box and a “do it now” task. The 6-page worksheet pack includes a product-idea scorer, a pre-publish checklist, a pricing worksheet, a listing-writing template, a 30-day launch plan and buyer-reply templates. Please note: this is a TEXT / PDF course — written lessons plus printable worksheets, with NO video lessons. It makes no income or guaranteed-sales promises: most new sellers take weeks of steady work before regular sales. Instant download.",
+      "short": "Create & sell your first digital product: 12 written lessons on ideas, pricing, listings & launching, plus worksheets. Realistic step-by-step guidance.",
+      "seo_title": "Start Selling Digital Products - Beginner PDF Course",
+      "meta": "Create & sell your first digital product: 12 written lessons on ideas, pricing, listings & launching, plus worksheets. Realistic step-by-step guidance.",
+      "keywords": [
+        "sell digital products",
+        "digital products for beginners",
+        "start selling digital products",
+        "create digital products",
+        "digital product course",
+        "how to sell digital products",
+        "digital product ideas",
+        "pricing digital products",
+        "etsy digital products",
+        "sell printables online",
+        "digital product listing",
+        "first digital product"
+      ],
+      "included": [
+        "15-page course PDF (12 lessons)",
+        "6-page printable worksheets PDF"
+      ],
+      "gallery": [
+        "assets/start-selling-digital-products-cover.png"
+      ],
+      "previews": [
+        "assets/previews/start-selling-digital-products/preview-1.jpg",
+        "assets/previews/start-selling-digital-products/preview-2.jpg",
+        "assets/previews/start-selling-digital-products/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "ramadan-planner-2027",
+      "name": "Ramadan Planner & Dua Journal 2027",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/ramadan-planner-2027-cover.png",
+      "file": "ZIP with 51-page hyperlinked planner PDF (US Letter)",
+      "payhip_key": "j4BWl",
+      "buy_type": "embed",
+      "description": "Make this Ramadan your most organised one yet. This 51-page planner covers the whole month of Ramadan 1448, from the first fast (8 February 2027) to Eid al-Fitr (9 March 2027). Every fast day gets its own page: Suhoor and Iftar times to fill in, prayer tracking for all five prayers, Taraweeh, Witr and Tahajjud, a Qur'an box with one juz per day, space for the dua of the day, three gratitudes and a reflection. Weekly reflections help you reset each week, while a 30-juz Qur'an tracker, a three-page dua journal, a charity tracker, Suhoor and Iftar meal planners and a 30-day habit tracker keep it all in one place. A dedicated Laylat al-Qadr page plans the last ten nights, with the odd nights highlighted and the 27th night marked as the most likely Night of Decree. It ends with an Eid al-Fitr checklist and the six fasts of Shawwal, so good habits continue after Ramadan. Dates follow the Umm al-Qura calendar and may shift a day with local moon sighting; a spare 30th-day page covers a 30-day month. Printable PDF for GoodNotes, Notability or paper — instant download, no shipping.",
+      "short": "Ramadan planner & dua journal 2027: 51 printable pages with daily fasting pages, prayer & Qur'an trackers, a Laylat al-Qadr plan and an Eid checklist.",
+      "seo_title": "Ramadan Planner 2027 - Daily Fasting, Prayer & Dua Journal",
+      "meta": "Ramadan planner & dua journal 2027: 51 printable pages with daily fasting pages, prayer & Qur'an trackers, a Laylat al-Qadr plan and an Eid checklist.",
+      "keywords": [
+        "ramadan planner 2027",
+        "ramadan journal",
+        "dua journal",
+        "ramadan planner printable",
+        "islamic planner",
+        "ramadan tracker",
+        "quran reading tracker",
+        "laylat al-qadr",
+        "ramadan dua book",
+        "eid planner",
+        "fasting tracker",
+        "ramadan journal pdf"
+      ],
+      "included": [
+        "51-page hyperlinked PDF (US Letter)",
+        "30 daily pages",
+        "Qur'an, prayer, charity & habit trackers",
+        "Laylat al-Qadr planner",
+        "Eid checklist"
+      ],
+      "gallery": [
+        "assets/ramadan-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/ramadan-planner-2027/preview-1.jpg",
+        "assets/previews/ramadan-planner-2027/preview-2.jpg",
+        "assets/previews/ramadan-planner-2027/preview-3.jpg",
+        "assets/previews/ramadan-planner-2027/preview-4.jpg"
       ],
       "badge": null
     }

@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "planners",
@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 8
+      "product_count": 9
     },
     {
       "slug": "templates",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 2
+      "product_count": 3
     }
   ],
   "products": [
@@ -1792,6 +1792,141 @@
         "assets/previews/home-organization-binder/preview-1.jpg",
         "assets/previews/home-organization-binder/preview-2.jpg",
         "assets/previews/home-organization-binder/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "fitness-workout-planner-2027",
+      "name": "2027 Fitness & Workout Planner",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/fitness-workout-planner-2027-cover.png",
+      "file": "ZIP with 35-page printable planner PDF (US Letter) + README",
+      "payhip_key": "mcsf6",
+      "buy_type": "embed",
+      "description": "Start 2027 stronger with a planner that keeps your whole fitness year in one place. This printable 35-page planner opens with a goals page where you write down three big goals for the year, pick your focus areas, and record your starting point. Twelve monthly overview pages each carry a real 2027 calendar, so you can shade your workout days and set one focus per month, then review what worked at the end of each month. Twelve weekly workout-plan pages take you through a 12-week starter plan, with a row for every day and space for the workout, sets and reps, minutes, and how it felt. Four blank workout logs record what you actually did, session by session, while the measurements log and monthly progress tracker show your trend across the year. A 30-day habit tracker covers water, movement, stretching, sleep, protein and sugary drinks, and a lined notes page catches everything else. Print at home on US Letter paper and start whenever you like. Instant download, for personal use. Print-only: this PDF has no hyperlinks for tablet apps, and it is a planning structure — not a training programme, diet plan, or medical advice.",
+      "short": "Printable 2027 fitness & workout planner: 12 monthly calendars, 12 weekly workout plans, workout logs, measurements, progress tracker and 30-day habit tracker.",
+      "seo_title": "2027 Fitness & Workout Planner — Monthly Calendars & Logs",
+      "meta": "Printable 2027 fitness & workout planner: 12 monthly calendars, 12 weekly workout plans, workout logs, measurements, progress tracker and 30-day habit tracker.",
+      "keywords": [
+        "2027 fitness planner printable",
+        "workout planner 2027",
+        "printable fitness planner pdf",
+        "weekly workout planner",
+        "fitness tracker printable",
+        "2027 workout calendar",
+        "exercise planner printable",
+        "gym workout log printable",
+        "fitness goals planner",
+        "monthly fitness tracker",
+        "habit tracker printable",
+        "weight loss planner printable"
+      ],
+      "included": [
+        "35-page printable PDF (US Letter)",
+        "Goals page",
+        "12 monthly overviews with real 2027 calendars",
+        "12 weekly workout-plan pages (Weeks 1–12)",
+        "4 workout logs",
+        "Measurements log",
+        "Monthly progress tracker",
+        "30-day habit tracker",
+        "Notes page"
+      ],
+      "gallery": [
+        "assets/fitness-workout-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/fitness-workout-planner-2027/preview-1.jpg",
+        "assets/previews/fitness-workout-planner-2027/preview-2.jpg",
+        "assets/previews/fitness-workout-planner-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "party-games-bundle",
+      "name": "Printable Party Games Bundle — 40 Games",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/party-games-bundle-cover.png",
+      "file": "ZIP with 45-page printable PDF (US Letter) + README",
+      "payhip_key": "4O6C0",
+      "buy_type": "embed",
+      "description": "Never run out of things to play at a party again. This bundle gives you 40 original printable party games in a single 45-page US Letter PDF — 10 baby shower games, 10 bridal shower games, 10 birthday games and 10 general party and icebreaker games, so one purchase covers every celebration on your calendar. Each game fills one page with a clear title, simple how-to-play instructions and space to write answers, and the last three pages hold the answer keys for the host. You get bingo cards for baby, bridal, birthday and icebreaker games, a birthday word search, trivia quizzes, word scrambles, emoji phrase games, charades and Pictionary prompt cards to cut out, a photo scavenger hunt, drawing challenges, a love-story Mad Libs, and two short murder-mystery deduction games where players study five suspects and five clues to solve the case. Some games ask about the guest of honour, so the host fills in those answers on the key pages before the party. Just print the pages you need at home on regular paper or cardstock, hand out one copy per player, and play — no apps, no screens, no preparation beyond printing. Print-and-play only: each bingo game has one fixed card, the emoji games use printed text labels instead of emoji pictures, and the two murder-mystery games are short one-page scenarios that solve in about 10–15 minutes.",
+      "short": "40 printable party games: 10 baby shower, 10 bridal shower, 10 birthday and 10 icebreaker games, including 2 murder-mystery games, with answer keys included.",
+      "seo_title": "Printable Party Games Bundle — 40 Games for Any Party",
+      "meta": "40 printable party games: 10 baby shower, 10 bridal shower, 10 birthday and 10 icebreaker games, including 2 murder-mystery games, with answer keys included.",
+      "keywords": [
+        "printable party games bundle",
+        "baby shower games printable",
+        "bridal shower games printable",
+        "birthday party games printable",
+        "murder mystery party game printable",
+        "party games for adults printable",
+        "icebreaker games printable",
+        "baby shower bingo printable",
+        "bridal shower games bundle",
+        "birthday bingo printable",
+        "printable trivia games",
+        "party games bundle pdf"
+      ],
+      "included": [
+        "45-page US Letter PDF (cover + how-to-use page + 40 one-per-page games + 3 answer key pages)",
+        "README.txt with printing instructions and the full game list"
+      ],
+      "gallery": [
+        "assets/party-games-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/party-games-bundle/preview-1.jpg",
+        "assets/previews/party-games-bundle/preview-2.jpg",
+        "assets/previews/party-games-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "phone-wallpaper-pack",
+      "name": "Phone Wallpaper Pack — 20 Wallpapers",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 5,
+      "image": "assets/phone-wallpaper-pack-cover.png",
+      "file": "ZIP with 20 PNG wallpapers (1080 × 1920) + README",
+      "payhip_key": "F4UXZ",
+      "buy_type": "embed",
+      "description": "Refresh your phone with 20 original wallpapers made to look beautiful behind your clock and icons. The pack mixes four soft gradient skies with sun and moon shapes, four bold geometric tile patterns, four botanical line-art designs on calm backgrounds, four minimalist landscape silhouettes of mountains, desert, sea and forest, and four minimal text wallpapers with short original lines like Breathe and One day at a time. Every wallpaper is 1080 by 1920 pixels, the standard 9 by 16 phone size, so it fits most iPhone and Android screens without stretching. The top of each design is kept clear so your clock stays easy to read. You get 20 PNG files plus simple install instructions for iPhone and Android, ready to download and set in seconds. Pick a calm one for busy weeks, a bright one for a fresh start, or change your wallpaper as often as you like. These are flat vector-style designs, not photographs; the two full-bleed geometric patterns cover the whole screen, so white clock text has less contrast on those two.",
+      "short": "Give your phone a fresh look with 20 aesthetic wallpapers in 1080x1920. Gradient skies, geometric patterns, botanical line art, landscapes and calm quotes.",
+      "seo_title": "Phone Wallpaper Pack - 20 Aesthetic Wallpapers 1080x1920",
+      "meta": "Give your phone a fresh look with 20 aesthetic wallpapers in 1080x1920. Gradient skies, geometric patterns, botanical line art, landscapes and calm quotes.",
+      "keywords": [
+        "phone wallpaper pack",
+        "aesthetic phone wallpaper",
+        "iphone wallpaper",
+        "android wallpaper",
+        "cute phone background",
+        "minimalist wallpaper",
+        "gradient sky wallpaper",
+        "geometric pattern wallpaper",
+        "botanical wallpaper",
+        "landscape phone wallpaper",
+        "motivational wallpaper",
+        "1080x1920 wallpaper"
+      ],
+      "included": [
+        "20 original phone wallpapers as PNG files (1080 × 1920, 9:16)",
+        "4 gradient skies, 4 geometric patterns, 4 botanical line-art designs, 4 minimalist landscapes, 4 minimal text wallpapers",
+        "README with iPhone and Android install instructions"
+      ],
+      "gallery": [
+        "assets/phone-wallpaper-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/phone-wallpaper-pack/preview-1.jpg",
+        "assets/previews/phone-wallpaper-pack/preview-2.jpg",
+        "assets/previews/phone-wallpaper-pack/preview-3.jpg",
+        "assets/previews/phone-wallpaper-pack/preview-4.jpg"
       ],
       "badge": null
     }

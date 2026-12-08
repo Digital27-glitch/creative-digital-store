@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Digital — Digital Downloads: SVGs, Prints, Planners, Templates &amp; More</title>
+  <meta name="description" content="Creative Digital is a general digital-products store: SVG cutting files, colorful print art, planners, templates, CVs, books, stickers, PNG images and more. Pay securely and download instantly.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#">Creative <span>Digital</span></a>
+    <nav>
+      <a href="#categories">Categories</a>
+      <a href="#products">Products</a>
+      <a href="#how">How it works</a>
+      <a class="nav-cta" href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Visit our Payhip store</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Digital products, ready to download.</h1>
+  <p>SVG cutting files, colorful print art, planners, templates, CVs, books, stickers, PNG images — and more on the way. Pay once, download instantly, use forever.</p>
+  <a class="btn" href="#products">Shop featured products ↓</a>
+  <div class="hero-note">Secure checkout with PayPal &amp; cards &nbsp;•&nbsp; Instant delivery &nbsp;•&nbsp; New categories added regularly</div>
+</section>
+
+<!-- Categories -->
+<section id="categories">
+  <div class="container">
+    <h2>Browse by category</h2>
+    <p class="section-sub">Two collections are live today. The rest are on the way — check back soon.</p>
+    <div class="cat-grid" id="category-grid"><!-- rendered by script --></div>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" style="padding-top: 0;">
+  <div class="container">
+    <h2>Featured products</h2>
+    <p class="section-sub">Every design below is an original digital download. Click a product to buy it securely — your file is delivered instantly after payment.</p>
+
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">All products</button>
+      <button class="filter-btn" data-filter="svg">SVG Cutting Files</button>
+      <button class="filter-btn" data-filter="prints">Colorful Prints</button>
+      <button class="filter-btn" data-filter="bundles">Bundles — best value</button>
+    </div>
+
+    <div class="product-grid" id="product-grid"><!-- rendered by script --></div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="how" id="how">
+  <div class="container">
+    <h2 style="text-align:center;">How it works</h2>
+    <p class="section-sub" style="text-align:center; margin-left:auto; margin-right:auto;">Three simple steps — no account, no waiting, no shipping.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Choose a design</h3>
+        <p>Pick a single design or a money-saving bundle from the collections above.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Pay securely</h3>
+        <p>Checkout is handled by Payhip and PayPal — pay with PayPal or any major card.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Download instantly</h3>
+        <p>Your files are delivered right after payment. Download, print, cut, create.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<div class="trust">
+  <span><strong>✓</strong> Instant download</span>
+  <span><strong>✓</strong> Secure PayPal checkout</span>
+  <span><strong>✓</strong> Personal &amp; commercial licences available</span>
+  <span><strong>✓</strong> Original artwork</span>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div>
+      <h4>Creative Digital</h4>
+      <p style="margin:0; max-width:320px;">A general digital-products store: designs, planners, templates, CVs, books, stickers, PNG images and more.</p>
+    </div>
+    <div>
+      <h4>Categories</h4>
+      <ul>
+        <li>SVG Cutting Files</li>
+        <li>Colorful Prints</li>
+        <li>Planners — coming soon</li>
+        <li>Templates — coming soon</li>
+        <li>CV &amp; Resume — coming soon</li>
+        <li>Books — coming soon</li>
+        <li>Stickers — coming soon</li>
+        <li>PNG Images — coming soon</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="https://payhip.com/Otoukimt" target="_blank" rel="noopener">Our Payhip store</a></li>
+        <li><a href="#products">Featured products</a></li>
+        <li><a href="#how">How it works</a></li>
+      </ul>
+    </div>
+    <p class="footer-note">© 2026 Creative Digital. All designs are original digital downloads for personal and commercial craft use — please do not resell or redistribute the files themselves. Prices in USD.</p>
+  </div>
+</footer>
+
+<script src="products.js"></script>
+<script>
+  // ---------- Categories ----------
+  // status "live" = products exist and the card filters the grid.
+  // status "soon" = shown with a "Coming soon" label, no empty page.
+  const CATEGORIES = [
+    { key: "svg",      icon: "✂️", name: "SVG Cutting Files", desc: "Single-colour line art for Cricut & Silhouette.", status: "live" },
+    { key: "prints",   icon: "🎨", name: "Colorful Prints",   desc: "Full-colour art for printing & sublimation.",    status: "live" },
+    { key: "planners", icon: "🗓️", name: "Planners",          desc: "Daily, weekly & monthly planners.",            status: "soon" },
+    { key: "templates",icon: "📄", name: "Templates",         desc: "Ready-made templates for work & life.",        status: "soon" },
+    { key: "cv",       icon: "💼", name: "CV & Resume",       desc: "Professional CV and resume templates.",        status: "soon" },
+    { key: "books",    icon: "📚", name: "Books",             desc: "Ebooks and digital books.",                    status: "soon" },
+    { key: "stickers", icon: "⭐", name: "Stickers",          desc: "Printable sticker packs.",                     status: "soon" },
+    { key: "png",      icon: "🖼️", name: "PNG Images",        desc: "Transparent PNG images & clip art.",           status: "soon" }
+  ];
+
+  const categoryGrid = document.getElementById("category-grid");
+  CATEGORIES.forEach(function (cat) {
+    const el = document.createElement(cat.status === "live" ? "button" : "div");
+    el.className = "cat-card";
+    el.type = "button";
+    el.innerHTML =
+      '<span class="cat-icon">' + cat.icon + "</span>" +
+      "<h3>" + cat.name + "</h3>" +
+      "<p>" + cat.desc + "</p>" +
+      (cat.status === "live"
+        ? '<span class="cat-tag tag-live">● ' + countIn(cat.key) + " products</span>"
+        : '<span class="cat-tag tag-soon">Coming soon</span>');
+    if (cat.status === "live") {
+      el.addEventListener("click", function () {
+        setFilter(cat.key);
+        document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+      });
+    }
+    categoryGrid.appendChild(el);
+  });
+
+  function countIn(key) {
+    return PRODUCTS.filter(function (p) { return p.category === key; }).length;
+  }
+
+  // ---------- Product grid ----------
+  const grid = document.getElementById("product-grid");
+  const money = function (n) { return "$" + n.toFixed(2).replace(/\.00$/, ""); };
+
+  function renderProducts(filter) {
+    grid.innerHTML = "";
+    const list = PRODUCTS.filter(function (p) {
+      return filter === "all" || p.category === filter;
+    });
+    if (list.length === 0) {
+      grid.innerHTML = '<div class="empty-note">Nothing here yet — this category is coming soon.</div>';
+      return;
+    }
+    list.forEach(function (p) {
+      const card = document.createElement("article");
+      card.className = "product-card" + (p.category === "bundles" ? " bundle" : "");
+      const isSvg = p.image.slice(-4).toLowerCase() === ".svg";
+      card.innerHTML =
+        '<img class="product-img' + (isSvg ? " svg-img" : "") + '" src="' + p.image + '" alt="' + p.name + '" loading="lazy">' +
+        '<div class="product-body">' +
+          (p.badge ? '<span class="badge">' + p.badge + "</span>" : "") +
+          '<div class="product-cat">' + p.categoryLabel + "</div>" +
+          "<h3>" + p.name + "</h3>" +
+          "<p>" + p.description + "</p>" +
+          '<div class="product-foot"><span class="price">' + money(p.price) + " <small>USD</small></span></div>" +
+          '<a class="btn btn-buy" href="' + p.buyUrl + '" target="_blank" rel="noopener">Buy now — ' + money(p.price) + "</a>" +
+        "</div>";
+      grid.appendChild(card);
+    });
+  }
+
+  // ---------- Filters ----------
+  function setFilter(filter) {
+    document.querySelectorAll(".filter-btn").forEach(function (b) {
+      b.classList.toggle("active", b.dataset.filter === filter);
+    });
+    document.querySelectorAll(".cat-card").forEach(function (c) {
+      c.classList.remove("active");
+    });
+    renderProducts(filter);
+  }
+
+  document.querySelectorAll(".filter-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () { setFilter(btn.dataset.filter); });
+  });
+
+  renderProducts("all");
+</script>
+</body>
+</html>

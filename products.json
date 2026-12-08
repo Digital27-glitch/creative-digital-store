@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "planners",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "cards-stationery",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 15
+      "product_count": 16
     }
   ],
   "products": [
@@ -4591,6 +4591,136 @@
         "assets/previews/christmas-cards/preview-1.jpg",
         "assets/previews/christmas-cards/preview-2.jpg",
         "assets/previews/christmas-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "christmas-wall-art",
+      "name": "Christmas Printable Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/christmas-wall-art-cover.png",
+      "file": "ZIP with 40 JPG posters (300 DPI, 8 designs in 5 sizes each) + 8 US Letter PDFs + README",
+      "payhip_key": "bNjJA",
+      "buy_type": "embed",
+      "description": "Decorate for Christmas with 8 friendly printable wall art posters, cheerful and never scary. The set includes a smiling Santa face saying Merry Christmas, a Christmas tree with ornaments and a star saying O Christmas Tree, a reindeer with a red nose and a scarf saying Jingle All the Way, a snowman with a top hat and scarf saying Let It Snow, striped candy canes with holly saying Sweet Christmas, three stockings hanging by a lit fireplace saying Warm Wishes, a starry night with snowflakes, a moon and snowy pine trees saying Silent Night, and a penguin in a Santa hat saying Happy Holidays. Every poster comes in 5 sizes as high-resolution 300 DPI JPGs, in 4x5, 3x4, 2x3, 5x7 and US Letter ratios, so they fit the frames you already own, plus a ready-to-print one-page US Letter PDF for each design. No year is printed on any poster, so the set works every Christmas. Print at home on matte photo paper or heavy cardstock for the brightest colours. Please note: the artwork is flat vector-style art drawn in code — not hand-drawn illustration and not photographs. At full 300 DPI sharpness the files print at 8 × 10, 8 × 10.7, 8 × 12, 8.3 × 11.7 and 8.5 × 11 inches; the ratios also fit larger frames, but printing above the native size means a lower DPI and a slightly softer print. No live print test was done.",
+      "short": "8 friendly printable Christmas wall art posters: Santa, a Christmas tree, a reindeer, a snowman, candy canes, stockings, a starry night and a penguin. 300 DPI.",
+      "seo_title": "Christmas Printable Wall Art – 8 Festive Posters",
+      "meta": "8 friendly printable Christmas wall art posters: Santa, a Christmas tree, a reindeer, a snowman, candy canes, stockings, a starry night and a penguin. 300 DPI.",
+      "keywords": [
+        "christmas printable wall art",
+        "christmas wall art printable",
+        "printable christmas posters",
+        "christmas posters print at home",
+        "santa wall art printable",
+        "christmas tree wall art",
+        "reindeer christmas poster",
+        "snowman wall art printable",
+        "christmas stocking poster",
+        "silent night wall art",
+        "penguin christmas poster",
+        "holiday wall art printable"
+      ],
+      "included": [
+        "40 JPG posters (300 DPI) — 8 designs in 5 sizes each (4x5, 3x4, 2x3, 5x7, US Letter)",
+        "8 print-ready US Letter PDFs (one per design)",
+        "README with frame-size guide, printing tips and licence"
+      ],
+      "gallery": [
+        "assets/christmas-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/christmas-wall-art/preview-1.jpg",
+        "assets/previews/christmas-wall-art/preview-2.jpg",
+        "assets/previews/christmas-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "christmas-kids-activity-pack",
+      "name": "Christmas Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/christmas-kids-activity-pack-cover.png",
+      "file": "ZIP with 40-page A4 PDF + 40-page US Letter PDF + 4 colouring JPGs (300 DPI) + README",
+      "payhip_key": "TEe9i",
+      "buy_type": "embed",
+      "description": "Keep children busy all Christmas with 40 printable activity pages made for ages 4–8. The pack includes 4 mazes, 4 word searches with Christmas words, 4 colouring pages of Santa, a reindeer, a snowman and a Christmas tree, and 4 connect-the-dots puzzles that make a star, a stocking, a candy cane and a snowflake. There are also 4 spot-the-difference pictures with 5 differences each, 2 tracing pages, 2 counting pages, 2 matching games, 2 I Spy pages, 2 Christmas bingo cards, a letter to Santa, a 25-day Christmas countdown, a word scramble, colour by number, odd one out and finish the pattern — plus an answer key for parents and a Christmas Star certificate to finish. Every puzzle was checked by computer to make sure it can actually be solved. You get a 40-page A4 PDF and a 40-page US Letter PDF, plus the 4 colouring pages as separate 300 DPI JPGs. No year is printed anywhere, so the pack works every Christmas. Perfect for Christmas parties, classroom activities, stocking fillers and cosy winter afternoons. All artwork is simple line art drawn for this pack, and it has not been play-tested by a real child. Please note: word searches use across/down/diagonal only, with no backwards words. Younger children may need a grown-up's help with the trickier mazes and word searches.",
+      "short": "40 Christmas activity pages for kids ages 4–8: mazes, word searches, colouring, connect-the-dots, bingo and a letter to Santa. Print at home, A4 or US Letter.",
+      "seo_title": "Christmas Kids Activity Pack – 40 Printable Pages",
+      "meta": "40 Christmas activity pages for kids ages 4–8: mazes, word searches, colouring, connect-the-dots, bingo and a letter to Santa. Print at home, A4 or US Letter.",
+      "keywords": [
+        "christmas kids activity pack",
+        "christmas activity pack for kids",
+        "printable christmas activities for kids",
+        "christmas activity book printable",
+        "christmas mazes for kids",
+        "christmas word search for kids",
+        "christmas coloring pages for kids",
+        "christmas bingo printable",
+        "letter to santa printable",
+        "christmas countdown printable",
+        "christmas puzzles for kids",
+        "christmas printables for kids"
+      ],
+      "included": [
+        "40-page A4 PDF + 40-page US Letter PDF",
+        "4 colouring pages as separate 300 DPI JPGs",
+        "Answer key for parents + Christmas Star certificate",
+        "README with printing tips and licence"
+      ],
+      "gallery": [
+        "assets/christmas-kids-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/christmas-kids-activity-pack/preview-1.jpg",
+        "assets/previews/christmas-kids-activity-pack/preview-2.jpg",
+        "assets/previews/christmas-kids-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "new-years-eve-party-kit",
+      "name": "New Year's Eve Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/new-years-eve-party-kit-cover.png",
+      "file": "ZIP with 21-page US Letter PDF + 78 individual PNGs (300 DPI) + README",
+      "payhip_key": "a8YDO",
+      "buy_type": "embed",
+      "description": "Ring in the New Year with a complete printable party kit, ready to print at home on US Letter paper. You get 2 fill-in invitations, 24 banner flags spelling HAPPY NEW YEAR, 24 cupcake toppers in 8 designs, 4 half-fold thank-you cards, 12 photo booth props, 6 table signs, 24 gift tags, 2 party posters, 10 countdown cards from 10 to 1, and 2 party hats to roll into cones. The props include a masquerade mask, a top hat, a bow tie and a confetti popper, and the designs feature midnight clocks, champagne flutes, fireworks, balloons and stars in festive gold, black and white. Most pieces are also included as individual 300 DPI PNGs — 78 in total, with the gift tags' third colourway available only in the PDF — so you can print one piece at a time. No year is printed anywhere, so the kit works every New Year's Eve. The wording is printed as part of each design and cannot be edited; the invitations and thank-you cards have blank lines to fill in by hand. You supply the string or ribbon for the banner, toothpicks for the toppers and sticks for the props. Please note: the kit was not tested by physical printing — print at 100% (\"Actual size\") on US Letter paper and check the dashed cut lines are fully on the page before printing the whole kit.",
+      "short": "21-page New Year's Eve party printable kit: invitations, banner, cupcake toppers, thank-you cards, photo booth props, table signs, gift tags, posters and more.",
+      "seo_title": "New Year's Eve Party Printable Kit – 21 Pages",
+      "meta": "21-page New Year's Eve party printable kit: invitations, banner, cupcake toppers, thank-you cards, photo booth props, table signs, gift tags, posters and more.",
+      "keywords": [
+        "new years eve party kit",
+        "new years eve printables",
+        "printable new years eve party",
+        "nye party decorations printable",
+        "happy new year banner printable",
+        "new years eve cupcake toppers",
+        "new years eve photo booth props",
+        "new years eve invitations printable",
+        "new years eve party hats printable",
+        "new years eve countdown cards",
+        "new years eve gift tags printable",
+        "new years eve table signs"
+      ],
+      "included": [
+        "21-page US Letter PDF — invitations, banner, toppers, cards, props, signs, tags, posters, countdown cards, party hats",
+        "78 individual 300 DPI PNGs (most pieces; gift tags' third colourway is PDF only)",
+        "README with printing, cutting and assembly instructions and licence"
+      ],
+      "gallery": [
+        "assets/new-years-eve-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/new-years-eve-party-kit/preview-1.jpg",
+        "assets/previews/new-years-eve-party-kit/preview-2.jpg",
+        "assets/previews/new-years-eve-party-kit/preview-3.jpg"
       ],
       "badge": null
     }

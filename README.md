@@ -1,33 +1,49 @@
-# Creative Digital — Storefront
+# Creative Digital — store
 
-Static storefront for the general digital-products store "Creative Digital".
-Plain HTML + CSS + JS, no build step, no framework. Works as-is on GitHub Pages.
+A general digital-products store, plain static files for GitHub Pages.
+No build step, no framework.
 
-## Files
+## Live site
 
-- `index.html` — homepage (hero, categories, products, how-it-works, footer)
-- `styles.css` — all styling
-- `products.js` — **the whole catalogue: names, descriptions, images and ALL PRICES live here**
-- `assets/` — the 12 product designs (6 SVG + 6 PNG) + 2 bundle preview images
+https://digital27-glitch.github.io/creative-digital-store/
 
-## Prices (edit in products.js only)
+## Structure
 
-- Single designs: **$3** each (12 products)
-- Complete SVG Bundle (all 6 SVGs): **$9**
-- Complete Colorful Prints Bundle (all 6 PNGs): **$12**
+- `index.html` — home (hero + search, category grid, featured products, how it works)
+- `categories/index.html` — all 14 categories
+- `categories/<slug>/index.html` — one page per category (live ones list products
+  with sorting; the rest are "coming soon" pages)
+- `products/<slug>/index.html` — one page per product (gallery, price, buy button,
+  what's included, related products)
+- `bundles/index.html` — both bundles
+- `about.html`, `contact.html`, `license.html`, `faq.html`, `search.html`
+- `products.json` — the single catalogue data file (products + categories)
+- `assets/` — product images; `assets/categories/` — 14 real category photos
+- `styles.css` — all styles (teal/saffron palette, responsive, hamburger under 800px)
 
-## Buy buttons
+## How to add a product
 
-All Buy buttons currently link to the Payhip store homepage:
-`https://payhip.com/Otoukimt` (open in a new tab).
-After each product is uploaded to Payhip, replace its `buyUrl` in
-`products.js` with that product's own Payhip link.
+1. Add the product to `~/workspace/build-store.py` (PRODUCTS list) — or edit
+   `products.json` directly for a quick change.
+2. Run `python3 ~/workspace/build-store.py` to regenerate all pages.
+3. Re-upload the changed files to the `creative-digital-store` repo
+   (the deploy script fetches each file's sha, so updates work).
+
+## Buying
+
+- Products with a Payhip embed key use the Payhip overlay button
+  (`payhip.js` + `payhip-buy-button`, `data-theme="none"`): the buyer checks out
+  in a window on this site, one product at a time.
+- Products without a key yet link to the Payhip store
+  (https://payhip.com/Otoukimt) until their keys are added.
+- Bundles check out on the Payhip store page (Payhip's embed button does not
+  support bundles). No multi-item cart exists — that is a Payhip limitation,
+  not a bug.
 
 ## Deploy to GitHub Pages
 
-1. Create a new GitHub repo (e.g. `creativedigitalshop`) and push this folder's contents to it.
-2. Repo → Settings → Pages → Source: **Deploy from a branch**, Branch: `main`, Folder: `/ (root)`.
-3. The site will be live at `https://<username>.github.io/<repo>/`.
+Repo: `Digital27-glitch/creative-digital-store`, branch `main`, folder `/ (root)`.
+Pages source: Deploy from a branch, Branch: `main`, Folder: `/ (root)`.
 
 ## Custom domain (only AFTER buying creativedigital.shop)
 
@@ -35,10 +51,3 @@ After each product is uploaded to Payhip, replace its `buyUrl` in
 2. In the domain registrar's DNS, point the domain to GitHub Pages
    (A records to GitHub's Pages IPs, or a CNAME to `<username>.github.io`).
 3. In repo Settings → Pages, set the custom domain and enforce HTTPS.
-
-## Adding a new category / product
-
-1. Add the file to `assets/`.
-2. Add one entry to `PRODUCTS` in `products.js` (copy an existing entry).
-3. If the category is new, add it to the `CATEGORIES` array in `index.html`
-   (status `"live"` once it has products, `"soon"` before that).

@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 5
+      "product_count": 6
     },
     {
       "slug": "colorful-prints",
@@ -61,7 +61,7 @@
       "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
       "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
-      "product_count": 2
+      "product_count": 3
     },
     {
       "slug": "stickers",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "spreadsheets",
@@ -3446,6 +3446,138 @@
         "assets/previews/teacher-appreciation-cards/preview-1.jpg",
         "assets/previews/teacher-appreciation-cards/preview-2.jpg",
         "assets/previews/teacher-appreciation-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "mothers-day-coloring-pages",
+      "name": "Mother's Day Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/mothers-day-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPG pages (2480x3508, 300 DPI) + 25-page A4 PDF + 25-page US Letter PDF + README",
+      "payhip_key": "KJp8B",
+      "buy_type": "embed",
+      "description": "Give Mom a gift made by hand with 25 original Mother's Day colouring pages, ready to print at home. The pack opens with a big mixed bouquet in a vase, a \"Best Mom\" letter page, a steaming teapot with two mugs, a garden scene with a watering can and picket fence, a flower wreath, a basket of tulips and daisies, and \"Mom\" above a tulip row. There is a tulip field, a gift box with a bow, a butterfly garden, a sunflower close-up, and a \"Happy Mother's Day\" banner with roses. A roses-only bouquet, a daisy garland, a breakfast tray, a flower mandala and a heart garden bed follow, then a birdhouse with a lovebird, a \"Love You Mom\" letter page, a watering can over tulips, a daisy crown, a two-tier cake with candles, a standing photo frame and a hummingbird at a tulip. It closes with a \"Best Mom\" finale bouquet, teapot and gift box. Every page is clean black outline art on white with no shading, so crayons, coloured pencils and markers all work well. Print the A4 or US Letter PDF, or print single pages as JPGs at 300 DPI. Please note: the pages are simple programmatic line art, not hand-drawn illustration. Density varies across pages — some pages are intentionally simple. Overlapping outlines are part of the style. The US Letter PDF is the A4 artwork resized, so its margins differ slightly from the A4 version. Not tested by physical printing.",
+      "short": "25 printable Mother's Day colouring pages: bouquets, roses, tulips, daisies, teapot, garden scenes, butterflies, hearts, as 300 DPI JPGs and A4 + Letter PDFs.",
+      "seo_title": "Mother's Day Coloring Pages - 25 Printable Pages",
+      "meta": "25 printable Mother's Day colouring pages: bouquets, roses, tulips, daisies, teapot, garden scenes, butterflies, hearts, as 300 DPI JPGs and A4 + Letter PDFs.",
+      "keywords": [
+        "mother's day coloring pages",
+        "mother's day colouring pages printable",
+        "mothers day coloring pages for kids",
+        "happy mother's day coloring page",
+        "best mom coloring page",
+        "mother's day printables",
+        "mother's day coloring pages printable",
+        "mom coloring pages",
+        "mother's day activity printable",
+        "flower coloring pages for mom",
+        "mother's day gift printable",
+        "tulip coloring pages"
+      ],
+      "included": [
+        "25 JPG pages (2480×3508, 300 DPI)",
+        "25-page A4 PDF",
+        "25-page US Letter PDF",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/mothers-day-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/mothers-day-coloring-pages/preview-1.jpg",
+        "assets/previews/mothers-day-coloring-pages/preview-2.jpg",
+        "assets/previews/mothers-day-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "little-bee-spring-adventure",
+      "name": "Printable Children's Storybook: The Little Bee's Spring Adventure",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 6,
+      "image": "assets/little-bee-spring-adventure-cover.png",
+      "file": "ZIP with 15-page US Letter PDF (cover + 12 illustrated story pages + colouring page + draw-your-own-bee page) + README",
+      "payhip_key": "14hBY",
+      "buy_type": "embed",
+      "description": "Follow Bella the little bee on her very first spring day in this 15-page printable storybook for children ages 4 to 8. Bella wakes up in her hive on the first warm morning of spring and flies out into the garden all by herself. Across 12 illustrated story pages she visits red tulips and white daisies, dances with a bright orange butterfly, plays hide-and-seek with a ladybug under a big green leaf, climbs the tallest sunflower, says hello to a frog by the pond, hums along with the singing birds, and finds a field of soft purple lavender before flying home at sunset. Each page has one short, simple paragraph in large readable type and a matching full-colour illustration, so young readers can follow along and find Bella in every picture. The book finishes with a black-and-white colouring page of Bella in her garden and a draw-your-own-bee page with a dotted bee starter and fill-in lines. Print at home on US Letter paper, staple the pages together, and read it again and again. Please note: the illustrations are programmatic flat vector-style shapes, not hand-drawn art or photographs. The same bee drawing is reused, scaled and positioned, in every scene — not 12 individually drawn poses. The birds on one page are simple \"m\" marks with music notes, not detailed birds. No live print test was performed.",
+      "short": "Printable storybook for ages 4-8: Bella the bee's first spring day - tulips, a butterfly, a ladybug and a frog, plus colouring page and draw-your-own-bee page.",
+      "seo_title": "The Little Bee's Spring Adventure - Printable Storybook",
+      "meta": "Printable storybook for ages 4-8: Bella the bee's first spring day - tulips, a butterfly, a ladybug and a frog, plus colouring page and draw-your-own-bee page.",
+      "keywords": [
+        "printable children's storybook",
+        "bee storybook printable",
+        "spring storybook for kids",
+        "printable storybook ages 4-8",
+        "little bee story",
+        "kids bedtime story printable",
+        "spring picture book printable",
+        "bee colouring page",
+        "draw your own bee",
+        "printable book for kids",
+        "spring garden story kids",
+        "read aloud story printable"
+      ],
+      "included": [
+        "15-page US Letter PDF (cover + 12 illustrated story pages)",
+        "Colouring page of Bella in her garden",
+        "Draw-your-own-bee page with dotted bee starter",
+        "README with printing and reading instructions"
+      ],
+      "gallery": [
+        "assets/little-bee-spring-adventure-cover.png"
+      ],
+      "previews": [
+        "assets/previews/little-bee-spring-adventure/preview-1.jpg",
+        "assets/previews/little-bee-spring-adventure/preview-2.jpg",
+        "assets/previews/little-bee-spring-adventure/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "graduation-svg-bundle",
+      "name": "Graduation SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/graduation-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVG cut files + 20 transparent PNGs (3000x3000) + 2-page contact-sheet PDF + README",
+      "payhip_key": "wMgKI",
+      "buy_type": "embed",
+      "description": "Celebrate the graduate with 20 original single-colour black SVG cut files, made for graduation crafting. The bundle includes graduation caps in several styles: a classic cap, a cap with tassel, a cap with stars and a cap on a stack of books. It also includes a diploma scroll, a diploma with a bow, a tassel, a star, three stars, a balloon with a star cut-out, a laurel wreath, an open book, a stack of books and a cute owl graduate wearing a cap. Six lettering designs are included as true vector outlines, so they cut exactly as shown with no font needed: Class of 2027, Congrats Grad, Congrats with stars, Grad, Proud Graduate and You Did It! Every design comes as an SVG for cutting on vinyl, iron-on, cardstock or sticker paper in Cricut Design Space or Silhouette Studio, plus a matching transparent PNG at 3000 by 3000 pixels for printing or mockups. Each file is one black layer you can recolour to any colour you like. A two-page contact sheet shows all 20 designs at a glance. Perfect for graduation cards, shirts, mugs, decals, banners and gifts. Please note: the designs are flat programmatic vector silhouettes, not hand-drawn art. \"Class of 2027\" is the only year wording in the bundle — no school names. No live Cricut or Silhouette cut test was performed. No EPS or DXF files are included.",
+      "short": "20 single-colour black graduation SVG cut files for Cricut and Silhouette: caps, diplomas, Class of 2027 lettering, stars and books, each with a matching PNG.",
+      "seo_title": "Graduation SVG Bundle - 20 Cut Files for Cricut",
+      "meta": "20 single-colour black graduation SVG cut files for Cricut and Silhouette: caps, diplomas, Class of 2027 lettering, stars and books, each with a matching PNG.",
+      "keywords": [
+        "graduation svg",
+        "graduation svg bundle",
+        "class of 2027 svg",
+        "congrats grad svg",
+        "graduation cap svg",
+        "grad svg",
+        "proud graduate svg",
+        "you did it svg",
+        "graduation cut files",
+        "graduation cricut svg",
+        "diploma svg",
+        "graduation owl svg"
+      ],
+      "included": [
+        "20 SVG cut files (viewBox 0 0 600 600, single-colour black)",
+        "20 matching transparent PNGs (3000×3000)",
+        "2-page contact-sheet PDF showing all 20 designs",
+        "README with Cricut & Silhouette instructions"
+      ],
+      "gallery": [
+        "assets/graduation-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/graduation-svg-bundle/preview-1.jpg",
+        "assets/previews/graduation-svg-bundle/preview-2.jpg",
+        "assets/previews/graduation-svg-bundle/preview-3.jpg"
       ],
       "badge": null
     }

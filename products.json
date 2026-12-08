@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "spreadsheets",
@@ -141,7 +141,7 @@
       "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
       "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "courses",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 12
+      "product_count": 13
     }
   ],
   "products": [
@@ -4019,6 +4019,138 @@
         "assets/previews/summer-wall-art/preview-1.jpg",
         "assets/previews/summer-wall-art/preview-2.jpg",
         "assets/previews/summer-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "halloween-coloring-pages",
+      "name": "Halloween Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/halloween-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (300 DPI) + A4 + US Letter PDFs (25 pages each) + README",
+      "payhip_key": "CHLlW",
+      "buy_type": "embed",
+      "description": "Get ready for a spooky, friendly Halloween with 25 printable colouring pages made for kids. Each page has bold black outlines that are easy to colour with crayons, coloured pencils or markers, and every design is friendly, never scary: smiling jack-o'-lanterns, cute ghosts, bats, a black cat, a witch's hat and broom, a cauldron, candy corn, a spider web, an owl, a mummy, a cartoon skeleton, a scarecrow, a pumpkin patch and a pumpkin carriage. Five pages have big outline words to colour in: Happy Halloween, Spooky Fun, Boo!, Trick or Treat and Halloween. You get every page as a high-resolution 300 DPI JPG plus a 25-page A4 PDF and a 25-page US Letter PDF, so you can print one page or the whole set. Perfect for Halloween parties, classroom activities, trick-or-treat bags and rainy autumn afternoons. No date is printed on any page, so the set works every year. Please note: the pages are simple programmatic line art, not hand-drawn. The US Letter PDF is A4 artwork resized, so its margins differ slightly from the A4 PDF. No live print test was done.",
+      "short": "25 friendly Halloween colouring pages for kids: smiling pumpkins, ghosts, bats, a witch, a skeleton and more. Print at home in A4 or US Letter, 300 DPI.",
+      "seo_title": "Halloween Coloring Pages for Kids – 25 Printable Pages",
+      "meta": "25 friendly Halloween colouring pages for kids: smiling pumpkins, ghosts, bats, a witch, a skeleton and more. Print at home in A4 or US Letter, 300 DPI.",
+      "keywords": [
+        "halloween coloring pages",
+        "halloween coloring pages for kids",
+        "printable halloween coloring pages",
+        "jack-o-lantern coloring pages",
+        "ghost coloring pages",
+        "cute halloween coloring",
+        "halloween activity pages",
+        "trick or treat coloring",
+        "pumpkin coloring pages",
+        "halloween printables for kids",
+        "spooky coloring pages",
+        "halloween party coloring"
+      ],
+      "included": [
+        "25 individual JPGs (2480×3508, 300 DPI)",
+        "25-page A4 PDF + 25-page US Letter PDF",
+        "Happy Halloween lettering pages for colouring",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/halloween-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/halloween-coloring-pages/preview-1.jpg",
+        "assets/previews/halloween-coloring-pages/preview-2.jpg",
+        "assets/previews/halloween-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "back-to-school-labels",
+      "name": "Back to School Printable Labels & Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 5,
+      "image": "assets/back-to-school-labels-cover.png",
+      "file": "ZIP with 2 PDFs (labels + tags) + 24 PNGs (300 DPI) + README",
+      "payhip_key": "cx2zU",
+      "buy_type": "embed",
+      "description": "Get ready for the first day of school with 24 printable designs, ready to print at home on US Letter paper. The pack includes 12 name labels and 12 gift tags in the same 12 school themes: pencils, crayons, books, apple, ruler, backpack, school bus, globe, alphabet blocks, stars, paint palette and lunchbox, with different artwork on the labels and the tags. Each label measures 2.6 by 1.0 inches and has a blank Name line to write on; the labels PDF prints 10 copies of one design per page, so you print only the sheet you need. Each gift tag measures 2.5 by 3.5 inches, with a marked punch hole and To and From lines, ready to tie to a gift. No dates are printed anywhere, so the pack works every school year. Every design is also included as an individual PNG at 300 DPI, so you can print one label or tag at a time. The wording is printed as part of each design and cannot be edited; fill in the blank lines by hand. Print one test sheet first and check the size, then cut along the dashed lines and label books, notebooks, pencil cases and lunchboxes. Please note: the artwork is programmatic vector-style drawing, not hand-drawn or photography, and the school bus is generic with no brand marks. No live print test was done.",
+      "short": "12 printable back to school name labels and 12 gift tags with pencils, crayons, books, apples, backpacks and school buses, ready to print on US Letter.",
+      "seo_title": "Back to School Printable Labels & Gift Tags - 24 Designs",
+      "meta": "12 printable back to school name labels and 12 gift tags with pencils, crayons, books, apples, backpacks and school buses, ready to print on US Letter.",
+      "keywords": [
+        "back to school labels printable",
+        "back to school gift tags",
+        "printable name labels for school",
+        "school labels printable",
+        "back to school tags printable",
+        "name labels for kids",
+        "school supply labels",
+        "printable gift tags for teachers",
+        "back to school printables",
+        "classroom labels printable",
+        "school book labels",
+        "lunchbox labels printable"
+      ],
+      "included": [
+        "12 name labels (2.6×1.0 in, 10 copies per page in the labels PDF)",
+        "12 gift tags (2.5×3.5 in, 4 per page, punch hole + To/From lines)",
+        "24 individual PNGs (300 DPI) — 12 labels + 12 tags",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/back-to-school-labels-cover.png"
+      ],
+      "previews": [
+        "assets/previews/back-to-school-labels/preview-1.jpg",
+        "assets/previews/back-to-school-labels/preview-2.jpg",
+        "assets/previews/back-to-school-labels/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-vacation-budget-2027",
+      "name": "Summer Vacation Budget Spreadsheet 2027",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 8,
+      "image": "assets/summer-vacation-budget-2027-cover.png",
+      "file": "ZIP with 6-tab XLSX workbook + 3-page quick-start guide PDF + README",
+      "payhip_key": "ktXbS",
+      "buy_type": "embed",
+      "description": "Plan your summer vacation budget in one spreadsheet. The 6-tab workbook works in Microsoft Excel and Google Sheets, with no macros. Trip Overview shows your dates, travellers, total budget, cost per traveller and cost per day. Budget by Category splits your total across 10 categories — transport, flights, lodging, food, activities, beach gear, shopping, insurance, snacks and an emergency fund — and shows each share, what is spent and what is left. The Daily Spending Log records what you spend each day, with a running total. The Savings Plan works out how much to save each month before you go, with a month-by-month plan and what-if tables. Trip Scenarios compares a 3-day weekend getaway, a 7-day family beach trip and a 14-day road trip. The Packing Checklist groups your list by category, with a packed count that updates as you tick things off. Sample data is included — a 7-day family beach trip for 4 travellers, $3,500 budget ($875.00 per traveller, $500.00 per day), a 12-entry spending log and a $700-a-month savings plan — so you can see how it works. Yellow cells are yours to type in; white cells are formulas. This is a budget planner, not financial advice. Please note: the workbook was verified by LibreOffice recalculation only (166 formula cells, 0 errors) — it was not click-tested inside real Excel or Google Sheets. The savings plan assumes flat monthly saving and stable prices.",
+      "short": "Plan your summer vacation budget with this 6-tab Excel & Google Sheets spreadsheet: trip costs, daily spending log, savings plan, trip scenarios & packing list.",
+      "seo_title": "Summer Vacation Budget Spreadsheet 2027 — Plan & Save",
+      "meta": "Plan your summer vacation budget with this 6-tab Excel & Google Sheets spreadsheet: trip costs, daily spending log, savings plan, trip scenarios & packing list.",
+      "keywords": [
+        "summer vacation budget spreadsheet",
+        "vacation budget planner",
+        "summer trip budget template",
+        "holiday budget spreadsheet excel",
+        "vacation spending tracker",
+        "travel budget planner",
+        "summer vacation savings plan",
+        "trip budget calculator",
+        "family vacation budget",
+        "beach trip budget planner",
+        "vacation packing checklist",
+        "travel expense tracker"
+      ],
+      "included": [
+        "6-tab XLSX workbook (Excel & Google Sheets, no macros)",
+        "Trip overview, budget by category, daily spending log, savings plan, trip scenarios, packing checklist",
+        "Sample data: 7-day family beach trip, $3,500 for 4 travellers",
+        "3-page quick-start guide (PDF)"
+      ],
+      "gallery": [
+        "assets/summer-vacation-budget-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-vacation-budget-2027/preview-1.jpg",
+        "assets/previews/summer-vacation-budget-2027/preview-2.jpg",
+        "assets/previews/summer-vacation-budget-2027/preview-3.jpg"
       ],
       "badge": null
     }

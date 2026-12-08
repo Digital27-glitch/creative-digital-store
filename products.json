@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 2
+      "product_count": 4
     },
     {
       "slug": "templates",
@@ -41,7 +41,7 @@
       "meta": "Business templates: investor-ready pitch decks in 6 colour themes, 40 slides each, editable PowerPoint + PDF. Present with confidence.",
       "alt": "Templates — business pitch deck templates",
       "image": "assets/categories/templates.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "cv-resume",
@@ -926,6 +926,136 @@
         "assets/previews/ramadan-planner-2027/preview-2.jpg",
         "assets/previews/ramadan-planner-2027/preview-3.jpg",
         "assets/previews/ramadan-planner-2027/preview-4.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "wall-calendar-2027",
+      "name": "2027 Printable Wall Calendar",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 6,
+      "image": "assets/wall-calendar-2027-cover.png",
+      "file": "ZIP with 13-page printable wall calendar PDF (US Letter landscape)",
+      "payhip_key": "DQT3g",
+      "buy_type": "embed",
+      "description": "Start 2027 organised with this clean, easy-to-read printable wall calendar. You get a cover page plus one large monthly page for every month of 2027, sized for US Letter paper in landscape so each date box has room to write in appointments, birthdays and reminders. Every date and weekday was checked against the real 2027 calendar, and all eleven US federal holidays are marked in colour, including the observed days when a holiday falls on a weekend. Each month also has a lined notes section at the bottom for plans, goals and to-dos. Weekends are lightly shaded so the week is easy to scan at a glance. Just download the PDF, print the months you need, and hang it on your wall, pin it to a board or keep it on your desk. Perfect for your home, office, classroom or kitchen, and a simple gift for anyone who likes planning on paper. Please note: the design is deliberately simple — clean shapes and text, no photos — so it prints crisply in black-and-white. Only US federal holidays are marked, and the PDF is US Letter landscape, so choose Landscape / Fit to page in your print dialog.",
+      "short": "Printable 2027 wall calendar, US Letter landscape. All 12 months with correct dates, US federal holidays marked, and a notes space on every page. Print at home.",
+      "seo_title": "2027 Printable Wall Calendar - US Letter, Holidays Marked",
+      "meta": "Printable 2027 wall calendar, US Letter landscape. All 12 months with correct dates, US federal holidays marked, and a notes space on every page. Print at home.",
+      "keywords": [
+        "2027 wall calendar printable",
+        "printable calendar 2027",
+        "2027 monthly calendar PDF",
+        "US Letter wall calendar",
+        "2027 calendar with holidays",
+        "printable wall calendar",
+        "2027 calendar PDF download",
+        "monthly planner calendar 2027",
+        "print at home calendar",
+        "2027 calendar with notes space",
+        "landscape wall calendar 2027",
+        "2027 US federal holidays calendar"
+      ],
+      "included": [
+        "13-page PDF (cover + 12 monthly pages, US Letter landscape)",
+        "US federal holidays marked",
+        "notes space on every month"
+      ],
+      "gallery": [
+        "assets/wall-calendar-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/wall-calendar-2027/preview-1.jpg",
+        "assets/previews/wall-calendar-2027/preview-2.jpg",
+        "assets/previews/wall-calendar-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "wedding-suite",
+      "name": "Wedding Invitation & Stationery Suite",
+      "category": "templates",
+      "category_label": "Templates",
+      "price": 12,
+      "image": "assets/wedding-suite-cover.png",
+      "file": "ZIP with editable 20-slide PPTX + 20 print-ready PDFs",
+      "payhip_key": "8DYnw",
+      "buy_type": "embed",
+      "description": "Plan your whole wedding look in one matching set. This 20-piece invitation and stationery suite in elegant sage, gold and cream covers everything from the first invitation to the last thank-you card: invitation, RSVP card, details card, ceremony program, menu, two place-card designs, two table-number styles, welcome sign, seating chart, envelope liner, belly band, monogram card, unplugged ceremony, bar, dessert and hashtag signs, plus a gift and registry card. You get one editable PowerPoint file with all 20 pieces as real, editable text, and 20 print-ready PDFs, each sized for printing at home or at a print shop. Simply replace the placeholder names, date and venue with your own details and print. No physical item is shipped; this is an instant digital download for your own wedding use. Please note: the PowerPoint file uses one 10 × 7 in slide size for all 20 pieces — the PDFs are each at the piece's true print size. The seating chart lists guest groups per table, not individual names; place cards are one card per PDF page; and there is no envelope template (the liner is sized for a standard A7 envelope).",
+      "short": "20-piece wedding invitation and stationery suite in sage, gold and cream. Editable PowerPoint and print-ready PDFs: invitation, RSVP, program, menu and signs.",
+      "seo_title": "Wedding Invitation Suite | 20 Editable Pieces in Sage & Gold",
+      "meta": "20-piece wedding invitation and stationery suite in sage, gold and cream. Editable PowerPoint and print-ready PDFs: invitation, RSVP, program, menu and signs.",
+      "keywords": [
+        "wedding invitation suite",
+        "editable wedding invitation",
+        "wedding stationery set",
+        "sage and gold wedding",
+        "wedding invitation template powerpoint",
+        "printable wedding invitation",
+        "wedding RSVP card template",
+        "wedding ceremony program template",
+        "wedding table numbers printable",
+        "wedding welcome sign template",
+        "wedding seating chart template",
+        "wedding menu card template"
+      ],
+      "included": [
+        "Editable 20-slide PPTX (one piece per slide)",
+        "20 print-ready PDFs, one per piece",
+        "sage, gold & cream palette"
+      ],
+      "gallery": [
+        "assets/wedding-suite-cover.png"
+      ],
+      "previews": [
+        "assets/previews/wedding-suite/preview-1.jpg",
+        "assets/previews/wedding-suite/preview-2.jpg",
+        "assets/previews/wedding-suite/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "meal-planner-2027",
+      "name": "Meal Planner & Recipe Binder 2027",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/meal-planner-2027-cover.png",
+      "file": "ZIP with 24-page printable meal planner PDF (US Letter)",
+      "payhip_key": "PkGpn",
+      "buy_type": "embed",
+      "description": "Stop asking \"what's for dinner?\" every night. This 24-page printable Meal Planner & Recipe Binder 2027 gives you one tidy system for the whole year: six weekly meal-planning pages with breakfast, lunch, dinner and snacks for all seven days, each with its own shopping-list box, plus monthly overviews that help you cook with the seasons. Four blank recipe record sheets let you save the meals your family actually loves, with space for servings, times, ingredients, method, notes and a star rating — and four complete sample recipes (lemon herb roast chicken, one-pan creamy tomato pasta, slow cooker beef stew and banana oat pancakes) show you exactly how the sheets work. Two grocery lists, pantry and freezer inventory pages and a weekly prep checklist keep shopping organised and cut food waste. Print at home on US Letter paper and reprint the weekly pages as often as you like. Instant download, for personal use. Please note: this binder is print-and-write — it is NOT hyperlinked and NOT fillable. It includes 6 weekly planner pages, so reprint them as often as you like for the full year.",
+      "short": "A 24-page printable meal planner binder: weekly menus, recipe record sheets, 4 complete sample recipes, grocery lists, pantry and freezer inventory pages.",
+      "seo_title": "Meal Planner & Recipe Binder 2027 | Weekly Menus & Lists",
+      "meta": "A 24-page printable meal planner binder: weekly menus, recipe record sheets, 4 complete sample recipes, grocery lists, pantry and freezer inventory pages.",
+      "keywords": [
+        "meal planner printable",
+        "weekly meal planner",
+        "recipe binder",
+        "meal planning printable",
+        "grocery list printable",
+        "pantry inventory",
+        "freezer inventory",
+        "recipe record sheet",
+        "meal prep planner",
+        "printable meal planner 2027",
+        "weekly menu planner",
+        "family meal planner"
+      ],
+      "included": [
+        "24-page printable PDF binder (US Letter)",
+        "6 weekly planners",
+        "4 blank recipe sheets + 4 complete sample recipes",
+        "grocery lists, pantry & freezer inventory"
+      ],
+      "gallery": [
+        "assets/meal-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/meal-planner-2027/preview-1.jpg",
+        "assets/previews/meal-planner-2027/preview-2.jpg",
+        "assets/previews/meal-planner-2027/preview-3.jpg"
       ],
       "badge": null
     }

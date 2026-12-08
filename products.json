@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 10
+      "product_count": 11
     },
     {
       "slug": "colorful-prints",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "spreadsheets",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 14
+      "product_count": 15
     }
   ],
   "products": [
@@ -4459,6 +4459,138 @@
         "assets/previews/halloween-wall-art/preview-1.jpg",
         "assets/previews/halloween-wall-art/preview-2.jpg",
         "assets/previews/halloween-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "christmas-coloring-pages",
+      "name": "Christmas Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/christmas-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480×3508, 300 DPI) + 25-page A4 PDF + 25-page US Letter PDF + README",
+      "payhip_key": "TGZJ5",
+      "buy_type": "embed",
+      "description": "Get ready for Christmas with 25 printable colouring pages made for kids. Each page has bold black outlines that are easy to colour with crayons, coloured pencils or markers, and every design is friendly and festive, never scary: a smiling Santa face, Santa with his gift bag, a reindeer, Santa's sleigh, Christmas trees with ornaments, a snowman, candy canes, a gingerbread man and a gingerbread house, Christmas stockings, baubles on a garland, a wreath, a pile of presents, jingle bells, holly, a cheerful elf, a fireplace, snowflakes, a penguin, a polar bear, a friendly angel and a snowy pine forest. Five pages have big outline words to colour in: Merry Christmas, Happy Holidays, Jingle Bells, Ho Ho Ho and Santa. You get every page as a high-resolution 300 DPI JPG plus a 25-page A4 PDF and a 25-page US Letter PDF, so you can print one page or the whole set. Perfect for Christmas parties, classroom activities, stocking fillers and cosy winter afternoons. No date is printed on any page, so the set works every Christmas. Please note: the pages are simple programmatic line art, not hand-drawn. Some pages are intentionally sparse, and overlapping outlines are part of the style. The sleigh has no Santa in it and the reindeer stand beside it, not harnessed. No live print test was done, and the US Letter PDF is the A4 artwork resized, so margins differ slightly.",
+      "short": "25 Christmas colouring pages for kids: Santa, a reindeer, a snowman, a Christmas tree, an elf, a penguin and more. Print at home in A4 or US Letter, 300 DPI.",
+      "seo_title": "Christmas Coloring Pages for Kids – 25 Printable Pages",
+      "meta": "25 Christmas colouring pages for kids: Santa, a reindeer, a snowman, a Christmas tree, an elf, a penguin and more. Print at home in A4 or US Letter, 300 DPI.",
+      "keywords": [
+        "christmas coloring pages",
+        "christmas coloring pages for kids",
+        "printable christmas coloring pages",
+        "santa coloring pages",
+        "reindeer coloring pages",
+        "christmas tree coloring pages",
+        "snowman coloring pages",
+        "christmas printables for kids",
+        "holiday coloring pages",
+        "elf coloring pages",
+        "penguin coloring pages",
+        "christmas activity pages"
+      ],
+      "included": [
+        "25 JPGs (2480×3508, 300 DPI)",
+        "25-page A4 PDF + 25-page US Letter PDF",
+        "5 lettering pages to colour: Merry Christmas, Happy Holidays, Jingle Bells, Ho Ho Ho, Santa",
+        "README with printing tips"
+      ],
+      "gallery": [
+        "assets/christmas-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/christmas-coloring-pages/preview-1.jpg",
+        "assets/previews/christmas-coloring-pages/preview-2.jpg",
+        "assets/previews/christmas-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "christmas-svg-bundle",
+      "name": "Christmas SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/christmas-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVGs + 20 PNGs (3000×3000) + 2-page contact sheet + README",
+      "payhip_key": "2aScP",
+      "buy_type": "embed",
+      "description": "Get Christmas-ready with 20 friendly cut files made for Cricut and Silhouette. Every design is a single-colour black silhouette — cheerful, never scary — including a Santa hat, a Christmas tree with a star, a reindeer, a snowman, a candy cane, a gingerbread man, a stocking, an ornament bauble, a wreath, a present, a sleigh, a bell, a holly sprig, a star, a snowflake, an elf hat, a fireplace with a stocking, and a penguin in a Santa hat. Two designs are bold \"Merry Christmas\" and \"Ho Ho Ho\" lettering in true vector outlines, ready to cut. Each design comes as an SVG for cutting and a matching transparent PNG at 3000 x 3000 pixels for print-and-cut, cards and Christmas party printables. Because each SVG is one black layer, recolouring it in Design Space or Silhouette Studio takes seconds. Fine details cut best at 3 inches or larger. No date is printed in any design, so the bundle works for Christmas every year. No EPS or DXF files are included, and no live Cricut or Silhouette cut test has been performed. Please note: the designs are flat programmatic vector silhouettes, not hand-drawn. The snowman's third button is hidden where circles overlap, and the sleigh gift boxes are plain rectangles with no ribbon detail.",
+      "short": "20 friendly Christmas SVG cut files for Cricut and Silhouette: Santa hat, tree, reindeer, snowman, candy cane and more. One black layer, easy to recolour.",
+      "seo_title": "Christmas SVG Bundle – 20 Cut Files for Cricut & Silhouette",
+      "meta": "20 friendly Christmas SVG cut files for Cricut and Silhouette: Santa hat, tree, reindeer, snowman, candy cane and more. One black layer, easy to recolour.",
+      "keywords": [
+        "christmas svg bundle",
+        "christmas svg cut files",
+        "christmas svg for cricut",
+        "christmas svg for silhouette",
+        "santa hat svg",
+        "christmas tree svg",
+        "reindeer svg",
+        "snowman svg cut file",
+        "gingerbread man svg",
+        "merry christmas svg",
+        "candy cane svg",
+        "christmas cut files bundle"
+      ],
+      "included": [
+        "20 single-colour black SVGs (friendly Christmas designs)",
+        "Matching transparent PNGs at 3000×3000 px",
+        "2-page contact sheet of all 20 designs",
+        "README with Cricut/Silhouette instructions"
+      ],
+      "gallery": [
+        "assets/christmas-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/christmas-svg-bundle/preview-1.jpg",
+        "assets/previews/christmas-svg-bundle/preview-2.jpg",
+        "assets/previews/christmas-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "christmas-cards",
+      "name": "Christmas Printable Cards & Gift Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/christmas-cards-cover.png",
+      "file": "ZIP with 2 PDFs + 12 card-front PNGs + 12 gift-tag PNGs (300 DPI) + README",
+      "payhip_key": "PKpnX",
+      "buy_type": "embed",
+      "description": "Send Christmas wishes with 24 printable designs, ready to print at home on US Letter paper. The pack includes 12 half-fold greeting cards, each printing on one sheet and folding to 8.5 by 5.5 inches, with a blank inside and a small wreath, snowflake and holly motif, so you can write your own message. The 12 card wordings are Merry Christmas, Happy Holidays, Season's Greetings, Ho Ho Ho, Merry Christmas to You, Joy to the World, Peace on Earth, Happy Christmas, Warmest Wishes, Merry and Bright, Have a Merry Christmas and Christmas Joy, with Santa, a reindeer, a wreath, presents, ornaments, snowflakes, a snowman, a stocking, bells, candy canes and a gingerbread man. You also get 12 matching gift tags, each 2.5 by 3.5 inches, with a marked punch hole and To and From lines. No year is printed anywhere, so the pack works every Christmas. Every design is also included as an individual 300 DPI PNG, so you can print one card or tag at a time. The wording is printed as part of each design and cannot be edited. Print one test sheet first, then fold along the dashed line and cut the tags along the dashed guides. Please note: the card art is raster inside the PDFs, so the wording cannot be edited, and the card insides are blank for your own message. The artwork is programmatic vector-style, stylised rather than realistic, with no licensed characters. No live print test was done — print one test sheet first.",
+      "short": "12 printable Christmas greeting cards and 12 gift tags with Santa, a reindeer, snowmen, candy canes, wreaths and more. Print at home on US Letter, 300 DPI.",
+      "seo_title": "Christmas Printable Cards & Gift Tags – 24 Designs",
+      "meta": "12 printable Christmas greeting cards and 12 gift tags with Santa, a reindeer, snowmen, candy canes, wreaths and more. Print at home on US Letter, 300 DPI.",
+      "keywords": [
+        "christmas printable cards",
+        "christmas gift tags printable",
+        "printable christmas cards",
+        "christmas cards print at home",
+        "merry christmas cards printable",
+        "christmas gift tags",
+        "printable christmas gift tags",
+        "half fold christmas cards",
+        "christmas cards and tags bundle",
+        "printable holiday cards",
+        "seasons greetings cards printable",
+        "christmas tags to and from"
+      ],
+      "included": [
+        "12 half-fold greeting cards (2 PDFs, print at home on US Letter)",
+        "12 matching gift tags with punch hole and To/From lines",
+        "24 individual 300 DPI PNGs (12 card fronts + 12 tags)",
+        "README with printing, folding and cutting instructions"
+      ],
+      "gallery": [
+        "assets/christmas-cards-cover.png"
+      ],
+      "previews": [
+        "assets/previews/christmas-cards/preview-1.jpg",
+        "assets/previews/christmas-cards/preview-2.jpg",
+        "assets/previews/christmas-cards/preview-3.jpg"
       ],
       "badge": null
     }

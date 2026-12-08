@@ -17,6 +17,12 @@
 
 * { box-sizing: border-box; }
 
+/* Never allow horizontal page scroll: everything must fit the viewport.
+   `clip` (unlike `hidden`) does not create a scroll container, so the
+   sticky header keeps working. */
+html, body { overflow-x: clip; }
+img { max-width: 100%; }
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -47,19 +53,71 @@ header {
   max-width: 1120px;
   margin: 0 auto;
 }
-.logo { font-size: 1.4rem; font-weight: 800; color: var(--ink); letter-spacing: -0.5px; }
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
 .logo span { color: var(--teal); }
 .logo:hover { text-decoration: none; }
-nav { display: flex; gap: 22px; font-size: 0.95rem; }
-nav a { color: var(--ink); font-weight: 600; }
+/* Desktop: links take the middle space and stay centered, never wrap. */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 22px;
+  font-size: 0.95rem;
+}
+nav a { color: var(--ink); font-weight: 600; white-space: nowrap; }
 nav a:hover { color: var(--teal); text-decoration: none; }
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
 .nav-cta {
   background: var(--teal);
   color: #fff !important;
   padding: 8px 16px;
   border-radius: 999px;
+  white-space: nowrap;
+  font-weight: 600;
 }
-.nav-cta:hover { background: var(--teal-dark); }
+.nav-cta:hover { background: var(--teal-dark); text-decoration: none; }
+.cta-short { display: none; }
+/* Hamburger: hidden on desktop, shown under the mobile breakpoint. */
+.nav-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--ink);
+  border-radius: 2px;
+  margin: 2.5px 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+/* Turn the hamburger into an X while the menu is open. */
+header.nav-open .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+header.nav-open .nav-toggle span:nth-child(2) { opacity: 0; }
+header.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -243,10 +301,50 @@ footer li { margin-bottom: 6px; }
 .footer-note { width: 100%; border-top: 1px solid #374151; padding-top: 16px; color: #9ca3af; font-size: 0.85rem; }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 640px) {
-  .hero h1 { font-size: 1.8rem; }
+/* 800px breakpoint: below this the header switches to logo + small CTA pill
+   + hamburger, with the nav as a dropdown panel. The desktop row is kept
+   intact down to 800px so it never wraps or overflows. */
+@media (max-width: 800px) {
+  .header-inner { padding: 10px 16px; gap: 10px; }
+  .logo { font-size: 1.2rem; }
+  .nav-toggle { display: flex; }
+  /* Small pill that fits next to the logo and hamburger at 360px. */
+  .nav-cta { padding: 7px 12px; font-size: 0.82rem; }
+  .cta-full { display: none; }
+  .cta-short { display: inline; }
+  /* Dropdown menu, hidden until the hamburger opens it. */
+  nav#main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 14px 22px rgba(0, 0, 0, 0.10);
+    padding: 6px 20px 12px;
+  }
+  header.nav-open nav#main-nav { display: flex; }
+  nav#main-nav a { padding: 12px 2px; border-top: 1px solid var(--line); }
+  nav#main-nav a:first-child { border-top: none; }
+
   .hero { padding: 44px 20px 52px; }
-  nav { gap: 14px; font-size: 0.88rem; }
-  .nav-cta { padding: 7px 12px; }
+  .hero h1 { font-size: 1.8rem; }
   section { padding: 36px 0; }
+  /* One column on phones: grids size themselves, but be explicit. */
+  .cat-grid { grid-template-columns: 1fr; }
+  .product-grid { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+}
+
+/* Very small phones (360px and under). */
+@media (max-width: 400px) {
+  .hero h1 { font-size: 1.6rem; }
+  .hero p { font-size: 1rem; }
+  .hero .btn { font-size: 0.95rem; padding: 12px 20px; }
+  .logo { font-size: 1.1rem; }
+  .container { padding: 0 16px; }
 }

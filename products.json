@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "colorful-prints",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 5
+      "product_count": 6
     },
     {
       "slug": "cards-stationery",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 10
+      "product_count": 11
     }
   ],
   "products": [
@@ -3578,6 +3578,139 @@
         "assets/previews/graduation-svg-bundle/preview-1.jpg",
         "assets/previews/graduation-svg-bundle/preview-2.jpg",
         "assets/previews/graduation-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "fathers-day-cards",
+      "name": "Father's Day Printable Cards & Gift Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/fathers-day-cards-cover.png",
+      "file": "ZIP with 2 PDFs (13-page cards file + 3-page tags file) + 12 card-front PNGs + 12 gift-tag PNGs (300 DPI) + README",
+      "payhip_key": "RHIi5",
+      "buy_type": "embed",
+      "description": "Make Father's Day personal with 24 original printable designs in navy, teal, warm browns and gold, ready to print at home on US Letter paper. The pack includes 12 half-fold greeting cards and 12 gift tags, all drawn in a matching style with ties, tools, grills, fishing rods and fish, cars, moustaches and stars. Each card prints on one Letter sheet and folds to 8.5 by 5.5 inches, with the front on the top half and a blank inside with a small tie and moustache motif, so you can write your own message. The card wordings are Happy Father's Day, Best Dad Ever, Love You Dad, Thank You Dad, You're the Best Dad, To the World's Best Dad, With All My Love Dad, Dad You're Amazing, and Thanks for Everything. The 12 gift tags measure 2.5 by 3.5 inches, each with a marked punch hole and To and From lines, ready to tie to a gift with ribbon or twine. Every design is also included as an individual PNG at 300 DPI, so you can print single cards or tags. Print on cardstock for the best result, cut, fold, write and give. Please note: card art is raster inside the PDFs, so the wording cannot be edited. Card insides are blank — write your own message. The artwork is programmatic stylised drawing, not hand-drawn illustration or photography. The car is a generic sedan with no brand marks. No live print test was done, so print one test sheet first. Father's Day 2027 is Sunday 20 June 2027.",
+      "short": "12 printable Father's Day cards and 12 gift tags in navy, teal and gold: ties, tools, grills, fishing, cars, moustaches and stars, ready to print on US Letter.",
+      "seo_title": "Father's Day Printable Cards & Gift Tags - 24 Designs",
+      "meta": "12 printable Father's Day cards and 12 gift tags in navy, teal and gold: ties, tools, grills, fishing, cars, moustaches and stars, ready to print on US Letter.",
+      "keywords": [
+        "father's day cards printable",
+        "father's day gift tags",
+        "printable fathers day cards",
+        "happy fathers day card",
+        "fathers day cards to print",
+        "fathers day gift tags printable",
+        "best dad card printable",
+        "fathers day card for dad",
+        "printable gift tags",
+        "fathers day printables",
+        "thank you dad card",
+        "dad card printable"
+      ],
+      "included": [
+        "2 PDFs: 13-page cards file + 3-page tags file (US Letter)",
+        "12 card-front PNGs (2550×1650, 300 DPI)",
+        "12 gift-tag PNGs (750×1050, 300 DPI)",
+        "README with printing, folding and cutting instructions"
+      ],
+      "gallery": [
+        "assets/fathers-day-cards-cover.png"
+      ],
+      "previews": [
+        "assets/previews/fathers-day-cards/preview-1.jpg",
+        "assets/previews/fathers-day-cards/preview-2.jpg",
+        "assets/previews/fathers-day-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-kids-activity-pack",
+      "name": "Summer Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/summer-kids-activity-pack-cover.png",
+      "file": "ZIP with 40-page US Letter PDF + README",
+      "payhip_key": "3duEh",
+      "buy_type": "embed",
+      "description": "Keep children busy all summer with this 40-page beach and ocean activity pack for ages 4 to 8. Four mazes — easy, medium, tricky, and super tricky — and four word searches on beach words, ocean animals, summer fun, and summer treats, with eight words in each grid. Six colouring pages feature a sun and umbrella, a dolphin, a turtle, a crab, a sandcastle, and ice cream. Children can connect the dots to reveal a starfish and a seashell, spot five differences in two pictures, trace SUN, SUMMER, and BEACH, match five pictures to their shadows, and count shells, starfish, and fish. A 12-item summer bucket list and a 12-item road-trip scavenger hunt carry the fun through June, July, and August 2027. The pack also includes draw your own beach, a word scramble, odd one out, colour by number, a summer postcard, summer bingo, I Spy, finish the pattern, a 4 by 4 picture sudoku, a summer diary, a beach flag craft, and a 12-card memory game, plus an answer key and a Summer Star certificate. Print at home on US Letter paper. The artwork is simple line art, and the pack has not been play-tested by a real child. Please note: the dolphin, turtle and crab are simplified geometric drawings, not realistic animals. Younger children may need a grown-up's help with the trickier mazes and word searches.",
+      "short": "40-page summer activity pack for ages 4–8: mazes, word searches, colouring pages, bingo, I Spy, sudoku, scavenger hunt, crafts, memory game and certificate.",
+      "seo_title": "Summer Kids Activity Pack — 40 Pages for Ages 4–8",
+      "meta": "40-page summer activity pack for ages 4–8: mazes, word searches, colouring pages, bingo, I Spy, sudoku, scavenger hunt, crafts, memory game and certificate.",
+      "keywords": [
+        "summer kids activity pack",
+        "summer activities for kids",
+        "summer colouring pages printable",
+        "beach activity pack kids",
+        "summer word search for kids",
+        "kids summer mazes",
+        "ocean activities for kids",
+        "summer bingo for kids",
+        "summer printable pack ages 4-8",
+        "beach colouring pages kids",
+        "kids summer activity book printable",
+        "summer scavenger hunt printable"
+      ],
+      "included": [
+        "40-page printable PDF (US Letter)",
+        "4 mazes, 4 word searches, 6 colouring pages",
+        "Bingo, I Spy, picture sudoku, scavenger hunt, memory game",
+        "Bucket list, diary, crafts, answer key + Summer Star certificate",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/summer-kids-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-kids-activity-pack/preview-1.jpg",
+        "assets/previews/summer-kids-activity-pack/preview-2.jpg",
+        "assets/previews/summer-kids-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "fathers-day-svg-bundle",
+      "name": "Father's Day SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/fathers-day-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVG cut files + 20 transparent PNGs (3000x3000) + 2-page contact-sheet PDF + README",
+      "payhip_key": "YCnEz",
+      "buy_type": "embed",
+      "description": "Make something great for the best dad in your life with 20 original single-colour black SVG cut files, made for Father's Day crafting. The bundle includes a necktie with stripe cut-outs, a bow tie, a handlebar moustache, and a beard with a moustache cut-out, plus a claw hammer, an open-end wrench, a screwdriver, a toothed saw, a kettle grill, a fishing rod with a fish, a side-view car, a star, a crown and a toolbox. Six lettering designs are included as true vector outlines, so they cut exactly as shown with no font needed: Best Dad, Happy Father's Day, Dad, Love You Dad, World's Best Dad and Thank You Dad. Every design comes as an SVG for cutting on vinyl, iron-on, cardstock or sticker paper in Cricut Design Space or Silhouette Studio, plus a matching transparent PNG at 3000 by 3000 pixels for printing or mockups. Each file is one black layer you can recolour to any colour you like. A two-page contact sheet shows all 20 designs at a glance. Perfect for Father's Day cards, shirts, mugs, decals and gifts for Sunday 20 June 2027. Please note: the designs are flat programmatic vector silhouettes, not hand-drawn art. The beard's moustache is a negative-space cut-out inside the beard. The car is a generic sedan with no brand marks. No live Cricut or Silhouette cut test was performed. No EPS or DXF files are included.",
+      "short": "20 single-colour Father's Day SVG cut files for Cricut and Silhouette: ties, tools, grill, fishing rod, car, crown and Dad lettering, each with a matching PNG.",
+      "seo_title": "Father's Day SVG Bundle - 20 Cut Files for Cricut",
+      "meta": "20 single-colour Father's Day SVG cut files for Cricut and Silhouette: ties, tools, grill, fishing rod, car, crown and Dad lettering, each with a matching PNG.",
+      "keywords": [
+        "father's day svg",
+        "father's day svg bundle",
+        "dad svg",
+        "best dad svg",
+        "happy father's day svg",
+        "father's day cut files",
+        "dad svg for cricut",
+        "father's day cricut svg",
+        "love you dad svg",
+        "thank you dad svg",
+        "world's best dad svg",
+        "father's day svg for shirts"
+      ],
+      "included": [
+        "20 SVG cut files (viewBox 0 0 600 600, single-colour black)",
+        "20 matching transparent PNGs (3000×3000)",
+        "2-page contact-sheet PDF showing all 20 designs",
+        "README with Cricut & Silhouette instructions"
+      ],
+      "gallery": [
+        "assets/fathers-day-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/fathers-day-svg-bundle/preview-1.jpg",
+        "assets/previews/fathers-day-svg-bundle/preview-2.jpg",
+        "assets/previews/fathers-day-svg-bundle/preview-3.jpg"
       ],
       "badge": null
     }

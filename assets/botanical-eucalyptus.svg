@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Botanical Eucalyptus Branch</title>
+  <path d="M 300 545 C 285 470 315 420 300 350 C 285 280 315 220 300 150 C 292 115 296 95 300 72"/>
+  <ellipse cx="268" cy="492" rx="26" ry="52" transform="rotate(-35 268 492)"/>
+  <ellipse cx="332" cy="450" rx="26" ry="52" transform="rotate(35 332 450)"/>
+  <ellipse cx="268" cy="398" rx="26" ry="52" transform="rotate(-35 268 398)"/>
+  <ellipse cx="332" cy="352" rx="26" ry="52" transform="rotate(35 332 352)"/>
+  <ellipse cx="268" cy="300" rx="26" ry="52" transform="rotate(-35 268 300)"/>
+  <ellipse cx="332" cy="252" rx="26" ry="52" transform="rotate(35 332 252)"/>
+  <circle cx="300" cy="185" r="24"/>
+  <circle cx="330" cy="140" r="20"/>
+  <circle cx="272" cy="112" r="16"/>
+  <circle cx="300" cy="72" r="9"/>
+</svg>

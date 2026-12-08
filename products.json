@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "planners",
@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 12
+      "product_count": 13
     },
     {
       "slug": "templates",
@@ -101,7 +101,7 @@
       "meta": "Seamless digital papers: Mediterranean olives, lemons and Moroccan tiles, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
       "alt": "Patterns & Backgrounds — Mediterranean seamless digital papers",
       "image": "assets/categories/patterns.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "mockups",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 6
+      "product_count": 7
     }
   ],
   "products": [
@@ -2827,6 +2827,184 @@
         "assets/previews/ramadan-eid-gift-tags/preview-1.jpg",
         "assets/previews/ramadan-eid-gift-tags/preview-2.jpg",
         "assets/previews/ramadan-eid-gift-tags/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "garden-planner-2027",
+      "name": "2027 Garden Planner & Planting Journal",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 7,
+      "image": "assets/garden-planner-2027-cover.png",
+      "file": "ZIP with 28-page printable PDF (US Letter) + README",
+      "payhip_key": "XJKs9",
+      "buy_type": "embed",
+      "description": "Plan your best garden yet with this 28-page printable planner for the 2027 growing season. It opens with a 2027 at-a-glance page of checked key dates, including the spring equinox on Saturday 20 March 2027 and the summer solstice on Sunday 20 June 2027, then gives you spring and summer-and-autumn planting calendars for twelve common crops, with timing counted from your own last frost date, because last frost is regional and there is no single date for everyone. Seven real monthly planner pages cover March to September 2027, each with a true calendar grid and space to note what to sow, plant out and harvest. Two garden layout grids help you draw your beds to scale, backed by a bed-by-bed planting plan, a seed inventory, a seed-starting log and a transplant and hardening-off log. An eight-week watering tracker and a feeding, pest and disease tracker keep daily care on track, while a harvest log, crop yield and preserving notes, four garden journal pages, a monthly task checklist for March to October and a season review page record the whole year. Print at home on US Letter paper and write in by hand. Please note: print-and-write only — no editable form fields. There is no single universal last-frost date anywhere in the planner: planting timing is counted from your own last frost, with a write-in box for your local date. Spacing and lead times are standard general guidance, not variety-specific. Not tested by physical printing.",
+      "short": "28-page 2027 garden planner & planting journal: monthly calendars, planting calendars, layout grids, seed, watering & harvest logs — printable US Letter PDF.",
+      "seo_title": "2027 Garden Planner & Planting Journal — Printable PDF",
+      "meta": "28-page 2027 garden planner & planting journal: monthly calendars, planting calendars, layout grids, seed, watering & harvest logs — printable US Letter PDF.",
+      "keywords": [
+        "2027 garden planner",
+        "garden planner printable",
+        "planting journal printable",
+        "vegetable garden planner",
+        "seed starting log",
+        "garden layout planner",
+        "planting calendar 2027",
+        "garden journal printable",
+        "harvest log printable",
+        "watering tracker printable",
+        "garden planner pdf",
+        "printable garden planner"
+      ],
+      "included": [
+        "28-page printable PDF (US Letter)",
+        "Real 2027 monthly calendars Mar–Sep",
+        "Spring & summer/autumn planting calendars (12 crops each)",
+        "2 garden layout grids + bed-by-bed planting plan",
+        "Seed inventory, seed-starting & transplant logs",
+        "8-week watering tracker + feeding, pest & disease tracker",
+        "Harvest log, yield & preserving notes",
+        "4 garden journal pages + monthly task checklist + season review",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/garden-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/garden-planner-2027/preview-1.jpg",
+        "assets/previews/garden-planner-2027/preview-2.jpg",
+        "assets/previews/garden-planner-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "easter-wall-art",
+      "name": "Easter Printable Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/easter-wall-art-cover.png",
+      "file": "ZIP with 40 JPGs (8 designs x 5 sizes, 300 DPI) + 8 US Letter PDFs + README",
+      "payhip_key": "irdRK",
+      "buy_type": "embed",
+      "description": "Brighten your home for Easter with 8 coordinated printable wall art posters in soft pastel colours: pastel bunnies, six decorated eggs, spring tulips, big happy Easter typography, a little yellow chick, a carrot patch, a floral wreath, and an egg hunt scene with a basket of eggs. Every poster comes in 5 sizes, 4 by 5, 3 by 4, 2 by 3, 5 by 7, and US Letter, so you can print the size that fits the frame you already own. The files are high-resolution 300 DPI JPGs, plus one-page US Letter PDFs for quick printing. Just download, print at home or at a print shop on matte photo paper or cardstock, frame, and hang. Perfect for Easter brunch, spring parties, kids' rooms, and classrooms. This is a digital download, so no physical item will be shipped, and you can reprint the posters as often as you like for your own home. Please note: the artwork is flat vector-style art drawn in code — not hand-drawn illustrations or photographs. Not tested by physical printing.",
+      "short": "8 printable Easter wall art posters in pastel colours: bunnies, decorated eggs, tulips, a chick, carrots, a wreath and an egg hunt scene, each in 5 sizes.",
+      "seo_title": "Easter Printable Wall Art - 8 Pastel Spring Posters",
+      "meta": "8 printable Easter wall art posters in pastel colours: bunnies, decorated eggs, tulips, a chick, carrots, a wreath and an egg hunt scene, each in 5 sizes.",
+      "keywords": [
+        "easter printable wall art",
+        "easter wall decor",
+        "printable easter posters",
+        "happy easter print",
+        "spring wall art printable",
+        "easter bunny wall art",
+        "pastel easter decor",
+        "easter egg printable art",
+        "spring tulip poster",
+        "easter party decor printable",
+        "printable spring posters",
+        "easter chick wall art"
+      ],
+      "included": [
+        "40 JPGs (8 designs x 5 sizes, 300 DPI)",
+        "8 US Letter PDFs (1 page each)",
+        "README with frame-size guide and printing tips"
+      ],
+      "gallery": [
+        "assets/easter-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/easter-wall-art/preview-1.jpg",
+        "assets/previews/easter-wall-art/preview-2.jpg",
+        "assets/previews/easter-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "graduation-party-kit",
+      "name": "Graduation Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/graduation-party-kit-cover.png",
+      "file": "ZIP with 20-page US Letter PDF + 56 individual PNGs (300 DPI) + README",
+      "payhip_key": "mXLK3",
+      "buy_type": "embed",
+      "description": "Throw a graduation party to remember with this 20-page printable kit for the Class of 2027, in navy, teal and gold. It includes two fill-in invitations with blank lines for the graduate's name, date, time, place and host, a 16-flag Congrats Grad banner with star flags to space between the letters, 24 cupcake toppers in eight designs, and four half-fold thank-you cards with a blank line for the graduate's name. There are 12 photo booth props, including a graduation cap, a diploma, 2027 glasses, a bow tie, a mustache and speech bubbles, plus six table signs for the welcome table, food and drinks, the dessert table and gifts and cards, 24 gift tags with To and From lines, and two party posters. Every piece is also supplied as an individual 300 DPI PNG, so you can print single pieces without reprinting the whole kit. Print at home on US Letter paper, cut along the dashed lines, and assemble with string, ribbon, toothpicks and wooden sticks. Wording is generic Class of 2027 only, with no school names and no pre-filled names or dates. Please note: print-and-cut at home; the artwork is flat vector-style art drawn in code, not photographs or hand-drawn illustration. Wording is not editable — write in the blank lines by hand. Prop PNGs may show a faint 1-pixel anti-aliasing trace of the stick at the bottom edge, invisible at print size. You supply the string, ribbon, toothpicks and wooden sticks. Not tested by physical printing.",
+      "short": "Printable graduation party kit for the Class of 2027: 2 invitations, Congrats Grad banner, 24 cupcake toppers, thank-you cards, props, signs and gift tags.",
+      "seo_title": "Graduation Party Printable Kit — Class of 2027",
+      "meta": "Printable graduation party kit for the Class of 2027: 2 invitations, Congrats Grad banner, 24 cupcake toppers, thank-you cards, props, signs and gift tags.",
+      "keywords": [
+        "graduation party printable kit",
+        "class of 2027 party decorations",
+        "graduation invitations printable",
+        "congrats grad banner",
+        "graduation cupcake toppers",
+        "graduation thank you cards printable",
+        "graduation photo booth props",
+        "graduation table signs",
+        "graduation gift tags printable",
+        "class of 2027 decorations",
+        "graduation party decorations printable",
+        "graduation posters printable"
+      ],
+      "included": [
+        "20-page US Letter PDF",
+        "56 individual PNGs at 300 DPI (2 invitations, 16 banner flags, 8 cupcake topper designs, 2 thank-you cards, 12 photo booth props, 6 table signs, 8 gift tag designs, 2 posters)",
+        "README with print, cut and assembly instructions"
+      ],
+      "gallery": [
+        "assets/graduation-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/graduation-party-kit/preview-1.jpg",
+        "assets/previews/graduation-party-kit/preview-2.jpg",
+        "assets/previews/graduation-party-kit/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "spring-pattern-pack",
+      "name": "Spring Seamless Pattern Pack — 24 Floral Papers",
+      "category": "patterns",
+      "category_label": "Patterns & Backgrounds",
+      "price": 5,
+      "image": "assets/spring-pattern-pack-cover.png",
+      "file": "ZIP with 24 seamless patterns (3600 x 3600, 300 DPI) as JPG + PNG (48 files) + contact sheet + README",
+      "payhip_key": "TWoK6",
+      "buy_type": "embed",
+      "description": "Brighten any project with 24 fresh spring seamless patterns, each one tile-tested 24 out of 24 with no visible seams, so you can repeat them across paper, fabric, wallpaper, or digital backgrounds of any size. The set includes tulip meadows, daffodil fields, cherry blossom branches, lavender sprigs, butterflies, busy bees, daisy chains, wildflower meadows, honeycomb, rainbow arcs, polka dots, gingham, candy stripes, and pastel plaid, all in a cheerful spring palette. Every paper is 3600×3600 pixels at 300 DPI and comes in both JPG and PNG, ready to print at up to 12×12 inches or tile for larger areas. Use them for scrapbooking, card making, journal covers, party printables, sublimation, Cricut and Silhouette crafts, social media backgrounds, and website textures. The artwork is original flat vector-style illustration drawn for this pack, with solid backgrounds. A contact sheet of all 24 designs is included so you can pick your favourites at a glance. Please note: the artwork is original flat vector-style illustration drawn in code — not hand-painted or photographic. The same tulip, daisy, blossom, butterfly and bee drawings recur across several patterns in different colours and layouts. PNGs have solid backgrounds, not transparent.",
+      "short": "24 seamless spring floral digital papers, 3600×3600 at 300 DPI in JPG + PNG. Tulips, daffodils, cherry blossom, bees & gingham — tile-tested, no seams.",
+      "seo_title": "Spring Seamless Pattern Pack — 24 Floral Papers",
+      "meta": "24 seamless spring floral digital papers, 3600×3600 at 300 DPI in JPG + PNG. Tulips, daffodils, cherry blossom, bees & gingham — tile-tested, no seams.",
+      "keywords": [
+        "spring seamless patterns",
+        "floral digital paper",
+        "seamless background",
+        "tulip pattern",
+        "daffodil pattern",
+        "cherry blossom paper",
+        "spring scrapbook paper",
+        "gingham digital paper",
+        "seamless floral pattern",
+        "spring craft paper",
+        "printable pattern paper",
+        "butterfly pattern"
+      ],
+      "included": [
+        "24 seamless patterns (3600 x 3600, 300 DPI) as JPG + PNG (48 files)",
+        "Contact sheet of all 24 designs",
+        "README"
+      ],
+      "gallery": [
+        "assets/spring-pattern-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/spring-pattern-pack/preview-1.jpg",
+        "assets/previews/spring-pattern-pack/preview-2.jpg",
+        "assets/previews/spring-pattern-pack/preview-3.jpg"
       ],
       "badge": null
     }

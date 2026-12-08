@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <title>Crescent Moon and Stars</title>
+  <path d="M 300 110 A 190 190 0 1 0 300 490 A 228 228 0 0 0 300 110 Z"/>
+  <path d="M 300 152 A 148 148 0 1 0 300 448" stroke-width="4"/>
+  <path d="M 450 150 L 458 172 L 480 180 L 458 188 L 450 210 L 442 188 L 420 180 L 442 172 Z"/>
+  <path d="M 472 312 L 477 327 L 492 332 L 477 337 L 472 352 L 467 337 L 452 332 L 467 327 Z"/>
+  <path d="M 148 148 L 153 163 L 168 168 L 153 173 L 148 188 L 143 173 L 128 168 L 143 163 Z"/>
+  <path d="M 138 418 L 142 430 L 154 434 L 142 438 L 138 450 L 134 438 L 122 434 L 134 430 Z"/>
+  <circle cx="522" cy="242" r="6"/>
+  <circle cx="502" cy="424" r="5"/>
+  <circle cx="118" cy="300" r="6"/>
+  <circle cx="182" cy="522" r="5"/>
+</svg>

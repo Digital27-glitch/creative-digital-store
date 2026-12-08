@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 2
+      "product_count": 3
     },
     {
       "slug": "colorful-prints",
@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 10
+      "product_count": 11
     },
     {
       "slug": "templates",
@@ -121,7 +121,7 @@
       "meta": "Instagram templates for coaches & creators: feed posts, stories and carousels in a warm neutral style, ready to post with an editable PowerPoint source.",
       "alt": "Social Media Templates — Instagram templates for coaches",
       "image": "assets/categories/social-media.jpg",
-      "product_count": 2
+      "product_count": 3
     },
     {
       "slug": "coloring-pages",
@@ -2237,6 +2237,142 @@
         "assets/previews/habit-tracker-bundle-2027/preview-1.jpg",
         "assets/previews/habit-tracker-bundle-2027/preview-2.jpg",
         "assets/previews/habit-tracker-bundle-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "valentines-svg-bundle",
+      "name": "Valentine's Day SVG Bundle — 25 Love Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/valentines-svg-bundle-cover.png",
+      "file": "ZIP with 25 SVG cut files + 25 matching PNGs (3000 x 3000) + 2-page contact sheet + README",
+      "payhip_key": "kaDrY",
+      "buy_type": "embed",
+      "description": "Make Valentine's Day with 25 original single-colour black SVG cut files, ready for Cricut and Silhouette. The bundle includes classic and double hearts, a heart with an arrow, a heart keyhole, an infinity heart, a cupid arrow, roses, a rose bouquet and a rose stem, lovebirds, a key and lock, a heart balloon, a heart with wings, a heart banner, intertwined hearts, a heart puzzle piece, a heart with a crown, a heart envelope, and a dove with a heart. Six lettering designs are included as drawn vector outlines, so they cut exactly as shown with no font needed: love, be mine, happy Valentine's Day, XOXO, love you more, and sweetheart. Every SVG has a matching transparent PNG at 3000 by 3000 pixels for printing or previews, and a two-page contact sheet shows all 25 designs at a glance. Cut the designs on vinyl, iron-on, cardstock, or sticker paper for cards, shirts, mugs, decals, and gifts. Recolour the single black layer to any colour before cutting. Detailed designs such as the keyhole and puzzle piece cut best at 3 inches or larger. Please note: the designs are flat single-colour vector-style art drawn from geometric shapes — not hand-drawn illustrations. The roses are stylised top-view flowers and the lovebirds and dove are simple silhouettes. The lettering is plain bold sans vector outlines, not hand lettering. No live Cricut or Silhouette cut test was performed — do a test cut first. EPS and DXF files are not included.",
+      "short": "25 black Valentine's Day SVG cut files for Cricut and Silhouette: hearts, roses, lovebirds and lettering, each with a matching 3000x3000 transparent PNG.",
+      "seo_title": "Valentine's Day SVG Bundle - 25 Love Cut Files for Cricut",
+      "meta": "25 black Valentine's Day SVG cut files for Cricut and Silhouette: hearts, roses, lovebirds and lettering, each with a matching 3000x3000 transparent PNG.",
+      "keywords": [
+        "valentines day svg",
+        "valentine svg bundle",
+        "love svg cut files",
+        "heart svg",
+        "cricut valentine svg",
+        "silhouette valentine svg",
+        "valentine cut files",
+        "love lettering svg",
+        "rose svg",
+        "xoxo svg",
+        "valentines day clipart",
+        "heart cut file"
+      ],
+      "included": [
+        "25 single-colour black SVG cut files (viewBox 0 0 600 600, lettering as vector outlines, no live text)",
+        "25 matching transparent PNGs 3000 x 3000",
+        "2-page contact sheet PDF",
+        "README with Cricut/Silhouette instructions"
+      ],
+      "gallery": [
+        "assets/valentines-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/valentines-svg-bundle/preview-1.jpg",
+        "assets/previews/valentines-svg-bundle/preview-2.jpg",
+        "assets/previews/valentines-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "goal-setting-workbook-2027",
+      "name": "2027 Goal Setting & Action Workbook",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/goal-setting-workbook-2027-cover.png",
+      "file": "ZIP with 40-page printable PDF (US Letter) + README",
+      "payhip_key": "RF0LC",
+      "buy_type": "embed",
+      "description": "Set goals you actually finish in 2027 with a printable workbook built around planning, action and review. This 40-page US Letter PDF starts with your year vision, your word of the year and your three big goals, then breaks each goal down with a full SMART plan: Specific, Measurable, Achievable, Relevant and Time-bound, plus why it matters, your first three steps, a target date and a reward. Every month gets its own page with a real 2027 calendar, a monthly focus, your top three goals, milestones and an end-of-month review. Twelve weekly action pages keep you moving with top priorities and one action for each day, Monday to Sunday — print extra copies and use one per week all year. Four quarterly reviews and a year-end review help you adjust course, while the habit tracker, milestone tracker, obstacles and solutions page and accountability page keep you honest. Print the pages you need at home and write on them. Instant download, for personal use. Please note: print-and-write only — the PDF is not fillable and not hyperlinked. The 12 weekly action pages are a starter set (Week 1–12), undated and reprintable — print extra copies to cover the full year. The habit tracker has 31 day columns and covers 8 habits; in shorter months, cross out the extra days. Not tested by physical printing. This is a goals and action-plan workbook — it has no collage pages, and habit tracking is one page here, not the whole product.",
+      "short": "Printable 2027 goal setting workbook: 40 pages — year vision, 3 SMART big-goal plans, 12 monthly pages with 2027 calendars, weekly action plans and reviews.",
+      "seo_title": "2027 Goal Setting Workbook — Printable Action Planner",
+      "meta": "Printable 2027 goal setting workbook: 40 pages — year vision, 3 SMART big-goal plans, 12 monthly pages with 2027 calendars, weekly action plans and reviews.",
+      "keywords": [
+        "2027 goal setting workbook printable",
+        "goal planner 2027 printable",
+        "SMART goals workbook pdf",
+        "printable goal setting planner",
+        "2027 action planner printable",
+        "monthly goal planner 2027",
+        "weekly action plan printable",
+        "goal tracker printable pdf",
+        "new year goal planner",
+        "quarterly goal review printable",
+        "printable goal workbook",
+        "2027 planner pdf printable"
+      ],
+      "included": [
+        "40-page printable PDF (US Letter)",
+        "Year vision page",
+        "3 big-goal pages with full SMART breakdowns",
+        "12 monthly goal pages with real 2027 calendars",
+        "4 quarterly reviews",
+        "12 weekly action plans (Week 1–12, reprintable)",
+        "Habit tracker, milestone tracker, obstacles & solutions page, accountability page",
+        "Year-end review, notes page"
+      ],
+      "gallery": [
+        "assets/goal-setting-workbook-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/goal-setting-workbook-2027/preview-1.jpg",
+        "assets/previews/goal-setting-workbook-2027/preview-2.jpg",
+        "assets/previews/goal-setting-workbook-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "tiktok-reels-planner",
+      "name": "TikTok & Reels Content Planner Pack",
+      "category": "social-media",
+      "category_label": "Social Media Templates",
+      "price": 7,
+      "image": "assets/tiktok-reels-planner-cover.png",
+      "file": "ZIP with 30 template PNGs (1080 x 1920) + editable PPTX (30 slides) + 6-page planning guide + README",
+      "payhip_key": "o1V5R",
+      "buy_type": "embed",
+      "description": "Plan your short videos without starting from a blank screen. This pack gives you 30 vertical templates (1080 x 1920 px) made for TikTok and Reels: 10 hook cards with a strong opening line and space for your own version, 10 video idea cards with a format and a caption prompt, and 10 weekly planning cards with one small task for each day, Monday to Sunday, and a tick box to mark it done. Every layout is also included as an editable slide deck (30 slides, 9:16), so you can change the wording to fit your own videos. A 6-page planning guide shows you how to plan a week, use simple hook formulas, check your video before posting, write captions with a three-line planner, and keep a simple weekly tracker of what you made. Print the cards, keep them on your phone, or edit them in the slide deck. All artwork and text are original, with no brand logos. Please note: the artwork is flat vector-style art — coloured shapes, no photos and no illustrations of people. The editable slide deck is an approximation of the PNG layouts, not a pixel-perfect copy: same wording, colours and structure, but simpler flat styling. There is no Canva link — editing is via the PowerPoint file only. No growth, views or follower promises. Print quality was not tested on a physical printer; the PNGs are phone-screen size (1080 x 1920) and print best as small reference cards.",
+      "short": "Plan a week of short videos with 30 vertical templates: 10 hook cards, 10 video idea cards and 10 weekly plans, plus editable slides and a planning guide.",
+      "seo_title": "TikTok & Reels Content Planner Pack | 30 Templates",
+      "meta": "Plan a week of short videos with 30 vertical templates: 10 hook cards, 10 video idea cards and 10 weekly plans, plus editable slides and a planning guide.",
+      "keywords": [
+        "tiktok content planner",
+        "reels content planner",
+        "short video planner",
+        "video hook templates",
+        "content calendar template",
+        "reels idea cards",
+        "video planning pack",
+        "tiktok planner printable",
+        "instagram reels planner",
+        "social media content planner",
+        "video caption planner",
+        "weekly content plan"
+      ],
+      "included": [
+        "30 vertical template PNGs 1080 x 1920 (10 hook cards + 10 video idea cards + 10 weekly planning cards)",
+        "Editable PPTX with 30 slides (9:16, all text editable)",
+        "6-page planning guide PDF",
+        "README"
+      ],
+      "gallery": [
+        "assets/tiktok-reels-planner-cover.png"
+      ],
+      "previews": [
+        "assets/previews/tiktok-reels-planner/preview-1.jpg",
+        "assets/previews/tiktok-reels-planner/preview-2.jpg",
+        "assets/previews/tiktok-reels-planner/preview-3.jpg"
       ],
       "badge": null
     }

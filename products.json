@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 8
+      "product_count": 10
     },
     {
       "slug": "colorful-prints",
@@ -101,7 +101,7 @@
       "meta": "Seamless digital papers: Mediterranean olives, lemons and Moroccan tiles, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
       "alt": "Patterns & Backgrounds — Mediterranean seamless digital papers",
       "image": "assets/categories/patterns.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "mockups",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 13
+      "product_count": 14
     }
   ],
   "products": [
@@ -4151,6 +4151,182 @@
         "assets/previews/summer-vacation-budget-2027/preview-1.jpg",
         "assets/previews/summer-vacation-budget-2027/preview-2.jpg",
         "assets/previews/summer-vacation-budget-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "halloween-svg-bundle",
+      "name": "Halloween SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/halloween-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVGs + 20 PNGs (3000×3000) + 2-page contact sheet + README",
+      "payhip_key": "wRUbZ",
+      "buy_type": "embed",
+      "description": "Get Halloween-ready with 20 friendly cut files made for Cricut and Silhouette. Every design is a single-colour black silhouette — friendly, never scary — including a smiling jack-o'-lantern, a ghost, a bat, a black cat, a witch's hat and broom, a bubbling cauldron, candy corn, a spider web and spider, an owl, a mummy, a cartoon skeleton, a pumpkin, a pumpkin carriage, a scarecrow, a crescent moon with a bat, and a candy bucket. Two designs are bold \"Happy Halloween\" and \"Trick or Treat\" lettering in true vector outlines, ready to cut. Each design comes as an SVG for cutting and a matching transparent PNG at 3000 x 3000 pixels for print-and-cut, cards and party printables. Because each SVG is one black layer, recolouring it in Design Space or Silhouette Studio takes seconds. Fine details cut best at 3 inches or larger. No date is printed in any design, so the bundle works for Halloween every year. No EPS or DXF files are included, and no live Cricut or Silhouette cut test has been performed. Please note: the designs are flat programmatic vector silhouettes, not hand-drawn. Candy-corn stripes are wide gaps, so at small sizes the three bands become separate pieces.",
+      "short": "20 friendly Halloween SVG cut files for Cricut and Silhouette: jack-o'-lantern, ghost, bat, black cat, witch's hat and more. One black layer, easy to recolour.",
+      "seo_title": "Halloween SVG Bundle – 20 Cut Files for Cricut & Silhouette",
+      "meta": "20 friendly Halloween SVG cut files for Cricut and Silhouette: jack-o'-lantern, ghost, bat, black cat, witch's hat and more. One black layer, easy to recolour.",
+      "keywords": [
+        "halloween svg bundle",
+        "halloween svg cut files",
+        "halloween svg for cricut",
+        "halloween svg for silhouette",
+        "jack-o-lantern svg",
+        "ghost svg",
+        "cute halloween svg",
+        "halloween cut files bundle",
+        "trick or treat svg",
+        "pumpkin svg cut file",
+        "halloween vinyl decals svg",
+        "spooky svg bundle"
+      ],
+      "included": [
+        "20 single-colour black SVGs (friendly Halloween designs)",
+        "Matching transparent PNGs at 3000×3000 px",
+        "2-page contact sheet of all 20 designs",
+        "README with Cricut/Silhouette instructions"
+      ],
+      "gallery": [
+        "assets/halloween-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/halloween-svg-bundle/preview-1.jpg",
+        "assets/previews/halloween-svg-bundle/preview-2.jpg",
+        "assets/previews/halloween-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "back-to-school-svg-bundle",
+      "name": "Back to School SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/back-to-school-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVGs + 20 PNGs (3000×3000) + 2-page contact sheet + README",
+      "payhip_key": "LQX67",
+      "buy_type": "embed",
+      "description": "Get ready for the first day of school with 20 original single-colour black cut files made for Cricut and Silhouette. The set includes a pencil, a crayon, an open book, a stack of books, an apple, a ruler, a backpack, a school bus, a globe, alphabet blocks, a star, a paint palette, a lunchbox, scissors, a glue bottle, a pencil case, a schoolhouse, a graduation cap, and two lettering designs that read \"Back to School\" and \"First Day of School\". Every file is one black layer, so you can recolour it in a single click and cut it in any vinyl, card or iron-on colour. Each design also comes as a matching 3000 by 3000 transparent PNG for stickers, sublimation and print projects. The artwork is flat vector-style drawing made with code, not hand-drawn illustration, and the lettering is true vector outlines, so the words cut exactly as shown with no font to install. No date is printed anywhere, so the bundle works every school year. Fine details cut best at 3 inches or larger. SVG and PNG only, no EPS or DXF, and the files were not live cut-tested on a machine. Please note: the globe continents are abstract blobs rather than recognisable landmasses.",
+      "short": "20 single-colour black back to school SVG cut files for Cricut and Silhouette: pencil, books, apple, bus, backpack and more, plus matching transparent PNGs.",
+      "seo_title": "Back to School SVG Bundle – 20 Cut Files for Cricut",
+      "meta": "20 single-colour black back to school SVG cut files for Cricut and Silhouette: pencil, books, apple, bus, backpack and more, plus matching transparent PNGs.",
+      "keywords": [
+        "back to school svg",
+        "back to school svg bundle",
+        "school svg cut files",
+        "cricut back to school",
+        "silhouette school svg",
+        "first day of school svg",
+        "school bus svg",
+        "backpack svg",
+        "apple svg cut file",
+        "teacher svg bundle",
+        "school svg for cricut",
+        "back to school clipart svg"
+      ],
+      "included": [
+        "20 single-colour black SVGs (school designs)",
+        "Matching transparent PNGs at 3000×3000 px",
+        "2-page contact sheet of all 20 designs",
+        "README with Cricut/Silhouette instructions"
+      ],
+      "gallery": [
+        "assets/back-to-school-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/back-to-school-svg-bundle/preview-1.jpg",
+        "assets/previews/back-to-school-svg-bundle/preview-2.jpg",
+        "assets/previews/back-to-school-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-sunset-patterns",
+      "name": "Summer Sunset Digital Papers — 24 Seamless Patterns",
+      "category": "patterns",
+      "category_label": "Patterns & Backgrounds",
+      "price": 5,
+      "image": "assets/summer-sunset-patterns-cover.png",
+      "file": "ZIP with 24 patterns as JPG + PNG (3600×3600, 300 DPI) + contact sheet + README",
+      "payhip_key": "HfCF6",
+      "buy_type": "embed",
+      "description": "Bring golden hour to every project with 24 seamless summer sunset digital papers in warm coral, peach, gold, warm pink, soft purple and deep teal. The set covers six families with four designs each: sunset stripes in coral, gold, dusk and diagonal; sun rays in coral, gold, dusk and mini; palm tree silhouettes on peach, dusk, cream and teal; sunset waves in coral, teal, dusk and scallop; tropical leaves on cream, teal, coral and gold; and geometric sunsets with half-sun arcs, concentric sunset arcs and a half-sun checker. Every pattern is a true repeat tile that joins with no visible seam, so you can fill any size background in Photoshop, Illustrator or Canva. Each file is 3600 x 3600 pixels at 300 DPI and comes as both a JPG and a PNG, ready to print at 12 x 12 inches or use digitally. Perfect for scrapbooking, junk journals, card making, gift wrap, party decor, digital planners, wallpapers and social media graphics. The PNG files have solid backgrounds and are not transparent. Please note: the patterns are flat vector-style art drawn in code, not hand-painted or photographic, and the palm trees are stylised silhouettes.",
+      "short": "24 seamless summer sunset digital papers in coral, peach, gold, pink and teal: stripes, suns, palms, waves, leaves, half suns. 3600x3600 px, 300 DPI, JPG + PNG.",
+      "seo_title": "Summer Sunset Digital Papers – 24 Seamless Patterns",
+      "meta": "24 seamless summer sunset digital papers in coral, peach, gold, pink and teal: stripes, suns, palms, waves, leaves, half suns. 3600x3600 px, 300 DPI, JPG + PNG.",
+      "keywords": [
+        "summer sunset digital paper",
+        "seamless sunset patterns",
+        "sunset digital paper pack",
+        "summer digital paper",
+        "coral sunset pattern",
+        "palm tree digital paper",
+        "boho sunset pattern",
+        "tropical digital paper",
+        "sunset scrapbook paper",
+        "seamless pattern pack",
+        "summer scrapbook paper",
+        "sunset background pattern"
+      ],
+      "included": [
+        "24 seamless patterns (3600×3600 px, 300 DPI)",
+        "Each pattern as JPG + PNG (48 files)",
+        "Contact-sheet PDF showing all 24 designs",
+        "6 families × 4 designs: stripes, sun rays, palms, waves, leaves, geometric sunsets"
+      ],
+      "gallery": [
+        "assets/summer-sunset-patterns-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-sunset-patterns/preview-1.jpg",
+        "assets/previews/summer-sunset-patterns/preview-2.jpg",
+        "assets/previews/summer-sunset-patterns/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "halloween-party-kit",
+      "name": "Halloween Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/halloween-party-kit-cover.png",
+      "file": "ZIP with 20-page PDF + 66 PNGs (300 DPI) + README",
+      "payhip_key": "Dn43p",
+      "buy_type": "embed",
+      "description": "Throw a friendly Halloween party without the stress with this 20-page printable kit. You get two fill-in invitations (a smiling jack-o'-lantern and a friendly ghost), a 24-flag \"Happy Halloween\" banner with pumpkins, ghosts, bats and stars, 24 cupcake toppers in 8 designs, 4 half-fold thank-you cards, 12 photo booth props, 6 table signs, 24 gift tags and 2 party posters. Every design is friendly, never scary, in a bright orange, purple and black palette. Print the 20-page PDF at home on US Letter paper, cut along the dashed lines, and add string or ribbon for the banner and sticks for the props. The kit also includes 66 individual 300 DPI PNGs, so you can print single pieces without reprinting the whole kit. Halloween 2027 falls on Sunday 31 October 2027, and that date is printed on one table sign and both posters, while the invitations leave the date blank to fill in. Please note: the wording is not editable — fill in the blank lines by hand. You supply string or ribbon for the banner and sticks or toothpicks for the props. No live print test was done.",
+      "short": "Friendly Halloween party kit: 2 invitations, Happy Halloween banner, cupcake toppers, photo booth props, gift tags and 2 posters. Print at home — 20 pages.",
+      "seo_title": "Halloween Party Printable Kit – Invites, Banner & More",
+      "meta": "Friendly Halloween party kit: 2 invitations, Happy Halloween banner, cupcake toppers, photo booth props, gift tags and 2 posters. Print at home — 20 pages.",
+      "keywords": [
+        "halloween party printable kit",
+        "halloween party printables",
+        "printable halloween decorations",
+        "halloween banner printable",
+        "halloween cupcake toppers printable",
+        "halloween invitations printable",
+        "halloween photo booth props printable",
+        "halloween gift tags printable",
+        "halloween table signs",
+        "halloween party decorations printable",
+        "happy halloween printables",
+        "halloween party kit for kids"
+      ],
+      "included": [
+        "20-page US Letter PDF (invitations, banner, toppers, cards, props, signs, tags, posters)",
+        "66 individual 300 DPI PNGs",
+        "2 fill-in invitations + 24-flag Happy Halloween banner",
+        "12 photo booth props + 6 table signs + 24 gift tags"
+      ],
+      "gallery": [
+        "assets/halloween-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/halloween-party-kit/preview-1.jpg",
+        "assets/previews/halloween-party-kit/preview-2.jpg",
+        "assets/previews/halloween-party-kit/preview-3.jpg"
       ],
       "badge": null
     }

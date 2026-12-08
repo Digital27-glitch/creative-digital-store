@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "colorful-prints",
@@ -81,7 +81,7 @@
       "meta": "Transparent PNG clip art: watercolor wildflowers and more at 300 DPI. Ready for crafts, invitations, sublimation and digital design.",
       "alt": "PNG Images & Clip Art — watercolor wildflower clipart",
       "image": "assets/categories/png-clip-art.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "fonts",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "spreadsheets",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 11
+      "product_count": 12
     }
   ],
   "products": [
@@ -3711,6 +3711,181 @@
         "assets/previews/fathers-day-svg-bundle/preview-1.jpg",
         "assets/previews/fathers-day-svg-bundle/preview-2.jpg",
         "assets/previews/fathers-day-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "eid-al-adha-party-kit",
+      "name": "Eid al-Adha Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/eid-al-adha-party-kit-cover.png",
+      "file": "ZIP with 20-page US Letter PDF + 58 individual PNGs (300 DPI) + README",
+      "payhip_key": "8dXbY",
+      "buy_type": "embed",
+      "description": "Celebrate Eid al-Adha with a complete 20-page printable party kit in warm greens and gold, ready to print at home on US Letter paper for Sunday 16 May 2027. It includes two fill-in invitations, one with a gold crescent moon and one with a lantern, with blank lines for the guest's name, date, time, place and host. The 24 banner flags spell out EID MUBARAK, with eight extra decorative flags of moons, stars, lanterns and medallions to space between the letters or make the banner longer. There are 24 cupcake toppers in eight designs, including a sheep, a medallion, a gift and an Eid al-Adha 2027 design, plus four half-fold thank-you cards, 12 photo booth props including a sheep, six table signs, 24 gift tags with To and From lines, two party posters and a print and cut guide. Every piece is also included as an individual PNG at 300 DPI, so you can print single pieces without reprinting the whole kit. The date is left blank on the invitations because the moon sighting can shift Eid by a day. The artwork is simple flat vector-style art, and the kit has not been tested by physical printing. Please note: the artwork is flat programmatic vector-style art, not hand-drawn. The wording is not editable — fill in the blank lines by hand. Only 16 of the 24 banner flags are supplied as individual PNGs. The kit uses “Eid Mubarak” wording only, with no religious text and no images of people. You supply your own string or ribbon for the banner and sticks for the photo booth props. Eid al-Adha 2027 is Sunday 16 May 2027, but the date may shift a day with local moon sighting.",
+      "short": "20-page Eid al-Adha party kit in warm greens and gold: invitations, EID MUBARAK banner, cupcake toppers, thank-you cards, photo props, table signs, gift tags.",
+      "seo_title": "Eid al-Adha Party Printable Kit — 20 Pages for 2027",
+      "meta": "20-page Eid al-Adha party kit in warm greens and gold: invitations, EID MUBARAK banner, cupcake toppers, thank-you cards, photo props, table signs, gift tags.",
+      "keywords": [
+        "eid al-adha party kit",
+        "eid al-adha printables",
+        "eid mubarak party decorations",
+        "eid al-adha banner printable",
+        "eid party invitations printable",
+        "eid al-adha cupcake toppers",
+        "eid gift tags printable",
+        "eid al-adha photo booth props",
+        "eid table signs printable",
+        "eid al-adha decorations 2027",
+        "printable eid party kit",
+        "eid mubarak decorations printable"
+      ],
+      "included": [
+        "20-page printable PDF (US Letter)",
+        "58 individual PNGs at 300 DPI (invitations, flags, toppers, cards, props, signs, tags, posters)",
+        "24 banner flags spelling EID MUBARAK + decorative flags",
+        "README with printing, cutting and assembly instructions"
+      ],
+      "gallery": [
+        "assets/eid-al-adha-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/eid-al-adha-party-kit/preview-1.jpg",
+        "assets/previews/eid-al-adha-party-kit/preview-2.jpg",
+        "assets/previews/eid-al-adha-party-kit/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "graduation-coloring-pages",
+      "name": "Graduation Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/graduation-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (300 DPI) + A4 + US Letter PDFs (25 pages each) + README",
+      "payhip_key": "GUAnc",
+      "buy_type": "embed",
+      "description": "Celebrate the graduate with 25 original graduation colouring pages, ready to print at home. Every page is a clean black outline on white, drawn for crayons, coloured pencils and markers, with no grey shading and no colour to work around. The set includes big graduation caps with tassels, rolled diplomas tied with ribbon bows, wise owls in caps reading open books, stacks of books, a graduation gown, a bookshelf, balloons and balloon bunches, stars and star mandalas, confetti parties and a balloon bunting garland. Four pages have large outline letters to colour in: Class of 2027, Congrats Grad, You Did It and Grad, plus a framed Class of 2027 page for the wall. Each page comes as a 300 DPI JPG at 2480 by 3508 pixels, and the whole set is also included as a 25-page A4 PDF and a 25-page US Letter PDF, so you can print one page or the whole book. Perfect for graduation parties, classroom gifts, end-of-school celebrations and keepsakes for the Class of 2027. Please note: the pages are simple programmatic line art, not hand-drawn. “Class of 2027” is the only year wording in the set, with no school names. The US Letter PDF is A4 artwork resized, so its margins differ slightly from the A4 PDF. No live print test was done.",
+      "short": "25 graduation colouring pages for kids: caps, diplomas, wise owls, books, stars and balloons, plus Class of 2027 lettering, in A4 and US Letter PDFs at 300 DPI.",
+      "seo_title": "Graduation Coloring Pages — 25 Pages for Kids",
+      "meta": "25 graduation colouring pages for kids: caps, diplomas, wise owls, books, stars and balloons, plus Class of 2027 lettering, in A4 and US Letter PDFs at 300 DPI.",
+      "keywords": [
+        "graduation coloring pages",
+        "graduation colouring pages printable",
+        "class of 2027 coloring pages",
+        "congrats grad coloring page",
+        "graduation coloring pages for kids",
+        "printable graduation coloring pages",
+        "graduation cap coloring page",
+        "diploma coloring page",
+        "owl graduation coloring page",
+        "graduation coloring book printable",
+        "you did it coloring page",
+        "graduation party coloring pages"
+      ],
+      "included": [
+        "25 individual JPGs (2480×3508, 300 DPI)",
+        "25-page A4 PDF + 25-page US Letter PDF",
+        "Class of 2027 lettering pages for colouring and the wall",
+        "README with printing instructions"
+      ],
+      "gallery": [
+        "assets/graduation-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/graduation-coloring-pages/preview-1.jpg",
+        "assets/previews/graduation-coloring-pages/preview-2.jpg",
+        "assets/previews/graduation-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-beach-ocean-clipart",
+      "name": "Summer Beach & Ocean Clipart Bundle — 40 Transparent PNGs",
+      "category": "png-clip-art",
+      "category_label": "PNG Images & Clip Art",
+      "price": 6,
+      "image": "assets/summer-beach-ocean-clipart-cover.png",
+      "file": "ZIP with 40 transparent PNGs (3000x3000) + README",
+      "payhip_key": "M2CI4",
+      "buy_type": "embed",
+      "description": "Bring summer to every project with 40 original beach and ocean clipart images, each saved as a transparent PNG at 3000 by 3000 pixels. The bundle covers ten seaside subjects with four designs each: scallop, spiral, conch and clam seashells; orange, pink, purple and smiley starfish; a big wave, a double wave, a teal wave and a curling barrel wave; smiling, sunglasses, sunset and happy suns; a single palm, a palm with coconuts, two palms and a palm on a sandy island; classic, pastel, star and blue beach balls; a strawberry cone, a mint cone with sprinkles, a two-colour popsicle and a double-scoop cone; coral, teal, sun and purple surfboards; red, orange, pink and purple crabs; and green, teal, swimming and golden turtles. The flat, bright, vector-style artwork drops straight onto cards, stickers, invitations, party printables, scrapbook pages, shirts and mugs, on light or dark backgrounds. They print sharply up to about 10 by 10 inches at 300 DPI, and you can resize, recolour and layer them in Canva, Photoshop, Procreate, Cricut Design Space or Silhouette Studio. The art is flat programmatic illustration, not hand-drawn or photographic, and the bundle is PNG only with no SVG files included. Please note: transparency and size were verified programmatically only — the images were not tested live inside Canva, Cricut or Photoshop.",
+      "short": "40 transparent beach and ocean PNGs at 3000 x 3000 px: seashells, starfish, waves, suns, palm trees, beach balls, ice cream, surfboards, crabs and turtles.",
+      "seo_title": "Summer Beach & Ocean Clipart Bundle - 40 PNGs",
+      "meta": "40 transparent beach and ocean PNGs at 3000 x 3000 px: seashells, starfish, waves, suns, palm trees, beach balls, ice cream, surfboards, crabs and turtles.",
+      "keywords": [
+        "beach clipart png",
+        "summer clipart transparent",
+        "ocean clipart bundle",
+        "beach png transparent",
+        "starfish clipart",
+        "seashell clipart png",
+        "palm tree clipart",
+        "surfboard clipart",
+        "summer beach png bundle",
+        "crab clipart png",
+        "turtle clipart png",
+        "beach ball clipart"
+      ],
+      "included": [
+        "40 transparent PNGs (3000×3000, RGBA)",
+        "10 subjects × 4 designs: shells, starfish, waves, suns, palms, beach balls, ice cream, surfboards, crabs, turtles",
+        "README with usage tips"
+      ],
+      "gallery": [
+        "assets/summer-beach-ocean-clipart-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-beach-ocean-clipart/preview-1.jpg",
+        "assets/previews/summer-beach-ocean-clipart/preview-2.jpg",
+        "assets/previews/summer-beach-ocean-clipart/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "fourth-of-july-svg-bundle",
+      "name": "4th of July SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/fourth-of-july-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVG cut files + 20 transparent PNGs (3000x3000) + 2-page contact-sheet PDF + README",
+      "payhip_key": "xCYF8",
+      "buy_type": "embed",
+      "description": "Get ready for Independence Day with 20 single-colour black SVG cut files, made for 4th of July crafting. The bundle includes a star and three stars, an American flag with a canton of 18 stars and 13 stripes, a waving flag on a pole, a firework burst, three fireworks, a firework rocket, a Liberty Bell with a crack and star cut-out, a Liberty Torch, a sparkler, a star with stripes, a flag heart, a firecracker with a fuse and spark burst, and a star wreath with a bow. Six lettering designs are included as true vector outlines, so they cut exactly as shown with no font needed: USA, Happy 4th of July, Happy 4th, 1776, Independence Day and Land of the Free. Every design comes as an SVG for cutting on vinyl, iron-on, cardstock or sticker paper in Cricut Design Space or Silhouette Studio, plus a matching transparent PNG at 3000 by 3000 pixels for printing or mockups. Each file is one black layer you can recolour to any colour you like. A two-page contact sheet shows all 20 designs at a glance. Perfect for Independence Day cards, shirts, mugs, decals and party decorations for Sunday 4 July 2027. Please note: the designs are flat programmatic vector silhouettes, not hand-drawn art. The flag is stylised — its canton has 18 stars, not 50. No live Cricut or Silhouette cut test was performed. No EPS or DXF files are included.",
+      "short": "20 original 4th of July SVG cut files for Cricut and Silhouette: flags, fireworks, stars, bell, torch, sparkler and USA lettering, each with a matching PNG.",
+      "seo_title": "4th of July SVG Bundle - 20 Cut Files for Cricut",
+      "meta": "20 original 4th of July SVG cut files for Cricut and Silhouette: flags, fireworks, stars, bell, torch, sparkler and USA lettering, each with a matching PNG.",
+      "keywords": [
+        "4th of july svg",
+        "4th of july svg bundle",
+        "independence day svg",
+        "usa svg",
+        "happy 4th of july svg",
+        "4th of july cut files",
+        "american flag svg",
+        "fireworks svg",
+        "4th of july svg for cricut",
+        "1776 svg",
+        "independence day svg bundle",
+        "patriotic svg"
+      ],
+      "included": [
+        "20 SVG cut files (viewBox 0 0 600 600, single-colour black)",
+        "20 matching transparent PNGs (3000×3000)",
+        "2-page contact-sheet PDF showing all 20 designs",
+        "README with Cricut & Silhouette instructions"
+      ],
+      "gallery": [
+        "assets/fourth-of-july-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/fourth-of-july-svg-bundle/preview-1.jpg",
+        "assets/previews/fourth-of-july-svg-bundle/preview-2.jpg",
+        "assets/previews/fourth-of-july-svg-bundle/preview-3.jpg"
       ],
       "badge": null
     }

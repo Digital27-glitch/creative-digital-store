@@ -41,7 +41,7 @@
       "meta": "Business templates: investor-ready pitch decks in 6 colour themes, 40 slides each, editable PowerPoint + PDF. Present with confidence.",
       "alt": "Templates — business pitch deck templates",
       "image": "assets/categories/templates.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "cv-resume",
@@ -121,7 +121,7 @@
       "meta": "Instagram templates for coaches & creators: feed posts, stories and carousels in a warm neutral style, ready to post with an editable PowerPoint source.",
       "alt": "Social Media Templates — Instagram templates for coaches",
       "image": "assets/categories/social-media.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "coloring-pages",
@@ -141,7 +141,7 @@
       "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
       "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 2
+      "product_count": 3
     },
     {
       "slug": "courses",
@@ -1347,6 +1347,140 @@
         "assets/previews/vintage-botanical-papers/preview-2.jpg",
         "assets/previews/vintage-botanical-papers/preview-3.jpg",
         "assets/previews/vintage-botanical-papers/preview-4.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "pinterest-templates",
+      "name": "Pinterest Pin Templates Pack — 30 Templates",
+      "category": "social-media",
+      "category_label": "Social Media Templates",
+      "price": 7,
+      "image": "assets/pinterest-templates-cover.png",
+      "file": "ZIP with 30 PNG pins + editable PPTX + usage guide",
+      "payhip_key": "NsRtM",
+      "buy_type": "embed",
+      "description": "Stop staring at a blank page every time you need a pin. This pack gives you 30 ready-made Pinterest templates in the standard 1000×1500 (2:3) size, all in a warm palette of cream, beige, terracotta, sage and ink that matches the rest of our social media range. You get 10 list and tip pins (morning habits, email list growth, pricing, finding clients), 8 quote pins with well-known motivational sayings, 6 how-to pins that walk readers through a skill step by step, and 6 product and promo pins for your free guide, course, coaching spots and sales. Every pin is written with real, usable copy for coaches, creators and small businesses — no placeholder text anywhere. The editable PowerPoint source file has all 30 pins as slides with real, editable text in Georgia and Arial, so you can change the words, colours and fonts and export your own PNGs. A two-page usage guide shows you how to customise the templates, the right pin sizes, and a two-week pinning plan to get started. Instant download, no shipping.",
+      "short": "30 Pinterest pin templates (1000×1500) for coaches & creators: 10 list pins, 8 quotes, 6 how-tos & 6 promos, with an editable PowerPoint source file included.",
+      "seo_title": "Pinterest Pin Templates — 30 Editable Templates for Creators",
+      "meta": "30 Pinterest pin templates (1000×1500) for coaches & creators: 10 list pins, 8 quotes, 6 how-tos & 6 promos, with an editable PowerPoint source file included.",
+      "keywords": [
+        "pinterest pin templates",
+        "pinterest templates editable",
+        "pinterest pin design",
+        "pinterest templates for coaches",
+        "pinterest templates for creators",
+        "pinterest pin templates powerpoint",
+        "pinterest marketing templates",
+        "1000x1500 pinterest template",
+        "pinterest quote templates",
+        "pinterest list pin templates",
+        "pinterest promo templates",
+        "pinterest templates pack"
+      ],
+      "included": [
+        "30 PNG pins (1000×1500)",
+        "Editable 30-slide PowerPoint file",
+        "2-page usage guide with a 2-week pinning plan",
+        "Licence in README.txt"
+      ],
+      "gallery": [
+        "assets/pinterest-templates-cover.png"
+      ],
+      "previews": [
+        "assets/previews/pinterest-templates/preview-1.jpg",
+        "assets/previews/pinterest-templates/preview-2.jpg",
+        "assets/previews/pinterest-templates/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "tax-prep-organizer-2027",
+      "name": "Tax Prep Organizer 2027",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 8,
+      "image": "assets/tax-prep-organizer-2027-cover.png",
+      "file": "ZIP with 14-page PDF + Excel tracker",
+      "payhip_key": "8f4Vv",
+      "buy_type": "embed",
+      "description": "Get ready for tax season with one tidy system. This US-focused Tax Prep Organizer 2027 covers the 2026 tax year, which you file in 2027, in a 14-page printable PDF plus a matching Excel tracker. Start with the document checklist — W-2, 1099-NEC, 1099-MISC, 1099-INT, 1099-DIV, 1099-B, 1099-R, 1099-G, 1099-SSA, Schedule K-1 and more — then log every source of income, track deductions by category, record business mileage and home-office expenses, and keep your quarterly estimated tax payments in one place. The spreadsheet does the maths for you: income and deduction totals, category totals, mileage amounts from your own rate, and a summary page. A page of questions for your preparer and two notes pages round it out. Print at home on US Letter paper and reprint the log pages as often as you like. Please note: this is an organizer, not tax advice — check current IRS rules or ask a tax professional before you file.",
+      "short": "Tax prep organizer 2027 for the 2026 tax year: 14 printable pages plus an Excel tracker with income, deduction and mileage logs. US-focused, print at home.",
+      "seo_title": "Tax Prep Organizer 2027 | 14 Pages + Excel Tracker",
+      "meta": "Tax prep organizer 2027 for the 2026 tax year: 14 printable pages plus an Excel tracker with income, deduction and mileage logs. US-focused, print at home.",
+      "keywords": [
+        "tax prep organizer 2027",
+        "tax organizer printable",
+        "2026 tax year organizer",
+        "tax preparation checklist",
+        "income log template",
+        "deduction tracker printable",
+        "mileage log template",
+        "estimated tax tracker",
+        "tax planner printable",
+        "Schedule C organizer",
+        "home office expense tracker",
+        "tax prep spreadsheet"
+      ],
+      "included": [
+        "14-page printable PDF (US Letter)",
+        "Excel tracker with 5 tabs (Instructions, Income Log, Deductions, Mileage, Summary)",
+        "Document checklist, income log, deduction tracker, mileage log, home-office log, quarterly estimated tax tracker, questions for your preparer & notes pages"
+      ],
+      "gallery": [
+        "assets/tax-prep-organizer-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/tax-prep-organizer-2027/preview-1.jpg",
+        "assets/previews/tax-prep-organizer-2027/preview-2.jpg",
+        "assets/previews/tax-prep-organizer-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "vision-board-kit-2027",
+      "name": "2027 Vision Board Kit",
+      "category": "templates",
+      "category_label": "Templates",
+      "price": 6,
+      "image": "assets/vision-board-kit-2027-cover.png",
+      "file": "ZIP with 16-page PDF + 12 motif PNGs",
+      "payhip_key": "EhKdt",
+      "buy_type": "embed",
+      "description": "Turn your 2027 dreams into something you can see every day. This printable vision board kit gives you four blank board layouts to choose from — a nine-box grid, a freeform board with your biggest dream in the middle, an eight-slice wheel of life, and a month-by-month timeline — so you can pick the style that fits you, then fill it with your own photos, magazine pictures and words. Twelve cut-out goal cards cover health, career, money, home, family, friends, learning, travel, creativity, calm, fitness and giving back, each with space for your goal, your first step and your deadline. Twelve affirmation cards carry a short positive line to read every morning. Four quarterly check-in pages help you review each season, celebrate your wins and adjust your plans, and a vision-statement page captures your three words for 2027. Twelve simple cut-out pictures — sun, star, leaf, mountain, heart, key, compass, book, coin, flower, moon and house — are ready to paste on your board. Print at home on US Letter paper, cut out the cards, and hang your board where you will see it daily. Instant download, for personal use.",
+      "short": "Printable 2027 vision board kit: 4 blank board layouts, 12 goal cards, 12 affirmation cards, quarterly check-ins and 12 cut-out pictures to plan your year.",
+      "seo_title": "2027 Vision Board Kit — 4 Layouts, Goal & Affirmation Cards",
+      "meta": "Printable 2027 vision board kit: 4 blank board layouts, 12 goal cards, 12 affirmation cards, quarterly check-ins and 12 cut-out pictures to plan your year.",
+      "keywords": [
+        "vision board kit 2027",
+        "printable vision board",
+        "vision board template",
+        "2027 goal planner printable",
+        "vision board printable pdf",
+        "goal cards printable",
+        "affirmation cards printable",
+        "vision board layout template",
+        "new year vision board",
+        "2027 vision board printables",
+        "quarterly goal check-in",
+        "manifestation vision board"
+      ],
+      "included": [
+        "16-page printable PDF (US Letter)",
+        "4 board layouts",
+        "12 goal cards",
+        "12 affirmation cards",
+        "4 quarterly check-ins",
+        "Vision statement & notes pages",
+        "12 cut-out pictures (300 DPI PNGs, transparent background)"
+      ],
+      "gallery": [
+        "assets/vision-board-kit-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/vision-board-kit-2027/preview-1.jpg",
+        "assets/previews/vision-board-kit-2027/preview-2.jpg",
+        "assets/previews/vision-board-kit-2027/preview-3.jpg"
       ],
       "badge": null
     }

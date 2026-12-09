@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 14
+      "product_count": 15
     },
     {
       "slug": "templates",
@@ -111,7 +111,7 @@
       "meta": "T-shirt mockups: flat lay, folded and hanger shots of a plain unbranded tee, with transparent placement overlays for Canva & Photoshop.",
       "alt": "Mockups — flat-lay t-shirt mockups",
       "image": "assets/categories/mockups.jpg",
-      "product_count": 2
+      "product_count": 3
     },
     {
       "slug": "social-media",
@@ -121,7 +121,7 @@
       "meta": "Instagram templates for coaches & creators: feed posts, stories and carousels in a warm neutral style, ready to post with an editable PowerPoint source.",
       "alt": "Social Media Templates — Instagram templates for coaches",
       "image": "assets/categories/social-media.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "coloring-pages",
@@ -151,7 +151,7 @@
       "meta": "Original mini-courses: written PDF lessons + printable worksheets — no video. Learn planning, spreadsheets and selling digital products.",
       "alt": "Courses — original PDF mini-courses",
       "image": "assets/categories/courses.jpg",
-      "product_count": 5
+      "product_count": 6
     },
     {
       "slug": "kids",
@@ -6461,6 +6461,177 @@
         "assets/previews/bold-block-alphabet/preview-1.jpg",
         "assets/previews/bold-block-alphabet/preview-2.jpg",
         "assets/previews/bold-block-alphabet/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "youtube-thumbnail-templates",
+      "name": "YouTube Thumbnail Templates Pack — 30 Templates",
+      "category": "social-media",
+      "category_label": "Social Media Templates",
+      "price": 7,
+      "image": "assets/youtube-thumbnail-templates-cover.png",
+      "file": "ZIP with 30 PNGs (1280×720) + 30-slide PPTX (16:9) + 3-page usage guide PDF + README",
+      "payhip_key": "BJ9fx",
+      "buy_type": "embed",
+      "description": "Make thumbnails people actually click with 30 ready-made YouTube thumbnail templates at 1280 by 720 pixels, the standard thumbnail size. The pack covers five themes with six designs each: gaming, with a controller, trophy, dice, headset, joystick and lightning bolt; food and cooking, with a steaming bowl, cake slice, tomato, whisk, chef hat and coffee cup; travel, with a plane, suitcase, map pin, camera, mountains and compass; beauty and fashion, with lipstick, perfume, a hand mirror, a flower, a makeup palette and a handbag; and tech and tutorials, with a laptop, mouse, bar chart, lightbulb, phone and keyboard. Every thumbnail has a short, original headline and a sub-line in plain words, a small theme pill, and one of six bold layouts — split, top band, centred, bottom band, frame or diagonal. An editable 30-slide deck rebuilds every thumbnail with real, editable text, so you can rewrite any headline, recolour any shape and export your own version, and a short guide explains how to use the PNGs and the deck. All artwork is original flat vector-style art drawn in code, with no photos, no logos and no year printed anywhere, so the pack works every season. Personal use. Please note: the PPTX is an editable layout replica, not a pixel copy of the PNG thumbnails, and no Canva link is included or promised. The artwork is flat code-drawn vector art, not photographs. The thumbnails were not tested live as uploaded video thumbnails.",
+      "short": "30 YouTube thumbnail templates at 1280×720: gaming, food, travel, beauty and tech designs with editable text, plus a 30-slide deck to customise them.",
+      "seo_title": "YouTube Thumbnail Templates – 30 Editable Designs",
+      "meta": "30 YouTube thumbnail templates at 1280 x 720: gaming, food, travel, beauty and tech designs with editable text, plus a 30-slide deck to customise them.",
+      "keywords": [
+        "youtube thumbnail templates",
+        "youtube thumbnail template pack",
+        "editable youtube thumbnails",
+        "youtube thumbnail design",
+        "gaming thumbnail template",
+        "food thumbnail template",
+        "travel thumbnail template",
+        "beauty thumbnail template",
+        "tech thumbnail template",
+        "youtube thumbnail 1280x720",
+        "thumbnail templates editable",
+        "youtube thumbnail maker"
+      ],
+      "included": [
+        "30 PNGs (1280×720)",
+        "30-slide PPTX (16:9, editable text)",
+        "3-page usage guide PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/youtube-thumbnail-templates-cover.png"
+      ],
+      "previews": [
+        "assets/previews/youtube-thumbnail-templates/preview-1.jpg",
+        "assets/previews/youtube-thumbnail-templates/preview-2.jpg",
+        "assets/previews/youtube-thumbnail-templates/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "pregnancy-planner-2027",
+      "name": "Pregnancy Planner & Journal 2027",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/pregnancy-planner-2027-cover.png",
+      "file": "ZIP with 61-page US Letter PDF + README",
+      "payhip_key": "x2fmR",
+      "buy_type": "embed",
+      "description": "Follow your pregnancy week by week with this 61-page planner and journal for 2027. It opens with 12 real monthly calendars, one for every month of 2027, so appointments and important dates are easy to see at a glance. Then come 40 weekly planner pages, one for every week from Week 1 to Week 40, each with a line for the week's start date, space for how you are feeling, a day-by-day section, a to-do list, questions for your doctor or midwife, and notes. Three trimester checklists keep the planning on track, and the back of the planner holds an appointment tracker, a kick counter, a hospital bag checklist, a baby name list, a birth plan page, three guided journal pages and lined notes pages. A due-date reference table lists last-period dates with their estimated due dates, calculated as LMP plus 280 days and clearly labelled as estimates. Every date was checked against the real 2027 calendar. Print at home on US Letter paper and write in it by hand. General information only — not medical advice. Personal use. Please note: this is a printable planner, not fillable or hyperlinked — print it and write in it by hand. Weekly pages have a blank \"Week starts\" line because pregnancy weeks are relative to each buyer's own last period. The due-date table uses the 1st and 15th of each month only, and all due dates are estimates. General information only — not medical advice.",
+      "short": "61-page pregnancy planner and journal for 2027: 40 weekly pages, 12 monthly calendars, trimester checklists, appointment tracker, kick counter and birth plan.",
+      "seo_title": "Pregnancy Planner & Journal 2027 – 61 Pages",
+      "meta": "61-page pregnancy planner and journal for 2027: 40 weekly pages, 12 monthly calendars, trimester checklists, appointment tracker, kick counter and birth plan.",
+      "keywords": [
+        "pregnancy planner 2027",
+        "pregnancy journal printable",
+        "pregnancy planner printable",
+        "weekly pregnancy planner",
+        "pregnancy calendar 2027",
+        "trimester checklist printable",
+        "pregnancy appointment tracker",
+        "kick counter printable",
+        "hospital bag checklist",
+        "baby name list printable",
+        "birth plan printable",
+        "pregnancy journal pdf"
+      ],
+      "included": [
+        "61-page US Letter PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/pregnancy-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/pregnancy-planner-2027/preview-1.jpg",
+        "assets/previews/pregnancy-planner-2027/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "print-on-demand-beginners",
+      "name": "Print on Demand for Beginners — 12-Lesson PDF Course",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/print-on-demand-beginners-cover.png",
+      "file": "ZIP with 20-page main PDF + 5-page worksheets PDF + README",
+      "payhip_key": "1WEfq",
+      "buy_type": "embed",
+      "description": "This TEXT / PDF course — with NO video lessons — teaches you print on demand from your first idea to a live shop, in 12 practical lessons you read at your own pace. You will learn what print on demand is and what it is not, how to choose a niche and check real demand, and the design basics that decide whether a print looks good: transparent PNGs, sizes and 300 DPI. It compares the three ways to sell — your own store, marketplaces and fulfilment services — without favouring any platform, and shows how to prepare print-ready files, order a sample, and make mockups that show buyers exactly what they are getting. Later lessons cover titles, tags and SEO for listings, pricing for profit with a worked example, copyright and trademark safety, simple marketing, customer service and reviews, and the most common beginner mistakes — ending with a simple 4-week action plan. Every lesson ends with a short practice task, and six printable worksheets help you validate a niche, plan designs, work out prices, plan listings, launch your shop and track four weeks of action. No previous experience needed. Personal use. Please note: this is a TEXT / PDF course — there are no video lessons. The course contains no screenshots of any platform interface, and no fee or price figure is stated as fact; the worked pricing example uses clearly labelled made-up numbers, and buyers are told to check the platform for current figures. Platform names appear only as examples of platform types — no recommendation, no affiliation, and no official template links.",
+      "short": "Learn print on demand step by step: niches, design basics, print-ready files, mockups, listings, pricing, copyright, 4-week plan. Text/PDF course, no video.",
+      "seo_title": "Print on Demand for Beginners – 12-Lesson PDF Course",
+      "meta": "Learn print on demand step by step: niches, design basics, print-ready files, mockups, listings, pricing, copyright, 4-week plan. Text/PDF course, no video.",
+      "keywords": [
+        "print on demand for beginners",
+        "print on demand course",
+        "learn print on demand",
+        "print on demand pdf course",
+        "how to start print on demand",
+        "print on demand business guide",
+        "print on demand pricing",
+        "print on demand mockups",
+        "print on demand niche",
+        "print on demand seo",
+        "print on demand copyright",
+        "sell t-shirts online beginners"
+      ],
+      "included": [
+        "20-page main PDF (12 lessons + 3 appendices)",
+        "5-page worksheets PDF (6 worksheets)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/print-on-demand-beginners-cover.png"
+      ],
+      "previews": [
+        "assets/previews/print-on-demand-beginners/preview-1.jpg",
+        "assets/previews/print-on-demand-beginners/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "tote-bag-mockups",
+      "name": "Tote Bag Mockup Pack — 20 Studio Mockups",
+      "category": "mockups",
+      "category_label": "Mockups",
+      "price": 7,
+      "image": "assets/tote-bag-mockups-cover.png",
+      "file": "ZIP with 20 JPGs (2200×2200, 300 DPI) + 20 placement overlays (RGBA) + 2-page how-to PDF + README",
+      "payhip_key": "v42fO",
+      "buy_type": "embed",
+      "description": "Show your designs on a classic canvas tote bag with 20 studio mockups made for shop listings, social posts and product previews. The pack covers eight scenes: a plain studio backdrop, a wooden desk, a kitchen shelf, autumn leaves, coffee beans, a marble surface, a sage green backdrop and a navy evening scene with string lights. The totes come in natural, white, black, terracotta, sage, navy, mustard and blush, shown straight on or at a slight three-quarter angle, with one close-up for detail shots. Every mockup has a matching transparent PNG overlay that marks the front printable area with a dashed outline and corner marks, so you can place your design exactly in Canva or Photoshop — the two-page how-to guide walks you through both. The artwork is original flat vector-style art drawn in code, not pictures of a real bag, and the 20 files are variations on the eight scenes. Personal use. Please note: the artwork is original flat vector-style art drawn in code — these are illustrations, not photographs of a real bag, and not AI-generated images. The 20 files are variations on eight base scenes, not 20 separate shoots. No live print test was done; the how-to guide tells buyers to make one real test bag before selling. Colours may vary by screen.",
+      "short": "20 tote bag mockups: natural, white, black, terracotta, sage, navy, mustard and blush canvas totes on 8 studio scenes, with transparent placement overlays.",
+      "seo_title": "Tote Bag Mockup Pack – 20 Studio Mockups",
+      "meta": "20 tote bag mockups: natural, white, black, terracotta, sage, navy, mustard and blush canvas totes on 8 studio scenes, with transparent placement overlays.",
+      "keywords": [
+        "tote bag mockup",
+        "tote bag mockups",
+        "canvas tote mockup",
+        "tote bag mockup pack",
+        "tote mockup for etsy",
+        "tote bag mockup png",
+        "tote bag product mockup",
+        "blank tote bag mockup",
+        "tote bag mockup canva",
+        "tote bag mockup photoshop",
+        "tote bag design mockup",
+        "tote bag listing mockup"
+      ],
+      "included": [
+        "20 JPGs (2200×2200, 300 DPI)",
+        "20 placement overlays (2200×2200, RGBA, transparent)",
+        "2-page how-to PDF (Canva + Photoshop)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/tote-bag-mockups-cover.png"
+      ],
+      "previews": [
+        "assets/previews/tote-bag-mockups/preview-1.jpg",
+        "assets/previews/tote-bag-mockups/preview-2.jpg",
+        "assets/previews/tote-bag-mockups/preview-3.jpg"
       ],
       "badge": null
     }

@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 11
+      "product_count": 12
     },
     {
       "slug": "planners",
@@ -81,7 +81,7 @@
       "meta": "Transparent PNG clip art: watercolor wildflowers and more at 300 DPI. Ready for crafts, invitations, sublimation and digital design.",
       "alt": "PNG Images & Clip Art — watercolor wildflower clipart",
       "image": "assets/categories/png-clip-art.jpg",
-      "product_count": 5
+      "product_count": 6
     },
     {
       "slug": "fonts",
@@ -111,7 +111,7 @@
       "meta": "T-shirt mockups: flat lay, folded and hanger shots of a plain unbranded tee, with transparent placement overlays for Canva & Photoshop.",
       "alt": "Mockups — flat-lay t-shirt mockups",
       "image": "assets/categories/mockups.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "social-media",
@@ -151,7 +151,7 @@
       "meta": "Original mini-courses: written PDF lessons + printable worksheets — no video. Learn planning, spreadsheets and selling digital products.",
       "alt": "Courses — original PDF mini-courses",
       "image": "assets/categories/courses.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "kids",
@@ -6891,6 +6891,177 @@
         "assets/previews/thanksgiving-svg-bundle/preview-1.jpg",
         "assets/previews/thanksgiving-svg-bundle/preview-2.jpg",
         "assets/previews/thanksgiving-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "easter-clipart-bundle",
+      "name": "Easter Clipart Bundle — 40 Transparent PNGs",
+      "category": "png-clip-art",
+      "category_label": "PNG Images & Clip Art",
+      "price": 6,
+      "image": "assets/easter-clipart-bundle-cover.png",
+      "file": "ZIP with 40 PNGs (3000×3000, RGBA, transparent) + README",
+      "payhip_key": "UNufG",
+      "buy_type": "embed",
+      "description": "Hop into Easter with 40 clipart images in pastel spring colours, each with a transparent background and ready to drop into cards, invitations, party printables, gift tags, stickers and classroom crafts. The set covers everything Easter: a bunny face, a sitting bunny, a bunny holding a decorated egg and a bunny pair; striped, floral and zigzag decorated eggs plus an egg pair; a chick, a chick hatching from a cracked shell, a chick with a flower and a chick pair; a lamb face, a standing lamb, a lamb with a pink bow and a ewe with her lamb; red, pink and yellow tulips and a tulip in a terracotta pot; yellow and white daffodils, a daffodil bunch and a daffodil with a butterfly; single, crossed and bunched carrots; Easter baskets filled with eggs, tulips, carrots and a peeking bunny; pink, blue and orange butterflies; and flying, smiling and paired bees. Every image is 3000 by 3000 pixels, so it stays sharp from a small sticker to a full page, and the artwork is original flat vector-style art drawn in code, with no text, no images of people and no year printed anywhere, so the pack works every Easter. Personal use. Please note: the artwork is flat programmatic PIL art, not hand-drawn — no shading, gradients or texture, and four designs per subject share one construction. Transparency and size were verified programmatically only; the images were not tested live in Canva, Cricut or Procreate. PNG only, no SVG files.",
+      "short": "40 Easter clipart PNGs with transparent backgrounds: bunnies, decorated eggs, chicks, lambs, tulips, daffodils, carrots, Easter baskets, butterflies and bees.",
+      "seo_title": "Easter Clipart Bundle – 40 Transparent PNGs",
+      "meta": "40 Easter clipart PNGs with transparent backgrounds: bunnies, decorated eggs, chicks, lambs, tulips, daffodils, carrots, Easter baskets, butterflies and bees.",
+      "keywords": [
+        "easter clipart bundle",
+        "easter clipart png",
+        "easter bunny clipart",
+        "easter egg clipart png",
+        "cute easter clipart",
+        "easter chick clipart",
+        "easter lamb clipart",
+        "easter basket clipart",
+        "easter butterfly clipart",
+        "easter bee clipart",
+        "transparent easter png",
+        "spring clipart bundle"
+      ],
+      "included": [
+        "40 PNGs (3000×3000 px, RGBA, transparent)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/easter-clipart-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/easter-clipart-bundle/preview-1.jpg",
+        "assets/previews/easter-clipart-bundle/preview-2.jpg",
+        "assets/previews/easter-clipart-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "amazon-kdp-beginners",
+      "name": "Amazon KDP for Beginners — 12-Lesson PDF Course",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/amazon-kdp-beginners-cover.png",
+      "file": "ZIP with main PDF (20 pages, 12 lessons) + worksheets PDF (4 pages, 6 worksheets) + README",
+      "payhip_key": "pt5Ql",
+      "buy_type": "embed",
+      "description": "This is a TEXT / PDF course — NO video. Amazon KDP for Beginners is a 12-lesson written course that takes you from a first book idea to a published ebook and paperback. It covers what KDP is and what it is not, choosing a book idea and checking real demand, writing and structuring a short book, and formatting basics: trim size, margins, bleed and cover size. You will also learn cover design that reads at thumbnail size, setting up your KDP account and book details, pricing and royalties in general terms, keywords and categories, the publishing steps and how to preview, marketing basics, reviews and customer service, and the most common beginner mistakes — plus a 4-week action plan. Every lesson ends with a short practice task, and six worksheets help you validate your idea, plan your outline, check formatting, price your book, plan keywords and track your four weeks. This is an independent guide, not affiliated with or endorsed by Amazon, with no screenshots of any platform interface and no promises of sales or income. All royalty and price figures are labelled examples with made-up numbers — check KDP for current figures before setting a price. Please note: this is a text/PDF course with no video lessons. No royalty percentage is stated anywhere in the course; the pricing examples use labelled made-up numbers with a check-KDP caveat.",
+      "short": "Publish your first ebook and paperback with Amazon KDP: 12 written lessons on writing, formatting, covers, pricing and keywords — text/PDF course, no video.",
+      "seo_title": "Amazon KDP for Beginners – PDF Course, No Video",
+      "meta": "Publish your first ebook and paperback with Amazon KDP: 12 written lessons on writing, formatting, covers, pricing and keywords — text/PDF course, no video.",
+      "keywords": [
+        "amazon kdp for beginners",
+        "kdp course pdf",
+        "how to publish on amazon kdp",
+        "self publishing course",
+        "kindle direct publishing guide",
+        "publish ebook on amazon",
+        "publish paperback kdp",
+        "kdp formatting guide",
+        "kdp keywords categories",
+        "kdp pricing royalties",
+        "self publish book beginners",
+        "amazon kdp tutorial pdf"
+      ],
+      "included": [
+        "Main PDF (20 pages, 12 lessons + glossary appendix + pre-launch checklist)",
+        "Worksheets PDF (4 pages, 6 worksheets)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/amazon-kdp-beginners-cover.png"
+      ],
+      "previews": [
+        "assets/previews/amazon-kdp-beginners/preview-1.jpg",
+        "assets/previews/amazon-kdp-beginners/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "nursery-wall-art",
+      "name": "Nursery Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/nursery-wall-art-cover.png",
+      "file": "ZIP with 40 JPGs (8 designs × 5 sizes, 300 DPI) + 8 PDFs (US Letter) + README",
+      "payhip_key": "QqGOZ",
+      "buy_type": "embed",
+      "description": "Brighten the nursery with 8 soft pastel wall art posters made for babies and little kids. The set includes a sleepy crescent moon with stars that says Dream Big Little One, a cute white bunny with flowers, a rainbow with clouds and sunshine, a pastel hot-air balloon floating above clouds and birds, a woodland fox with mushrooms and acorns, an alphabet animals poster with A for Alligator, B for Bear, C for Cat, D for Duck and E for Elephant, a big layered heart that says You Are Loved, and a sleepy teddy bear with stars that says Sweet Dreams. Every poster comes in five sizes at 300 DPI, so it fits the frames you already own, and eight ready-to-print US Letter PDFs are included. The artwork is original flat vector-style art drawn in code, with no images of real children and no year printed anywhere, so the set works any year. Print at home on cardstock or matte photo paper and hang them above the crib, the changing table or the reading corner. Personal use. Please note: the artwork is flat code-drawn vector-style art, not hand-drawn or photographic. Native 300 DPI print sizes only (8×10 / 8×10.7 / 8×12 / 8.3×11.7 / 8.5×11 in); larger frames are ratio guidance only. No live print test was done.",
+      "short": "8 nursery wall art posters in soft pastels: sleepy moon, bunny, rainbow, hot-air balloon, fox, alphabet animals, hearts and teddy bear, each in 5 sizes.",
+      "seo_title": "Nursery Wall Art – 8 Soft Pastel Posters",
+      "meta": "8 nursery wall art posters in soft pastels: sleepy moon, bunny, rainbow, hot-air balloon, fox, alphabet animals, hearts and teddy bear, each in 5 sizes.",
+      "keywords": [
+        "nursery wall art",
+        "nursery wall art printable",
+        "baby nursery posters",
+        "nursery prints printable",
+        "pastel nursery wall art",
+        "baby room wall decor",
+        "nursery posters printable",
+        "cute nursery wall art",
+        "baby girl nursery decor",
+        "baby boy nursery decor",
+        "alphabet animals poster",
+        "teddy bear nursery print"
+      ],
+      "included": [
+        "40 JPGs (8 designs × 5 sizes, 300 DPI)",
+        "8 PDFs (US Letter, 1 page each)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/nursery-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/nursery-wall-art/preview-1.jpg",
+        "assets/previews/nursery-wall-art/preview-2.jpg",
+        "assets/previews/nursery-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "poster-mockups",
+      "name": "Poster Mockup Pack — 20 Studio Mockups",
+      "category": "mockups",
+      "category_label": "Mockups",
+      "price": 7,
+      "image": "assets/poster-mockups-cover.png",
+      "file": "ZIP with 20 JPGs (2200×2200, 300 DPI) + 20 PNG placement overlays + 2-page how-to PDF + README",
+      "payhip_key": "9y2Ir",
+      "buy_type": "embed",
+      "description": "Show your poster designs in a real room with 20 framed poster mockups made for shop listings. The pack covers eight scenes: a plain studio wall, a frame leaning on a wooden desk, a living-room wall above a sofa, a bedroom wall above a bed, a nursery wall with bunting, an office desk, a gallery wall with two frames, and a coffee-shop wall. Frames come in natural wood, black, white and walnut, and each one holds simple original flat abstract art — arches, mountains, stripes, circles, waves, leaves, rainbows, checkerboards, moons, triangles and dunes — drawn in code, so you can picture your own design in place. Every mockup is 2200 by 2200 pixels at 300 DPI and comes with a matching transparent PNG overlay that marks the poster area inside the frame with a dashed outline and corner marks, so placing your art in Canva or Photoshop takes minutes. Three frames lean at a slight angle and one is a close-up for variety. The mockups are flat illustrations drawn in software, not pictures of a real framed poster, and no year is printed anywhere, so the pack works any year. Personal use. Please note: the mockups are programmatic PIL illustrations, not photographs and not AI-generated. The 20 files are variations on 8 base scenes, not 20 separate shoots. On the two gallery-wall mockups the overlay marks the large frame only. No live print test — the guide tells buyers to make one real test print before selling.",
+      "short": "20 framed poster mockups: studio wall, leaning desk frame, sofa, bedroom, nursery, office, gallery wall and coffee-shop scenes in wood, black, white and walnut.",
+      "seo_title": "Poster Mockup Pack – 20 Studio Mockups",
+      "meta": "20 framed poster mockups: studio wall, leaning desk frame, sofa, bedroom, nursery, office, gallery wall and coffee-shop scenes in wood, black, white and walnut.",
+      "keywords": [
+        "poster mockup pack",
+        "framed poster mockup",
+        "poster mockup bundle",
+        "poster mockups for etsy",
+        "wall art mockup",
+        "poster frame mockup",
+        "mockup for poster print",
+        "living room poster mockup",
+        "bedroom poster mockup",
+        "gallery wall mockup",
+        "nursery poster mockup",
+        "poster mockup jpg"
+      ],
+      "included": [
+        "20 JPGs (2200×2200 px, 300 DPI)",
+        "20 PNG placement overlays (2200×2200 px, RGBA, transparent)",
+        "2-page how-to PDF (Canva + Photoshop)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/poster-mockups-cover.png"
+      ],
+      "previews": [
+        "assets/previews/poster-mockups/preview-1.jpg",
+        "assets/previews/poster-mockups/preview-2.jpg",
+        "assets/previews/poster-mockups/preview-3.jpg"
       ],
       "badge": null
     }

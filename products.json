@@ -61,7 +61,7 @@
       "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
       "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
-      "product_count": 8
+      "product_count": 9
     },
     {
       "slug": "stickers",
@@ -81,7 +81,7 @@
       "meta": "Transparent PNG clip art: watercolor wildflowers and more at 300 DPI. Ready for crafts, invitations, sublimation and digital design.",
       "alt": "PNG Images & Clip Art — watercolor wildflower clipart",
       "image": "assets/categories/png-clip-art.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "fonts",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 18
+      "product_count": 19
     },
     {
       "slug": "spreadsheets",
@@ -8356,6 +8356,134 @@
         "assets/previews/unicorn-coloring-pages/preview-1.jpg",
         "assets/previews/unicorn-coloring-pages/preview-2.jpg",
         "assets/previews/unicorn-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "ramadan-clipart-bundle",
+      "name": "Ramadan Clipart Bundle — 40 Transparent PNGs",
+      "category": "png-clip-art",
+      "category_label": "PNG Images & Clip Art",
+      "price": 6,
+      "image": "assets/ramadan-clipart-bundle-cover.png",
+      "file": "ZIP with 40 PNGs (transparent background, 3000 x 3000 px) + README",
+      "payhip_key": "6BN9I",
+      "buy_type": "embed",
+      "description": "Get Ramadan ready with 40 original transparent clipart images made for cards, invitations, party printables, gift tags, scrapbooking and social media graphics. Every image is a 3000 by 3000 pixel PNG with a transparent background, so it layers cleanly over any colour or photo in Canva, Photoshop, Procreate or Cricut Design Space. The bundle covers ten festive subjects with four designs each: crescent moons with stars, hanging lanterns, mosque domes with minarets, bowls of dates, eight-pointed geometric stars, Moroccan-style arch frames, prayer beads with tassels, teapots with cups, gift boxes, and Ramadan Kareem lettering drawn as geometric shapes, never typed with a font. The palette is warm gold, teal, purple, terracotta and emerald in a flat vector style with no shading or gradients. No year is printed anywhere, so the pack works every Ramadan, and the mosque is a generic festive silhouette with no people, no religious text and no Arabic calligraphy. Download instantly and start decorating. Please note: the images are flat programmatic art, not hand-drawn. Four designs per subject share one construction and differ by colourway, pose or composition. The Ramadan Kareem lettering is blocky geometric shapes, not a font. The set was not live-tested in Canva, Cricut or Photoshop — verification was programmatic only. PNG only, no SVG.",
+      "short": "40 Ramadan clipart PNGs with transparent backgrounds: crescent moons, lanterns, mosques, dates, stars, arches, prayer beads and Ramadan Kareem lettering.",
+      "seo_title": "Ramadan Clipart Bundle: 40 Transparent PNGs",
+      "meta": "40 Ramadan clipart PNGs with transparent backgrounds: crescent moons, lanterns, mosques, dates, stars, arches, prayer beads and Ramadan Kareem lettering.",
+      "keywords": [
+        "ramadan clipart",
+        "ramadan png",
+        "ramadan clipart bundle",
+        "transparent ramadan png",
+        "crescent moon clipart",
+        "ramadan lantern png",
+        "mosque clipart",
+        "ramadan kareem png",
+        "islamic clipart",
+        "eid clipart",
+        "ramadan decorations printable",
+        "dates clipart"
+      ],
+      "included": [
+        "40 PNGs (transparent background, 3000 x 3000 px, RGBA)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/ramadan-clipart-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/ramadan-clipart-bundle/preview-1.jpg",
+        "assets/previews/ramadan-clipart-bundle/preview-2.jpg",
+        "assets/previews/ramadan-clipart-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "eid-al-fitr-coloring-pages",
+      "name": "Eid al-Fitr Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/eid-al-fitr-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480 x 3508 px, 300 DPI) + A4 PDF (25 pages) + US Letter PDF (25 pages) + README",
+      "payhip_key": "41AFv",
+      "buy_type": "embed",
+      "description": "Celebrate Eid al-Fitr with 25 printable colouring pages made for children. Every page is drawn in simple chunky black outlines that are easy for small hands to colour, with festive Islamic art and nothing else. The set includes a big crescent moon with stars, an ornate lantern, a mosque with a dome and minarets, a bowl of dates, gift boxes under bunting, balloons, cupcakes with star toppers, a henna-style paisley mandala, a camel with a saddle blanket and a date palm, a teapot with cups, an arch frame with hanging lanterns, a star and crescent ornament, a geometric star mandala, an Eid feast table, a mosque at night, a full-page henna paisley pattern, a camel and mosque scene, and two lettering pages to colour in, \"Eid Mubarak\" and \"Happy Eid\", plus a grand-finale scene with a mosque, lanterns, a crescent, balloons and gifts. No people, no dates and no year are printed anywhere, so the pack works any year. Print at home on A4 or US Letter paper with crayons, coloured pencils or markers. Personal use. Please note: the pages are simple programmatic line art, not hand-drawn. The US Letter PDF is the A4 artwork resized, so its pages have slightly wider side margins. No live print test was done.",
+      "short": "25 Eid al-Fitr colouring pages for kids: lanterns, mosque, crescent moon, camel, dates, gifts, cupcakes and more. Print at home, A4 or US Letter, 300 DPI.",
+      "seo_title": "Eid al-Fitr Coloring Pages – 25 Printable Pages",
+      "meta": "25 Eid al-Fitr colouring pages for kids: lanterns, mosque, crescent moon, camel, dates, gifts, cupcakes and more. Print at home, A4 or US Letter, 300 DPI.",
+      "keywords": [
+        "eid al-fitr coloring pages",
+        "eid coloring pages printable",
+        "eid al-fitr coloring pages for kids",
+        "eid mubarak coloring pages",
+        "ramadan eid coloring pages",
+        "printable eid coloring pages",
+        "eid coloring pages pdf",
+        "islamic coloring pages for kids",
+        "eid lantern coloring page",
+        "eid mosque coloring page",
+        "eid gifts coloring pages",
+        "eid coloring book printable"
+      ],
+      "included": [
+        "25 JPGs (2480 x 3508 px, 300 DPI)",
+        "A4 PDF (25 pages)",
+        "US Letter PDF (25 pages)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/eid-al-fitr-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/eid-al-fitr-coloring-pages/preview-1.jpg",
+        "assets/previews/eid-al-fitr-coloring-pages/preview-2.jpg",
+        "assets/previews/eid-al-fitr-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "valentines-kids-storybook",
+      "name": "Valentine's Kids Storybook — Bruno's Valentine Surprise",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 6,
+      "image": "assets/valentines-kids-storybook-cover.png",
+      "file": "ZIP with 15-page PDF (US Letter) + README",
+      "payhip_key": "kTMHG",
+      "buy_type": "embed",
+      "description": "Bruno the little brown bear wakes up with a happy plan: handmade valentines for all his friends. With red paper, pink paper, scissors, glue and crayons, he folds three cards and draws a big red heart on each one. Then Pippa the bunny hops by with a basket of three red roses, having made three valentines too! At the big oak tree, Rosie the robin sings them a song and gives each of them a soft red feather. Under the pine tree, Sammy the squirrel sits all alone with no valentine, so Bruno and Pippa each give him one, and Sammy thanks them with three shiny acorns. Back at the den they exchange valentines, and that evening all four friends drink warm cocoa under the stars. The story is sweet and secular, about friendship and kindness, with animal characters only and no romance. The 15-page US Letter PDF has one short paragraph and one colour illustration per story page, plus a colouring page and a draw-your-own-valentine page with a dotted heart starter and three fill-in lines. No year is printed anywhere, so you can read it every Valentine's Day. Personal and classroom use. Please note: the artwork is programmatic flat vector-style art, not hand-drawn or photographic. Each animal is one reusable drawing with face variants, not 12 individually drawn poses. No live print test was done.",
+      "short": "A 15-page printable Valentine's storybook for ages 4-8: Bruno the bear and Pippa the bunny make handmade valentines and share them with their animal friends.",
+      "seo_title": "Valentine's Kids Storybook – Bruno's Valentine Surprise",
+      "meta": "A 15-page printable Valentine's storybook for ages 4-8: Bruno the bear and Pippa the bunny make handmade valentines and share them with their animal friends.",
+      "keywords": [
+        "valentines kids storybook",
+        "valentine storybook printable",
+        "kids valentine book",
+        "printable storybook ages 4-8",
+        "valentine story for kids",
+        "bear bunny valentine story",
+        "valentines day storybook pdf",
+        "friendship storybook kids",
+        "valentine coloring page",
+        "draw your own valentine",
+        "valentine read aloud story",
+        "printable valentine book"
+      ],
+      "included": [
+        "15-page PDF (US Letter)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/valentines-kids-storybook-cover.png"
+      ],
+      "previews": [
+        "assets/previews/valentines-kids-storybook/preview-1.jpg",
+        "assets/previews/valentines-kids-storybook/preview-2.jpg",
+        "assets/previews/valentines-kids-storybook/preview-3.jpg"
       ],
       "badge": null
     }

@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 14
+      "product_count": 15
     },
     {
       "slug": "colorful-prints",
@@ -101,7 +101,7 @@
       "meta": "Seamless digital papers: Mediterranean olives, lemons and Moroccan tiles, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
       "alt": "Patterns & Backgrounds — Mediterranean seamless digital papers",
       "image": "assets/categories/patterns.jpg",
-      "product_count": 8
+      "product_count": 9
     },
     {
       "slug": "mockups",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 23
+      "product_count": 24
     }
   ],
   "products": [
@@ -6632,6 +6632,137 @@
         "assets/previews/tote-bag-mockups/preview-1.jpg",
         "assets/previews/tote-bag-mockups/preview-2.jpg",
         "assets/previews/tote-bag-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "ramadan-digital-papers",
+      "name": "Ramadan Digital Papers — 24 Seamless Patterns",
+      "category": "patterns",
+      "category_label": "Patterns & Backgrounds",
+      "price": 5,
+      "image": "assets/ramadan-digital-papers-cover.png",
+      "file": "ZIP with 24 JPGs + 24 PNGs (3600×3600, 300 DPI) + 1-page contact-sheet PDF + README",
+      "payhip_key": "7bWnm",
+      "buy_type": "embed",
+      "description": "Decorate Ramadan and Eid with 24 seamless digital papers in six festive Islamic geometric and motif families. The eight-point star lattice, glowing lanterns, crescents and stars, Moroccan zellige diamonds, pointed arch windows and delicate arabesque vines each come in four colourways: rich emerald and gold, deep navy and gold, plum and gold, and teal and cream. Every pattern is 3600 by 3600 pixels at 300 DPI, supplied as both a JPG and a PNG, and tiles without a visible join, so it works for gift wrap, cards, invitations, party printables, scrapbooking, sublimation and digital backgrounds in Canva, Photoshop, Procreate or Cricut Design Space. The artwork is original flat vector-style art drawn in code, the patterns are motifs only with no people, no religious text, no calligraphy and no wording, and no year is printed anywhere, so the pack works every Ramadan and Eid. Personal use. Please note: the artwork is flat code-drawn vector-style art, not hand-painted or photographic. Motifs recur across the four colourways, and the PNGs have solid backgrounds — they are not transparent. The patterns are motifs only, with no people, no religious text, no calligraphy and no wording.",
+      "short": "24 Ramadan seamless digital papers: eight-point stars, lanterns, crescents, zellige diamonds, arch windows and arabesque vines in emerald, navy, plum and teal.",
+      "seo_title": "Ramadan Digital Papers – 24 Seamless Patterns",
+      "meta": "24 Ramadan seamless digital papers: eight-point stars, lanterns, crescents, zellige diamonds, arch windows and arabesque vines in emerald, navy, plum and teal.",
+      "keywords": [
+        "ramadan digital papers",
+        "ramadan seamless pattern",
+        "islamic pattern papers",
+        "ramadan pattern bundle",
+        "eid digital paper",
+        "lantern pattern paper",
+        "crescent moon pattern",
+        "zellige pattern",
+        "moroccan pattern digital paper",
+        "ramadan scrapbook paper",
+        "islamic geometric pattern",
+        "ramadan printable paper"
+      ],
+      "included": [
+        "24 JPGs + 24 PNGs (3600×3600 px, 300 DPI, solid backgrounds)",
+        "1-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/ramadan-digital-papers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/ramadan-digital-papers/preview-1.jpg",
+        "assets/previews/ramadan-digital-papers/preview-2.jpg",
+        "assets/previews/ramadan-digital-papers/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "eid-al-fitr-cards",
+      "name": "Eid al-Fitr Cards & Gift Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/eid-al-fitr-cards-cover.png",
+      "file": "ZIP with 12-page cards PDF + 3-page gift tags PDF (4 tags per page) + 24 PNGs (300 DPI) + README",
+      "payhip_key": "Mzqjf",
+      "buy_type": "embed",
+      "description": "Celebrate Eid al-Fitr with 24 printable cards and gift tags in teal, gold, plum and cream. The 12 half-fold greeting cards fold to 8.5 by 5.5 inches and feature three hanging lanterns, a gold crescent moon and stars on deep teal, a mosque dome with minarets, a row of four lanterns, a gold eight-point star medallion on plum, a Moroccan arch with a hanging lantern, a mosque silhouette under a starry night sky, a crescent moon with flowers, dates with a lantern, eight-point stars, a large crescent moon, and a night mosque on plum. The 12 gift tags repeat the motifs — lantern, crescent, mosque, star medallion, arch, dates and flowers — each with a marked punch hole and To and From lines to fill in by hand. Every card is blank inside except for a small matching motif, so you can write your own message. The wording is only \"Eid Mubarak\", \"Happy Eid\" and short English greetings, with no images of people, no religious text and no Arabic calligraphy, and no year is printed anywhere, so the set works every Eid. Print at home on US Letter paper or cardstock and cut along the dashed guides. Personal use. Please note: the artwork is flat programmatic vector-style art, not hand-drawn or photographic. The wording is printed into each design and cannot be edited — fill in the To/From lines by hand. Card insides are blank except for a small matching motif. No live print test was done; print one test sheet first.",
+      "short": "24 Eid al-Fitr printable cards and gift tags: 12 half-fold cards with lanterns, crescent moons, mosque silhouettes and eight-point stars, plus 12 gift tags.",
+      "seo_title": "Eid al-Fitr Cards & Gift Tags – 24 Designs",
+      "meta": "24 Eid al-Fitr printable cards and gift tags: 12 half-fold cards with lanterns, crescent moons, mosque silhouettes and eight-point stars, plus 12 gift tags.",
+      "keywords": [
+        "eid al-fitr cards printable",
+        "eid mubarak cards printable",
+        "eid greeting cards printable",
+        "eid gift tags printable",
+        "eid mubarak gift tags",
+        "happy eid cards",
+        "eid cards and gift tags",
+        "printable eid cards",
+        "eid al-fitr printables",
+        "ramadan eid cards",
+        "islamic greeting cards printable",
+        "eid party gift tags"
+      ],
+      "included": [
+        "12-page cards PDF",
+        "3-page gift tags PDF (4 tags per page)",
+        "24 PNGs (12 card fronts 2550×1650, 12 tags 750×1050, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/eid-al-fitr-cards-cover.png"
+      ],
+      "previews": [
+        "assets/previews/eid-al-fitr-cards/preview-1.jpg",
+        "assets/previews/eid-al-fitr-cards/preview-2.jpg",
+        "assets/previews/eid-al-fitr-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "thanksgiving-svg-bundle",
+      "name": "Thanksgiving SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/thanksgiving-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVGs (600×600 viewBox) + 20 PNGs (3000×3000, RGBA, transparent) + 2-page contact-sheet PDF + README",
+      "payhip_key": "UDcuI",
+      "buy_type": "embed",
+      "description": "Get Thanksgiving ready with 20 single-colour black SVG cut files made for Cricut and Silhouette. The set covers the whole feast: a turkey with a fanned tail, a turkey feather, a pumpkin pie slice, a whole pumpkin pie, a cornucopia spilling fruit, a pilgrim hat, a cranberry sprig, an autumn wreath, a turkey drumstick, a gravy boat, a harvest basket, a pinecone, a candle, a dinner plate with fork and knife, and a gourd. Five lettering designs say Give Thanks, Thankful, Happy Thanksgiving, Grateful and Blessed, so cards, shirts, mugs and table decorations are ready in seconds. Every design is one solid black layer that recolours in a click, and each SVG comes with a matching transparent PNG at 3000 by 3000 pixels for print-and-cut, sublimation and party printables. The artwork is original flat vector-style art drawn in code, and no year is printed on any design, so the bundle works every Thanksgiving. Personal use, including making physical items to sell. Please note: the artwork is flat programmatic silhouettes, not hand-drawn. No live Cricut or Silhouette cut test was done — test cut on scrap first. SVG + PNG only; no EPS or DXF files. A few designs cut as separate pieces (turkey tail feathers, cornucopia fruit, wreath leaves and berries, candle flame, fork and knife).",
+      "short": "20 Thanksgiving SVG cut files: turkey, cornucopia, pumpkin pie, pilgrim hat, cranberries, wreath, drumstick, gravy boat, harvest basket and thankful lettering.",
+      "seo_title": "Thanksgiving SVG Bundle – 20 Cut Files",
+      "meta": "20 Thanksgiving SVG cut files: turkey, cornucopia, pumpkin pie, pilgrim hat, cranberries, wreath, drumstick, gravy boat, harvest basket and thankful lettering.",
+      "keywords": [
+        "thanksgiving svg bundle",
+        "thanksgiving svg cut files",
+        "turkey svg",
+        "cornucopia svg",
+        "pumpkin pie svg",
+        "pilgrim hat svg",
+        "thanksgiving lettering svg",
+        "give thanks svg",
+        "happy thanksgiving svg",
+        "thankful svg",
+        "thanksgiving cricut files",
+        "thanksgiving silhouette files"
+      ],
+      "included": [
+        "20 SVGs (viewBox 0 0 600 600)",
+        "20 PNGs (3000×3000, RGBA, transparent)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/thanksgiving-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/thanksgiving-svg-bundle/preview-1.jpg",
+        "assets/previews/thanksgiving-svg-bundle/preview-2.jpg",
+        "assets/previews/thanksgiving-svg-bundle/preview-3.jpg"
       ],
       "badge": null
     }

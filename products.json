@@ -81,7 +81,7 @@
       "meta": "Transparent PNG clip art: watercolor wildflowers and more at 300 DPI. Ready for crafts, invitations, sublimation and digital design.",
       "alt": "PNG Images & Clip Art — watercolor wildflower clipart",
       "image": "assets/categories/png-clip-art.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "fonts",
@@ -91,7 +91,7 @@
       "meta": "Hand-lettered script alphabet artwork: individual letter SVGs and monogram frames for Cricut, invitations and gifts. Letter artwork, not a font.",
       "alt": "Fonts — hand-lettered script alphabet artwork",
       "image": "assets/categories/fonts.jpg",
-      "product_count": 2
+      "product_count": 3
     },
     {
       "slug": "patterns",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 22
+      "product_count": 23
     }
   ],
   "products": [
@@ -6332,6 +6332,135 @@
         "assets/previews/spring-kids-activity-pack/preview-1.jpg",
         "assets/previews/spring-kids-activity-pack/preview-2.jpg",
         "assets/previews/spring-kids-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "easter-party-kit",
+      "name": "Easter Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/easter-party-kit-cover.png",
+      "file": "ZIP with 20-page US Letter PDF + 66 PNGs (300 DPI) + README",
+      "payhip_key": "1RV0S",
+      "buy_type": "embed",
+      "description": "Hop into the party with this 20-page Easter party printable kit, made to decorate the whole celebration from one download. It starts with two fill-in invitations, one with a bunny and one with an Easter basket full of decorated eggs, with blank lines for the guest's name, date, time, place and host. The 24-flag banner spells out Happy Easter in bright pink, lavender, mint, sky blue and sunny yellow, with 13 decorative flags of bunnies, eggs, chicks, lambs, tulips, daffodils, baskets, carrots and butterflies to space between the letters. There are 24 cupcake toppers in 8 designs, 4 half-fold thank-you cards, 12 photo booth props including bunny ears, a bunny wand and a Hop-py Easter speech bubble, 6 table signs for Welcome, Food Table, Dessert Table, Drinks Table, Games and Photo Booth, 24 gift tags and 2 party posters. Every piece is original flat vector-style art in soft pastel spring colours, the wording is secular and spring-themed, and no year or date is printed anywhere, so the kit works every Easter. Print at home on US Letter paper, cut along the dashed lines and tape the pieces to toothpicks, sticks or ribbon. Personal use. Please note: the artwork is flat programmatic vector-style art, not hand-drawn or photographic, and the wording is printed as part of each design — it cannot be edited; the fill-in lines are for handwriting. The gift tags are 8 PNGs (4 designs in 2 colourways); the third colourway is available only in the PDF. The kit was not tested by physical printing. Buyer supplies their own string, ribbon, toothpicks and sticks.",
+      "short": "20-page Easter party printable kit: 2 invitations, Happy Easter banner, toppers, thank-you cards, photo booth props, table signs, gift tags and 2 posters.",
+      "seo_title": "Easter Party Printable Kit – 20-Page PDF",
+      "meta": "20-page Easter party printable kit: 2 invitations, Happy Easter banner, toppers, thank-you cards, photo booth props, table signs, gift tags and 2 posters.",
+      "keywords": [
+        "easter party printable kit",
+        "happy easter banner printable",
+        "easter cupcake toppers printable",
+        "easter photo booth props",
+        "easter invitations printable",
+        "easter gift tags printable",
+        "easter table signs printable",
+        "easter party decorations printable",
+        "easter thank you cards printable",
+        "easter party poster printable",
+        "printable easter party kit",
+        "easter egg hunt party printables"
+      ],
+      "included": [
+        "20-page US Letter PDF",
+        "66 PNGs (300 DPI: 2 invitations, 24 banner flags, 8 cupcake topper designs, 4 thank-you cards, 12 photo booth props, 6 table signs, 8 gift tag designs, 2 posters)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/easter-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/easter-party-kit/preview-1.jpg",
+        "assets/previews/easter-party-kit/preview-2.jpg",
+        "assets/previews/easter-party-kit/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "autumn-clipart-bundle",
+      "name": "Autumn Clipart Bundle — 40 Transparent PNGs",
+      "category": "png-clip-art",
+      "category_label": "PNG Images & Clip Art",
+      "price": 6,
+      "image": "assets/autumn-clipart-bundle-cover.png",
+      "file": "ZIP with 40 transparent PNGs (3000×3000) + README",
+      "payhip_key": "hDs2I",
+      "buy_type": "embed",
+      "description": "Fill your autumn projects with 40 cute transparent clipart PNGs in warm fall colours. The bundle covers ten autumn favourites, four designs each: maple leaves in red, golden and burgundy, ribbed pumpkins in classic orange and tall cream, acorns with and without a leaf, red and orange mushrooms with white spots, foxes as a face, a sitting fox, a walking fox and a sleeping fox, hedgehogs including one carrying a tiny apple, owls on a branch and in pairs, squirrels holding acorns, red and green apples plus a cut apple half, and sunflowers including one in a terracotta pot. Every image is a transparent PNG at 3000 by 3000 pixels, so it drops cleanly onto cards, stickers, invitations, classroom displays, scrapbook pages and social posts in Canva, Photoshop, Procreate or Cricut Design Space, and prints sharply up to about 10 by 10 inches at 300 DPI. The artwork is original flat vector-style art drawn in code, in warm oranges, reds, golds and browns, and no year is printed on any image, so the bundle works every autumn. Personal use. Please note: the artwork is flat programmatic vector-style art drawn with PIL, not hand-drawn illustration. Transparency and size were verified programmatically only — the set was not tested live in Canva, Cricut or Procreate. PNG only; no SVG sources are included.",
+      "short": "40 autumn clipart PNGs: maple leaves, pumpkins, acorns, mushrooms, foxes, hedgehogs, owls, squirrels, apples and sunflowers — transparent, 3000 x 3000 px.",
+      "seo_title": "Autumn Clipart Bundle – 40 Transparent PNGs",
+      "meta": "40 autumn clipart PNGs: maple leaves, pumpkins, acorns, mushrooms, foxes, hedgehogs, owls, squirrels, apples and sunflowers — transparent, 3000 x 3000 px.",
+      "keywords": [
+        "autumn clipart",
+        "fall clipart png",
+        "autumn clipart transparent",
+        "pumpkin clipart",
+        "maple leaf clipart",
+        "fox clipart",
+        "hedgehog clipart",
+        "owl clipart",
+        "squirrel clipart",
+        "mushroom clipart",
+        "sunflower clipart",
+        "autumn png bundle"
+      ],
+      "included": [
+        "40 transparent PNGs (3000×3000, RGBA)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/autumn-clipart-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/autumn-clipart-bundle/preview-1.jpg",
+        "assets/previews/autumn-clipart-bundle/preview-2.jpg",
+        "assets/previews/autumn-clipart-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "bold-block-alphabet",
+      "name": "Bold Block Alphabet SVG Pack — 62 Letters",
+      "category": "fonts",
+      "category_label": "Fonts",
+      "price": 7,
+      "image": "assets/bold-block-alphabet-cover.png",
+      "file": "ZIP with 62 SVGs + 62 PNGs (3000×3000) + 5-page specimen PDF + README",
+      "payhip_key": "b9YIa",
+      "buy_type": "embed",
+      "description": "Spell anything in big, bold, chunky letters with this 62-piece block alphabet pack. Every letter A to Z in uppercase and lowercase, plus digits 0 to 9, is drawn as a true vector outline in an extra-bold block style, in single-colour black. Each file is letter artwork, not an installable font: there is no font file inside, and the letters cannot be typed — you open an SVG in Cricut Design Space, Silhouette Studio, or Canva, arrange the letters you need side by side, and cut or print them exactly as shown. The outlines come from the open DejaVu Sans Bold typeface, thickened with a same-colour stroke for that heavy block look, and every design includes a matching transparent PNG at 3000 by 3000 pixels for printing, sublimation previews, and mockups. Recolouring takes one click: select the layer and change its colour, and the whole letter changes at once. Perfect for names, monograms, initials, cards, shirts, mugs, decals, and gifts. No year is printed anywhere, so the pack works for every occasion. Please note: these are letter artwork files, not an installable font — there is no TTF or OTF file, and the letters cannot be typed. No punctuation or symbols are included, only A–Z, a–z and 0–9. No EPS or DXF files. No live Cricut/Silhouette cut test was done; the README advises a test cut on scrap first.",
+      "short": "62 bold block alphabet SVGs: chunky black A–Z, a–z, 0–9 letter artwork for Cricut, Silhouette and Canva. Vector outlines with transparent PNGs. Not a font.",
+      "seo_title": "Bold Block Alphabet SVG Pack – 62 Letters",
+      "meta": "62 bold block alphabet SVGs: chunky black A–Z, a–z, 0–9 letter artwork for Cricut, Silhouette and Canva. Vector outlines with transparent PNGs. Not a font.",
+      "keywords": [
+        "bold block alphabet svg",
+        "block alphabet svg pack",
+        "bold alphabet svg cricut",
+        "chunky alphabet svg",
+        "alphabet svg for cricut",
+        "block letters svg",
+        "bold letter svg cut files",
+        "alphabet svg silhouette",
+        "letter artwork svg",
+        "monogram letters svg",
+        "bold font svg letters",
+        "alphabet png transparent"
+      ],
+      "included": [
+        "62 SVGs (viewBox 0 0 600 600)",
+        "62 PNGs (3000×3000, RGBA, transparent)",
+        "5-page specimen PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/bold-block-alphabet-cover.png"
+      ],
+      "previews": [
+        "assets/previews/bold-block-alphabet/preview-1.jpg",
+        "assets/previews/bold-block-alphabet/preview-2.jpg",
+        "assets/previews/bold-block-alphabet/preview-3.jpg"
       ],
       "badge": null
     }

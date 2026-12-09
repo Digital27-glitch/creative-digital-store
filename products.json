@@ -111,7 +111,7 @@
       "meta": "T-shirt mockups: flat lay, folded and hanger shots of a plain unbranded tee, with transparent placement overlays for Canva & Photoshop.",
       "alt": "Mockups — flat-lay t-shirt mockups",
       "image": "assets/categories/mockups.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "social-media",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 10
+      "product_count": 11
     },
     {
       "slug": "cards-stationery",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 20
+      "product_count": 21
     }
   ],
   "products": [
@@ -5897,6 +5897,137 @@
         "assets/previews/fall-svg-bundle/preview-1.jpg",
         "assets/previews/fall-svg-bundle/preview-2.jpg",
         "assets/previews/fall-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "thanksgiving-party-kit",
+      "name": "Thanksgiving Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/thanksgiving-party-kit-cover.png",
+      "file": "ZIP with 20-page US Letter PDF + 66 PNGs (300 DPI) + README",
+      "payhip_key": "E6YK0",
+      "buy_type": "embed",
+      "description": "Decorate your whole Thanksgiving table with one 20-page printable kit. It includes two fill-in invitations (turkey and cornucopia designs), a 24-flag 'Happy Thanksgiving' banner with pumpkins, a turkey, leaves, acorns, pie, wheat and corn, 24 cupcake toppers in eight designs, four half-fold thank-you cards, twelve photo booth props including a turkey wand, a pilgrim hat and a cornucopia, six table signs for the dinner table, dessert table and photo booth, 24 gift tags and two party posters. Every piece is flat, original vector-style art in burnt orange, harvest gold, burgundy and olive — no year or date is printed anywhere, so the kit works for every Thanksgiving. The invitations and thank-you cards have blank lines to fill in by hand. Print at home on US Letter paper, cut along the dashed lines, and add your own string, ribbon, toothpicks and sticks. Please note: the artwork is flat programmatic vector-style art, not hand-drawn or photographic, and the wording is printed as part of each design — it cannot be edited. The gift tags are 8 PNGs (4 designs in 2 colourways); the third colourway is available only in the PDF. The kit was not tested by physical printing.",
+      "short": "Thanksgiving party kit: 2 invitations, 24 banner flags, 24 cupcake toppers, 4 thank-you cards, 12 photo booth props, 6 table signs, 24 gift tags, 2 posters.",
+      "seo_title": "Thanksgiving Party Printable Kit – 20-Page Set",
+      "meta": "Thanksgiving party kit: 2 invitations, 24 banner flags, 24 cupcake toppers, 4 thank-you cards, 12 photo booth props, 6 table signs, 24 gift tags, 2 posters.",
+      "keywords": [
+        "thanksgiving printable kit",
+        "thanksgiving party printables",
+        "happy thanksgiving banner",
+        "thanksgiving cupcake toppers",
+        "thanksgiving photo booth props",
+        "thanksgiving table signs",
+        "thanksgiving gift tags",
+        "thanksgiving invitations printable",
+        "thanksgiving thank you cards",
+        "give thanks printable",
+        "thanksgiving decorations printable",
+        "fall party printables"
+      ],
+      "included": [
+        "20-page US Letter PDF",
+        "66 PNGs (300 DPI: 2 invitations, 24 banner flags, 8 cupcake topper designs, 4 thank-you cards, 12 photo booth props, 6 table signs, 8 gift tag designs, 2 posters)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/thanksgiving-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/thanksgiving-party-kit/preview-1.jpg",
+        "assets/previews/thanksgiving-party-kit/preview-2.jpg",
+        "assets/previews/thanksgiving-party-kit/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "mug-mockups",
+      "name": "Mug Mockup Pack — 20 Studio Mockups",
+      "category": "mockups",
+      "category_label": "Mockups",
+      "price": 7,
+      "image": "assets/mug-mockups-cover.png",
+      "file": "ZIP with 20 JPG mockups (2200×2200, 300 DPI) + 20 PNG overlays + 2-page how-to PDF + README",
+      "payhip_key": "dKUQv",
+      "buy_type": "embed",
+      "description": "Show your mug designs on a clean, generic ceramic mug with 20 studio mockups drawn as flat vector-style illustrations — not pictures of a real mug. The pack covers 8 scenes: a plain studio backdrop, a wooden desk, a kitchen shelf, autumn leaves, coffee beans, a marble surface, a sage green backdrop and a navy evening scene. Mugs come in white, black, terracotta, sage, navy, mustard, blush and cream, with the handle on the left or the right and some at a slight three-quarter angle. Every mockup is 2200 by 2200 pixels at 300 DPI and comes with a matching transparent PNG overlay that marks the front printable area with a dashed outline and corner marks, so you can place your design exactly where it belongs in Canva or Photoshop. A 2-page guide walks you through both. Perfect for Etsy and shop listings, social media and gift mockups — just drop in your design, hide the overlay and export. Please note: these are illustrations drawn programmatically in code — not photographs of a real mug and not AI-generated. There are 8 distinct base scenes; the 20 files are colour, handle-side, angle and grade variations, not 20 separate shoots. No live print or sublimation test was performed, and colours vary by screen.",
+      "short": "20 mug mockups of a generic ceramic mug in 8 scenes — studio, desk, kitchen shelf, autumn leaves, coffee beans, marble, sage and navy — with placement overlays.",
+      "seo_title": "Mug Mockup Pack – 20 Studio Mockups for Your Designs",
+      "meta": "20 mug mockups of a generic ceramic mug in 8 scenes — studio, desk, kitchen shelf, autumn leaves, coffee beans, marble, sage and navy — with placement overlays.",
+      "keywords": [
+        "mug mockup pack",
+        "ceramic mug mockup",
+        "coffee mug mockup",
+        "mug mockups for etsy",
+        "mug design mockup",
+        "mug mockup with overlay",
+        "printable mug mockup",
+        "mug listing mockup",
+        "blank mug mockup",
+        "mug mockup bundle",
+        "mug mockup jpg",
+        "mug mockup for canva"
+      ],
+      "included": [
+        "20 JPG mockups (2200×2200, 300 DPI)",
+        "20 transparent PNG placement overlays (2200×2200, matched by name)",
+        "2-page how-to PDF (Canva + Photoshop)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/mug-mockups-cover.png"
+      ],
+      "previews": [
+        "assets/previews/mug-mockups/preview-1.jpg",
+        "assets/previews/mug-mockups/preview-2.jpg",
+        "assets/previews/mug-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "autumn-kids-activity-pack",
+      "name": "Autumn Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/autumn-kids-activity-pack-cover.png",
+      "file": "ZIP with 40-page A4 PDF + 40-page US Letter PDF + 4 colouring JPGs (300 DPI) + README",
+      "payhip_key": "Endqu",
+      "buy_type": "embed",
+      "description": "Keep children busy all autumn with this 40-page printable activity pack for ages 4 to 8. It opens with four mazes — easy, medium, tricky and super tricky — where a fox finds a pumpkin, an owl finds an acorn, a hedgehog finds a mushroom and a squirrel finds an apple. Four word searches cover autumn words, autumn animals, autumn fun and autumn treats, and four colouring pages feature a fox, an owl, a pumpkin and a squirrel. There are connect-the-dots, spot the difference with five differences in every picture, tracing, counting, matching games, two I Spy scenes, two autumn bingo cards, a 12-item autumn scavenger hunt to do outside, leaf matching, a word scramble, colour by number, odd one out and finish the pattern. An answer key for parents and an Autumn Star certificate complete the pack. No year is printed anywhere, so it works every autumn. Print the whole pack or just the pages your child wants today, at home on A4 or US Letter paper. Please note: the artwork is simple programmatic line art drawn with PIL, not hand-drawn illustration, and the pack was not play-tested by a real child. Word searches run across, down and diagonally only — no backwards words.",
+      "short": "40-page autumn activity pack for ages 4–8: 4 mazes, 4 word searches, colouring, connect-the-dots, spot the difference, I Spy, bingo and a scavenger hunt.",
+      "seo_title": "Autumn Kids Activity Pack – 40 Printable Pages",
+      "meta": "40-page autumn activity pack for ages 4–8: 4 mazes, 4 word searches, colouring, connect-the-dots, spot the difference, I Spy, bingo and a scavenger hunt.",
+      "keywords": [
+        "autumn kids activity pack",
+        "fall activity pack for kids",
+        "autumn printable activities",
+        "fall colouring pages for kids",
+        "kids maze book printable",
+        "autumn word search for kids",
+        "fall activity book ages 4-8",
+        "printable autumn games for kids",
+        "autumn bingo for kids",
+        "fall scavenger hunt printable",
+        "kids activity pack pdf",
+        "autumn colouring pages"
+      ],
+      "included": [
+        "40-page A4 PDF",
+        "40-page US Letter PDF",
+        "4 colouring JPGs (2480×3508, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/autumn-kids-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/autumn-kids-activity-pack/preview-1.jpg",
+        "assets/previews/autumn-kids-activity-pack/preview-2.jpg",
+        "assets/previews/autumn-kids-activity-pack/preview-3.jpg"
       ],
       "badge": null
     }

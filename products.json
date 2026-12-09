@@ -111,7 +111,7 @@
       "meta": "T-shirt mockups: flat lay, folded and hanger shots of a plain unbranded tee, with transparent placement overlays for Canva & Photoshop.",
       "alt": "Mockups — flat-lay t-shirt mockups",
       "image": "assets/categories/mockups.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "social-media",
@@ -151,7 +151,7 @@
       "meta": "Original mini-courses: written PDF lessons + printable worksheets — no video. Learn planning, spreadsheets and selling digital products.",
       "alt": "Courses — original PDF mini-courses",
       "image": "assets/categories/courses.jpg",
-      "product_count": 9
+      "product_count": 10
     },
     {
       "slug": "kids",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 14
+      "product_count": 15
     },
     {
       "slug": "cards-stationery",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 30
+      "product_count": 31
     }
   ],
   "products": [
@@ -8613,6 +8613,180 @@
         "assets/previews/mothers-day-stickers/preview-1.jpg",
         "assets/previews/mothers-day-stickers/preview-2.jpg",
         "assets/previews/mothers-day-stickers/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "fathers-day-activity-pack",
+      "name": "Father's Day Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/fathers-day-activity-pack-cover.png",
+      "file": "ZIP with A4 PDF (40 pages) + US Letter PDF (40 pages) + 4 colouring JPGs (2480 x 3508 px, 300 DPI) + README",
+      "payhip_key": "Rf2qb",
+      "buy_type": "embed",
+      "description": "Make Father's Day fun with a 40-page printable activity pack made for children aged 4 to 8. Four mazes lead a friendly bear to a trophy and a barbecue grill and a fox to a fish and a toolbox, from easy to super tricky, and four word searches cover Dad words, tool words, fun with Dad, and animals. There are four colouring pages — a bear with \"BEST DAD!\", a trophy, a fishing rod with a fish, and Dad's car — plus connect-the-dots, four spot-the-difference pictures with five differences each, tracing for DAD and BEST DAD, counting, matching games, two I Spy pictures, two bingo cards, a 12-item scavenger hunt to do at home, tool matching, a word scramble, colour by number, odd one out, and finish the pattern. An answer key for parents and a Father's Day Star certificate finish the pack. No year is printed anywhere, so it works every Father's Day, and there are no pictures of people. All artwork is simple line art drawn for this pack. Print at home on A4 or US Letter paper. Please note: the artwork is simple programmatic line art, not hand-drawn. The pack has not been play-tested by a real child.",
+      "short": "40-page Father's Day activity pack for ages 4-8: mazes, word searches, colouring, spot the difference, bingo and games. Print at home on A4 or US Letter.",
+      "seo_title": "Father's Day Kids Activity Pack – 40 Printable Pages",
+      "meta": "40-page Father's Day activity pack for ages 4-8: mazes, word searches, colouring, spot the difference, bingo and games. Print at home on A4 or US Letter.",
+      "keywords": [
+        "fathers day activity pack",
+        "fathers day activity pack for kids",
+        "fathers day printable activities",
+        "fathers day coloring pages for kids",
+        "fathers day maze printable",
+        "fathers day word search",
+        "fathers day bingo printable",
+        "fathers day kids activity book",
+        "printable fathers day activities ages 4-8",
+        "fathers day scavenger hunt",
+        "fathers day connect the dots",
+        "fathers day activity pack pdf"
+      ],
+      "included": [
+        "A4 PDF (40 pages)",
+        "US Letter PDF (40 pages)",
+        "4 colouring JPGs (2480 x 3508 px, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/fathers-day-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/fathers-day-activity-pack/preview-1.jpg",
+        "assets/previews/fathers-day-activity-pack/preview-2.jpg",
+        "assets/previews/fathers-day-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "tiktok-marketing-beginners",
+      "name": "TikTok Marketing for Beginners — 12-Lesson PDF Course",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/tiktok-marketing-beginners-cover.png",
+      "file": "ZIP with 17-page main PDF (12 lessons + glossary + pre-launch checklist) + 4-page worksheets PDF (6 worksheets) + README",
+      "payhip_key": "FQoAM",
+      "buy_type": "embed",
+      "description": "Learn TikTok marketing from scratch with a plain, practical TEXT/PDF course — written lessons you read at your own pace, with NO video lessons at all. Twelve lessons take you from a brand-new profile to a steady routine that brings visitors to your shop. You will set up a clear business or creator profile, understand how the For You feed chooses what to show, find your niche and audience, choose content pillars and plan your week, film clear videos with your phone in good light, write hooks that win the first 3 seconds, use trends and sounds without copying, write captions and hashtags, choose sensible posting times, go live, understand TikTok Shop and affiliate basics in general terms, and read your analytics. The final lesson covers the most common beginner mistakes and a simple 4-week action plan. Every lesson ends with a short practice task, and six printable worksheets help you plan your profile, niche, pillars, videos and hashtags. No marketing experience is needed, and the course makes no promises about income, sales or results. This is an independent teaching guide, not affiliated with or endorsed by TikTok, and it includes no screenshots of the TikTok interface. Please note: this is a TEXT/PDF course — there are no video lessons and no screenshots of the TikTok interface. The worked analytics example uses labelled made-up numbers; check TikTok for current figures. The course makes no promises about income, sales or results, and is not affiliated with or endorsed by TikTok.",
+      "short": "Learn TikTok marketing from scratch: 12 lessons on the For You feed, hooks, trends, filming, captions, going live and analytics. Text/PDF course, no video.",
+      "seo_title": "TikTok Marketing for Beginners: 12-Lesson PDF Course",
+      "meta": "Learn TikTok marketing from scratch: 12 lessons on the For You feed, hooks, trends, filming, captions, going live and analytics. Text/PDF course, no video.",
+      "keywords": [
+        "tiktok marketing for beginners",
+        "tiktok marketing course pdf",
+        "learn tiktok marketing",
+        "tiktok for small business",
+        "tiktok for you feed",
+        "tiktok hooks",
+        "tiktok trends and sounds",
+        "tiktok captions and hashtags",
+        "tiktok shop affiliate basics",
+        "tiktok analytics for beginners",
+        "tiktok content pillars",
+        "tiktok marketing pdf course"
+      ],
+      "included": [
+        "17-page main PDF (12 lessons + glossary + pre-launch checklist)",
+        "4-page worksheets PDF (6 worksheets)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/tiktok-marketing-beginners-cover.png"
+      ],
+      "previews": [
+        "assets/previews/tiktok-marketing-beginners/preview-1.jpg",
+        "assets/previews/tiktok-marketing-beginners/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "laptop-mockups",
+      "name": "Laptop Mockup Pack — 20 Studio Mockups",
+      "category": "mockups",
+      "category_label": "Mockups",
+      "price": 7,
+      "image": "assets/laptop-mockups-cover.png",
+      "file": "ZIP with 20 JPGs (2200 x 2200 px, 300 DPI) + 20 transparent PNG placement overlays (2200 x 2200 px) + 2-page how-to PDF + README",
+      "payhip_key": "F3gWj",
+      "buy_type": "embed",
+      "description": "Show your website, app or course on a laptop that looks right at home in a real room. This pack gives you 20 studio mockups of a generic, unbranded laptop, each a flat vector-style illustration drawn in code — not a photo of a real laptop and not made with AI. Every mockup comes with a matching transparent placement overlay that marks the screen with a dashed outline and corner marks, so you can drop your own design in with Canva or Photoshop. The 20 files are built from 8 scenes: a plain studio wall, a wooden desk, a coffee table, a sofa, a window with daylight, a bookshelf, a flat lay with a notebook and coffee, and a flat lay on a bed. Laptops come in black, white, navy, sage, blush and graphite, shown straight on, at a slight three-quarter angle, as a close-up, and lying flat. The screen art inside is plain abstract art with no app screens or brand names, ready for your own design. Each JPG is 2200 by 2200 pixels at 300 DPI, and the two-page guide walks you through placing your design and checking it on a real laptop screen. Please note: the mockups are flat vector-style illustrations drawn in code — not photos of a real laptop and not made with AI. The 20 files are built from 8 base scenes, not 20 separate shoots. The three-quarter angle is a slight shear, not true perspective. No live device test was done; the guide tells buyers to check designs on a real laptop screen.",
+      "short": "20 laptop mockup illustrations with placement overlays: studio, desk, coffee table, sofa, window, bookshelf and flat-lay scenes in six laptop colours.",
+      "seo_title": "Laptop Mockup Pack: 20 Studio Mockups",
+      "meta": "20 laptop mockup illustrations with placement overlays: studio, desk, coffee table, sofa, window, bookshelf and flat-lay scenes in six laptop colours.",
+      "keywords": [
+        "laptop mockup",
+        "laptop mockup pack",
+        "computer mockup",
+        "laptop screen mockup",
+        "laptop mockup for website",
+        "laptop mockup for course",
+        "mockup with overlay",
+        "laptop mockup png",
+        "laptop mockup jpg",
+        "website mockup",
+        "app mockup",
+        "laptop mockup template"
+      ],
+      "included": [
+        "20 JPGs (2200 x 2200 px, 300 DPI)",
+        "20 transparent PNG placement overlays (2200 x 2200 px)",
+        "2-page how-to PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/laptop-mockups-cover.png"
+      ],
+      "previews": [
+        "assets/previews/laptop-mockups/preview-1.jpg",
+        "assets/previews/laptop-mockups/preview-2.jpg",
+        "assets/previews/laptop-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "autumn-cards-gift-tags",
+      "name": "Autumn Cards & Gift Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/autumn-cards-gift-tags-cover.png",
+      "file": "ZIP with Autumn-Cards.pdf (12 pages, US Letter) + Autumn-Gift-Tags.pdf (3 pages, US Letter, 12 tags) + 24 PNGs (300 DPI) + README",
+      "payhip_key": "xemqO",
+      "buy_type": "embed",
+      "description": "Send a little autumn warmth with 12 printable half-fold greeting cards and 12 matching gift tags in one cosy set. Each card prints on one US Letter sheet and folds to 8.5 by 5.5 inches, larger than a standard A2 folded card, with the greeting on the front and a blank inside carrying only a small matching motif, ready for your own handwritten message. The 12 gift tags are 2.5 by 3.5 inches, each with a marked punch hole and To and From lines. The designs cover falling leaves, a pumpkin, acorns, a sunflower, apples, a wheat sheaf, mushrooms, a hedgehog, a fox, an owl, pinecones and an autumn wreath, in warm burnt orange, gold, russet, olive and cream. Wordings are Happy Autumn, Thankful For You, With Gratitude, Thinking of You, Warm Autumn Wishes and Thank You only, printed as part of the artwork, so they cannot be edited. No year is printed anywhere, so the set works every autumn. You also get all 24 designs as separate 300 DPI PNGs for printing single designs. Print at home on cardstock, cut the tags along the dashed lines, and enjoy. Please note: the wordings are printed as part of the raster artwork and cannot be edited. Card insides are blank apart from a small motif. The artwork is programmatic PIL art, not hand-drawn or photographic. No live print test was done; the README tells buyers to print one test sheet first.",
+      "short": "12 printable autumn half-fold cards and 12 gift tags with falling leaves, pumpkins, fox, owl, hedgehog, sunflower, apples, wheat, pinecones and mushrooms.",
+      "seo_title": "Autumn Cards & Gift Tags: 24 Printable Designs",
+      "meta": "12 printable autumn half-fold cards and 12 gift tags with falling leaves, pumpkins, fox, owl, hedgehog, sunflower, apples, wheat, pinecones and mushrooms.",
+      "keywords": [
+        "autumn cards printable",
+        "fall greeting cards printable",
+        "autumn gift tags",
+        "happy autumn card",
+        "fall gift tags printable",
+        "printable fall cards",
+        "autumn thank you cards",
+        "fall stationery printable",
+        "autumn cards and tags",
+        "warm autumn wishes card",
+        "thinking of you card printable",
+        "autumn fox card"
+      ],
+      "included": [
+        "Autumn-Cards.pdf (12 pages, US Letter)",
+        "Autumn-Gift-Tags.pdf (3 pages, US Letter, 12 tags)",
+        "24 PNGs (12 card fronts 2550 x 1650 px, 12 tags 750 x 1050 px, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/autumn-cards-gift-tags-cover.png"
+      ],
+      "previews": [
+        "assets/previews/autumn-cards-gift-tags/preview-1.jpg",
+        "assets/previews/autumn-cards-gift-tags/preview-2.jpg",
+        "assets/previews/autumn-cards-gift-tags/preview-3.jpg"
       ],
       "badge": null
     }

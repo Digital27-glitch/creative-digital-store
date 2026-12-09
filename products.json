@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 12
+      "product_count": 13
     },
     {
       "slug": "planners",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 15
+      "product_count": 16
     },
     {
       "slug": "spreadsheets",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 24
+      "product_count": 25
     }
   ],
   "products": [
@@ -7062,6 +7062,137 @@
         "assets/previews/poster-mockups/preview-1.jpg",
         "assets/previews/poster-mockups/preview-2.jpg",
         "assets/previews/poster-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "ramadan-wall-art",
+      "name": "Ramadan Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/ramadan-wall-art-cover.png",
+      "file": "ZIP with 40 JPGs (8 designs × 5 sizes, 300 DPI) + 8 PDFs (US Letter) + README",
+      "payhip_key": "IAs6a",
+      "buy_type": "embed",
+      "description": "Decorate for Ramadan with 8 festive wall art posters in rich emerald, navy, plum, teal, gold and cream. The set includes glowing lanterns with a crescent moon, a gold crescent moon and stars over a mosque dome with minarets, a layered eight-point star geometric medallion, a Moroccan arch window with a hanging lantern, a mosque silhouette under a starry night sky, lanterns with a bowl of dates and flowers, a crescent moon with stars and arabesque vines, and a colourful zellige tile pattern panel. Each poster says only a short English greeting — Ramadan Mubarak, Ramadan Kareem or Blessed Ramadan — with no images of people, no religious text or verses, and no Arabic calligraphy, and no year is printed anywhere, so the set works every Ramadan. Every poster comes in five sizes at 300 DPI, so it fits the frames you already own, and eight ready-to-print US Letter PDFs are included. The artwork is original flat vector-style art drawn in code. Print at home on cardstock or matte photo paper and hang them in the living room, the dining room or the prayer corner. Personal use. Please note: the artwork is flat code-drawn vector-style art, not hand-drawn or photographic. Native 300 DPI print sizes only (8×10 / 8×10.7 / 8×12 / 8.3×11.7 / 8.5×11 in); larger frames are ratio guidance only. No live print test was done.",
+      "short": "8 Ramadan wall art posters in emerald, navy, plum, teal and gold: lanterns, crescent moons, mosque silhouettes, stars and zellige tiles, each in 5 sizes.",
+      "seo_title": "Ramadan Wall Art – 8 Festive Posters",
+      "meta": "8 Ramadan wall art posters in emerald, navy, plum, teal and gold: lanterns, crescent moons, mosque silhouettes, stars and zellige tiles, each in 5 sizes.",
+      "keywords": [
+        "ramadan wall art",
+        "ramadan wall art printable",
+        "ramadan posters printable",
+        "islamic wall art printable",
+        "ramadan decor printable",
+        "ramadan kareem poster",
+        "ramadan mubarak poster",
+        "mosque wall art printable",
+        "ramadan lantern poster",
+        "islamic geometric wall art",
+        "eid wall art printable",
+        "zellige wall art"
+      ],
+      "included": [
+        "40 JPGs (8 designs × 5 sizes, 300 DPI)",
+        "8 PDFs (US Letter, 1 page each)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/ramadan-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/ramadan-wall-art/preview-1.jpg",
+        "assets/previews/ramadan-wall-art/preview-2.jpg",
+        "assets/previews/ramadan-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "eid-al-adha-cards",
+      "name": "Eid al-Adha Cards & Gift Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/eid-al-adha-cards-cover.png",
+      "file": "ZIP with 2 PDFs (12-page cards + 3-page tags) + 24 PNGs + README",
+      "payhip_key": "wq41p",
+      "buy_type": "embed",
+      "description": "Celebrate Eid al-Adha with 24 printable cards and gift tags. The 12 half-fold cards fold to 8.5 by 5.5 inches and feature a festive lamb and two lanterns, a gold crescent and stars on deep teal, a mosque dome with minarets, four lanterns with a dates sprig, an eight-point star medallion on plum, a Moroccan arch, lantern and lamb, dates, flowers and a lantern, a festive lamb with flowers, a night mosque silhouette, a lamb under a crescent moon, eight-point stars, and a crescent moon with flowers. The 12 gift tags repeat those motifs, each with a marked punch hole and To and From lines to fill in by hand. Every card is blank inside except for a small matching motif, so you can write your own message. The wording is only \"Eid Mubarak\", \"Happy Eid al-Adha\", \"Blessed Eid\", \"Joyful Eid\", \"For You\", \"With Love\" and short English greetings, with no images of people, no religious text and no Arabic calligraphy, and no year is printed anywhere, so the set works every Eid. Print at home on US Letter paper or cardstock and cut along the dashed guides. Personal use. Please note: the wording is printed into the card and tag art and cannot be edited; fill-in lines are for handwriting. The artwork is flat programmatic vector-style art, not hand-drawn or photographic. No live print test was done — print one test sheet first.",
+      "short": "24 Eid al-Adha printable cards and gift tags: 12 half-fold cards with lambs, lanterns, crescent moons, mosques and eight-point stars, plus 12 gift tags.",
+      "seo_title": "Eid al-Adha Cards & Gift Tags – 24 Designs",
+      "meta": "24 Eid al-Adha printable cards and gift tags: 12 half-fold cards with lambs, lanterns, crescent moons, mosques and eight-point stars, plus 12 gift tags.",
+      "keywords": [
+        "eid al-adha cards printable",
+        "eid mubarak cards printable",
+        "eid al-adha gift tags printable",
+        "happy eid al-adha cards",
+        "eid al-adha greeting cards",
+        "eid gift tags printable",
+        "eid al-adha printables",
+        "printable eid cards",
+        "eid mubarak gift tags",
+        "islamic greeting cards printable",
+        "eid cards and gift tags",
+        "eid al-adha party gift tags"
+      ],
+      "included": [
+        "12-page cards PDF (12 half-fold cards, blank inside except a small motif)",
+        "3-page gift tags PDF (12 tags, 4 per page)",
+        "24 PNGs (12 card fronts 2550×1650 + 12 tags 750×1050, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/eid-al-adha-cards-cover.png"
+      ],
+      "previews": [
+        "assets/previews/eid-al-adha-cards/preview-1.jpg",
+        "assets/previews/eid-al-adha-cards/preview-2.jpg",
+        "assets/previews/eid-al-adha-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "thanksgiving-coloring-pages",
+      "name": "Thanksgiving Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/thanksgiving-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480×3508, 300 DPI) + A4 PDF + US Letter PDF + README",
+      "payhip_key": "f42PH",
+      "buy_type": "embed",
+      "description": "Celebrate Thanksgiving with 25 colouring pages made for young children. The pack covers the favourites every kid asks for: a turkey with a fanned tail, a turkey feather, a slice of pumpkin pie, a whole pumpkin pie, a cornucopia spilling apples and grapes, a pilgrim hat, a cranberry sprig, an autumn wreath, a turkey drumstick, a gravy boat, a harvest basket, a pinecone, a candle, a dinner plate with fork and knife, a gourd, a pumpkin, a maple leaf, a scarecrow, an acorn and an apple pie with a lattice top. Two lettering pages say Give Thanks and Happy Thanksgiving in big outline letters to colour in. There are scenes too: a pumpkin patch, an autumn tree with falling leaves, and a grand finale feast table with a turkey platter, pies, a cornucopia and a candle. Every page is a simple, chunky black outline on white with no grey shading, so it prints cleanly on any home printer. Print single pages as 300 DPI JPGs or use the ready-made A4 or US Letter PDFs. No year is printed anywhere, so the pack works any year. Personal use. Please note: the artwork is simple programmatic line art, not hand-drawn. The scarecrow is a straw decoration, not a person. The US Letter PDF is the A4 artwork resized, so its side margins are wider. No live print test was done.",
+      "short": "25 Thanksgiving coloring pages for kids: a turkey with a fanned tail, pumpkin pie, cornucopia, pilgrim hat, cranberry sprig, autumn wreath and a feast table.",
+      "seo_title": "Thanksgiving Coloring Pages – 25 Printable Pages",
+      "meta": "25 Thanksgiving coloring pages for kids: a turkey with a fanned tail, pumpkin pie, cornucopia, pilgrim hat, cranberry sprig, autumn wreath and a feast table.",
+      "keywords": [
+        "thanksgiving coloring pages",
+        "thanksgiving coloring pages for kids",
+        "turkey coloring page",
+        "pumpkin pie coloring page",
+        "cornucopia coloring page",
+        "printable thanksgiving coloring pages",
+        "thanksgiving colouring pages",
+        "fall coloring pages for kids",
+        "give thanks coloring page",
+        "happy thanksgiving coloring page",
+        "autumn coloring pages printable",
+        "kids thanksgiving activity"
+      ],
+      "included": [
+        "25 JPGs (2480×3508 px, 300 DPI)",
+        "A4 PDF (25 pages)",
+        "US Letter PDF (25 pages)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/thanksgiving-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/thanksgiving-coloring-pages/preview-1.jpg",
+        "assets/previews/thanksgiving-coloring-pages/preview-2.jpg",
+        "assets/previews/thanksgiving-coloring-pages/preview-3.jpg"
       ],
       "badge": null
     }

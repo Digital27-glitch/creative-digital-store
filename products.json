@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 13
+      "product_count": 14
     },
     {
       "slug": "colorful-prints",
@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 10
+      "product_count": 11
     },
     {
       "slug": "planners",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 12
+      "product_count": 13
     },
     {
       "slug": "spreadsheets",
@@ -5766,6 +5766,137 @@
         "assets/previews/canva-for-beginners/preview-1.jpg",
         "assets/previews/canva-for-beginners/preview-2.jpg",
         "assets/previews/canva-for-beginners/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-coloring-pages",
+      "name": "Summer Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/summer-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480×3508, 300 DPI) + 25-page A4 PDF + 25-page US Letter PDF + README",
+      "payhip_key": "X6stU",
+      "buy_type": "embed",
+      "description": "Bring on summer with 25 printable colouring pages made for kids and families. The set is full of sunny beach days: a smiling sun wearing sunglasses, a beach umbrella with a beach ball, an ice cream cone with two scoops and a cherry, a watermelon slice, a lemonade glass with a straw, a palm tree, a big starfish, a seashell, a crab, a surfboard, flip-flops, a sailboat on the waves, a pineapple, a sunflower, a picnic basket, a camping tent, a bonfire, a sandcastle with a bucket and spade, a dolphin jumping over the waves, a sea turtle, sunglasses with a beach bag, and a popsicle. Two pages have big outline words to colour in: \"Hello Summer\" and \"Summer Fun\". The grand finale brings it all together in one beach scene with a sun, umbrella, beach ball, bucket, starfish and seashell. Every page is a black outline on white, ready to print, and no date or year is printed on any page, so the set works every summer. Print the whole set from the A4 or US Letter PDF, or print single JPG pages. Please note: the artwork is simple programmatic line art drawn with PIL, not hand-drawn illustration. Some pages are intentionally sparse, and the dolphin is stylised — it can read as a fish at a glance. The US Letter PDF is the A4 artwork resized, so margins differ slightly. The pages have not been tested by physical printing.",
+      "short": "25 summer colouring pages: sun, umbrella, ice cream, watermelon, lemonade, palm tree, starfish, crab, surfboard, sailboat and two colour-in greeting pages.",
+      "seo_title": "Summer Coloring Pages – 25 Printable Pages",
+      "meta": "25 summer colouring pages: sun, umbrella, ice cream, watermelon, lemonade, palm tree, starfish, crab, surfboard, sailboat and two colour-in greeting pages.",
+      "keywords": [
+        "summer coloring pages",
+        "summer coloring pages for kids",
+        "beach coloring pages",
+        "summer printable coloring pages",
+        "ice cream coloring page",
+        "beach ball coloring page",
+        "sun coloring page",
+        "dolphin coloring page",
+        "summer activities for kids",
+        "printable summer coloring book",
+        "watermelon coloring page",
+        "sandcastle coloring page"
+      ],
+      "included": [
+        "25 JPGs (2480×3508 px, 300 DPI)",
+        "25-page A4 PDF",
+        "25-page US Letter PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/summer-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-coloring-pages/preview-1.jpg",
+        "assets/previews/summer-coloring-pages/preview-2.jpg",
+        "assets/previews/summer-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "autumn-wall-art",
+      "name": "Autumn Printable Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/autumn-wall-art-cover.png",
+      "file": "ZIP with 40 JPGs (300 DPI, 8 designs x 5 ratios) + 8 one-page US Letter PDFs + README",
+      "payhip_key": "owDgs",
+      "buy_type": "embed",
+      "description": "Warm up your home for autumn with 8 cosy printable wall art posters. The set includes maple leaves saying Hello Autumn, a pumpkin saying Pumpkin Season, acorns and oak leaves saying Gather Together, a fox saying Hello Fall, wheat and apples saying Thankful & Blessed, mushrooms saying Cozy Autumn Days, an apple orchard saying Apple Picking Time, and a woodland deer saying Autumn Forest Walk. Every poster comes in 5 sizes as high-resolution 300 DPI JPGs, in 4x5, 3x4, 2x3, 5x7 and US Letter ratios, so they fit the frames you already own, plus a ready-to-print one-page US Letter PDF for each design. The artwork is original flat vector-style art drawn in code, in warm autumn colours: burnt orange, rust, mustard, deep red, olive and warm brown. No year is printed on any poster, so the set works every autumn. Print at home on matte photo paper or heavy cardstock for the warmest colours, and hang them in a living room, bedroom, classroom or nursery, or gift them framed or as a set. Personal use. Please note: the artwork is flat vector-style art drawn in code, not hand-drawn or photographic. The posters have not been tested by physical printing. Larger frames are ratio guidance only — the native 300 DPI print sizes are 8×10, 8×10.7, 8×12, 8.3×11.7 and 8.5×11 inches.",
+      "short": "8 printable autumn wall art posters: maple leaves, pumpkin, acorns, fox, wheat and apples, mushrooms, orchard and deer. 300 DPI JPGs in 5 sizes + Letter PDFs.",
+      "seo_title": "Autumn Printable Wall Art – 8 Warm Posters",
+      "meta": "8 printable autumn wall art posters: maple leaves, pumpkin, acorns, fox, wheat and apples, mushrooms, orchard and deer. 300 DPI JPGs in 5 sizes + Letter PDFs.",
+      "keywords": [
+        "autumn printable wall art",
+        "fall printable wall art",
+        "printable autumn posters",
+        "fall posters print at home",
+        "hello autumn wall art",
+        "pumpkin season poster",
+        "hello fall fox poster",
+        "thankful and blessed poster",
+        "cozy autumn days poster",
+        "apple picking time poster",
+        "autumn forest walk poster",
+        "maple leaf fall wall art"
+      ],
+      "included": [
+        "40 JPGs (300 DPI, 8 designs x 5 ratios)",
+        "8 one-page US Letter PDFs",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/autumn-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/autumn-wall-art/preview-1.jpg",
+        "assets/previews/autumn-wall-art/preview-2.jpg",
+        "assets/previews/autumn-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "fall-svg-bundle",
+      "name": "Fall SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/fall-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVG + 20 PNG (3000×3000) + 2-page contact-sheet PDF + README",
+      "payhip_key": "tfV1b",
+      "buy_type": "embed",
+      "description": "Fill your fall crafts with 20 single-colour black SVG cut files, each with a matching transparent PNG at 3000 by 3000 pixels. The set covers the whole season: a maple leaf and an oak leaf with vein details, an acorn, a pumpkin with rib lines, a mushroom, a fox with a white-tipped bushy tail, a hedgehog, an owl, a squirrel, an apple, a wheat sheaf, a corn cob, a sunflower, a lantern with a flame, a rake, an umbrella, a rain boot, a scarf and a coffee cup with a heart, plus 'Hello Fall' lettering drawn as true vector outlines. Every design is one solid black layer, so it recolours in one click in Cricut Design Space or Silhouette Studio and cuts cleanly on vinyl, heat-transfer vinyl, cardstock and sticker paper. The PNGs work for print-and-cut, sublimation mock-ups, cards and fall party printables. No year is printed on any design, so the bundle works every fall. Perfect for T-shirts, mugs, tote bags, Thanksgiving decorations, greeting cards and scrapbooks. Please note: no live Cricut or Silhouette cut test has been performed. SVG + PNG only — no EPS or DXF files are included. The artwork is programmatic flat vector-style silhouettes, not hand-drawn. Some designs are separate pieces: the acorn cap and body are split by a white gap, and the fox tail, hedgehog spines, wheat kernels, squirrel tail, corn husk leaves and lantern flame are separate pieces.",
+      "short": "20 fall SVG cut files for Cricut and Silhouette: maple leaf, oak leaf, acorn, pumpkin, mushroom, fox, hedgehog, owl, squirrel, sunflower, apple and lantern.",
+      "seo_title": "Fall SVG Bundle – 20 Cut Files for Cricut",
+      "meta": "20 fall SVG cut files for Cricut and Silhouette: maple leaf, oak leaf, acorn, pumpkin, mushroom, fox, hedgehog, owl, squirrel, sunflower, apple and lantern.",
+      "keywords": [
+        "fall svg bundle",
+        "fall cut files for cricut",
+        "autumn svg bundle",
+        "pumpkin svg",
+        "maple leaf svg",
+        "fox svg",
+        "hedgehog svg",
+        "owl svg",
+        "squirrel svg",
+        "hello fall svg",
+        "fall svg files for silhouette",
+        "acorn svg"
+      ],
+      "included": [
+        "20 SVG cut files (600×600 viewBox, single-colour black)",
+        "20 transparent PNGs (3000×3000)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/fall-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/fall-svg-bundle/preview-1.jpg",
+        "assets/previews/fall-svg-bundle/preview-2.jpg",
+        "assets/previews/fall-svg-bundle/preview-3.jpg"
       ],
       "badge": null
     }

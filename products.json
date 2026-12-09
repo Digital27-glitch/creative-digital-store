@@ -61,7 +61,7 @@
       "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
       "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
-      "product_count": 9
+      "product_count": 10
     },
     {
       "slug": "stickers",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 19
+      "product_count": 20
     },
     {
       "slug": "spreadsheets",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 15
+      "product_count": 16
     },
     {
       "slug": "cards-stationery",
@@ -8787,6 +8787,136 @@
         "assets/previews/autumn-cards-gift-tags/preview-1.jpg",
         "assets/previews/autumn-cards-gift-tags/preview-2.jpg",
         "assets/previews/autumn-cards-gift-tags/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "back-to-school-activity-pack",
+      "name": "Back to School Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/back-to-school-activity-pack-cover.png",
+      "file": "ZIP with A4 PDF (40 pages) + US Letter PDF (40 pages) + 4 colouring JPGs (2480 x 3508 px, 300 DPI) + README",
+      "payhip_key": "u0HlC",
+      "buy_type": "embed",
+      "description": "Get ready for the first day of school with a 40-page printable activity pack made for children aged 4 to 8. Four mazes lead a pencil to the school bus, a backpack to an apple, a crayon to a stack of books, and a globe to a lunchbox, from easy to super tricky, and four word searches cover school supplies, the classroom, school subjects, and lunch and friends. There are four colouring pages — a school bus, a backpack, a pencil with books, and the teacher's desk with an apple — plus connect-the-dots, four spot-the-difference pictures with five differences each, tracing for SCHOOL and BACK TO SCHOOL, counting, matching games, two I Spy pictures, two bingo cards, a 12-item scavenger hunt to do at home, school matching, a word scramble, colour by number, odd one out, and finish the pattern. An answer key for parents and a Back to School Star certificate finish the pack. No year is printed anywhere, so it works every school year, and there are no pictures of people. All artwork is simple line art drawn for this pack. Print at home on A4 or US Letter paper. Please note: the artwork is simple programmatic line art, not hand-drawn. The pack has not been play-tested by a real child. No live print test was done.",
+      "short": "40-page back to school activity pack for ages 4-8: mazes, word searches, colouring, spot the difference, bingo and games. Print at home on A4 or US Letter.",
+      "seo_title": "Back to School Kids Activity Pack – 40 Printable Pages",
+      "meta": "40-page back to school activity pack for ages 4-8: mazes, word searches, colouring, spot the difference, bingo and games. Print at home on A4 or US Letter.",
+      "keywords": [
+        "back to school activity pack",
+        "back to school activity pack for kids",
+        "back to school printable activities",
+        "back to school coloring pages for kids",
+        "back to school maze printable",
+        "back to school word search",
+        "back to school bingo printable",
+        "back to school kids activity book",
+        "printable back to school activities ages 4-8",
+        "back to school scavenger hunt",
+        "back to school connect the dots",
+        "back to school activity pack pdf"
+      ],
+      "included": [
+        "A4 PDF (40 pages)",
+        "US Letter PDF (40 pages)",
+        "4 colouring JPGs (2480 x 3508 px, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/back-to-school-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/back-to-school-activity-pack/preview-1.jpg",
+        "assets/previews/back-to-school-activity-pack/preview-2.jpg",
+        "assets/previews/back-to-school-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-kids-storybook",
+      "name": "Summer Kids Storybook — Carla's Seaside Surprise",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 6,
+      "image": "assets/summer-kids-storybook-cover.png",
+      "file": "ZIP with 15-page PDF (US Letter) + README",
+      "payhip_key": "GroA3",
+      "buy_type": "embed",
+      "description": "Carla the little red crab wakes up on the beach with a happy plan: build the biggest sandcastle. With a red bucket, a blue spade and a yellow mould, she builds a sandcastle with three tall towers and makes three shell necklaces for Toby the turtle, Stella the starfish and Gus the seagull. Toby arrives with a bucket of three shiny shells, and together they visit the rock pool, where Stella waves all five of her arms and gives each of them a smooth pink pebble. Then they find Gus the seagull alone on a tall dune, so Carla and Toby each give him a present, and Gus thanks them with three white feathers. Back at the sandcastle they exchange presents, and that evening all four friends share four cups of lemonade under the stars. The story is secular, about friendship and kindness, with animal characters only and no romance. The 15-page US Letter PDF has one short paragraph and one colour illustration per story page, plus a colouring page and a draw-your-own page with a dotted starfish starter and three fill-in lines. No year is printed anywhere, so you can read it every summer. Personal and classroom use. Please note: the illustrations are drawn programmatically in code — flat vector-style art, not hand-drawn and not photographs. Each character uses one reusable drawing with face variants. No live print test was done.",
+      "short": "A 15-page summer storybook for ages 4-8: Carla the crab, Toby the turtle, Stella the starfish and Gus the seagull share shells and kindness on the beach.",
+      "seo_title": "Summer Kids Storybook – Carla's Seaside Surprise",
+      "meta": "A 15-page summer storybook for ages 4-8: Carla the crab, Toby the turtle, Stella the starfish and Gus the seagull share shells and kindness on the beach.",
+      "keywords": [
+        "summer kids storybook",
+        "summer storybook printable",
+        "kids beach storybook",
+        "printable storybook ages 4-8",
+        "crab turtle storybook",
+        "seaside story for kids",
+        "summer storybook pdf",
+        "friendship storybook kids",
+        "beach coloring page",
+        "draw your own seaside picture",
+        "summer read aloud story",
+        "printable summer book"
+      ],
+      "included": [
+        "15-page PDF (US Letter)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/summer-kids-storybook-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-kids-storybook/preview-1.jpg",
+        "assets/previews/summer-kids-storybook/preview-2.jpg",
+        "assets/previews/summer-kids-storybook/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "space-coloring-pages",
+      "name": "Space Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/space-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480 x 3508 px, 300 DPI) + A4 PDF (25 pages) + US Letter PDF (25 pages) + README",
+      "payhip_key": "eYDVi",
+      "buy_type": "embed",
+      "description": "Blast off with 25 printable space colouring pages made for children. Every page is drawn in simple chunky black outlines that are easy for small hands to colour, with rockets, robots and planets and nothing else to distract. The set includes a big rocket, a friendly robot, a ringed planet with moons, a cratered moon with Earth in the sky, a UFO with a friendly alien, an empty astronaut suit, a space station, a satellite, a telescope under the stars, a comet, a constellation to connect, a lunar rover, a space shuttle, a spiral galaxy, a sun with rays and small planets, an alien planet landscape, an astronaut helmet, a rocket launch, a star mandala, three friendly aliens, a rocket flying past planets, a solar system with orbit rings, and a grand-finale scene, plus two lettering pages to colour in, \"SPACE\" and \"BLAST OFF\". No people, no dates and no year are printed anywhere, so the pack works any year. Print at home on A4 or US Letter paper with crayons, coloured pencils or markers. Personal use. Please note: the pages are simple programmatic line art, not hand-drawn. The solar system shows six planets on four orbit rings, not the eight real planets to scale. The US Letter PDF is the A4 artwork resized, with slightly wider side margins. No live print test was done.",
+      "short": "25 space colouring pages for kids: rockets, robots, planets, UFOs, aliens, astronauts, lunar rover and a solar system. Print at home, A4 or US Letter, 300 DPI.",
+      "seo_title": "Space Coloring Pages – 25 Printable Pages for Kids",
+      "meta": "25 space colouring pages for kids: rockets, robots, planets, UFOs, aliens, astronauts, lunar rover and a solar system. Print at home, A4 or US Letter, 300 DPI.",
+      "keywords": [
+        "space coloring pages",
+        "space coloring pages for kids",
+        "printable space coloring pages",
+        "rocket coloring pages",
+        "astronaut coloring pages",
+        "solar system coloring pages",
+        "planets coloring pages",
+        "ufo coloring pages",
+        "alien coloring pages for kids",
+        "space coloring book printable",
+        "outer space coloring pages",
+        "space coloring pages pdf"
+      ],
+      "included": [
+        "25 JPGs (2480 x 3508 px, 300 DPI)",
+        "A4 PDF (25 pages)",
+        "US Letter PDF (25 pages)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/space-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/space-coloring-pages/preview-1.jpg",
+        "assets/previews/space-coloring-pages/preview-2.jpg",
+        "assets/previews/space-coloring-pages/preview-3.jpg"
       ],
       "badge": null
     }

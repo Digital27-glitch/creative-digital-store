@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 14
+      "product_count": 15
     },
     {
       "slug": "planners",
@@ -61,7 +61,7 @@
       "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
       "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "stickers",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 12
+      "product_count": 13
     },
     {
       "slug": "cards-stationery",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 28
+      "product_count": 29
     }
   ],
   "products": [
@@ -7753,6 +7753,177 @@
         "assets/previews/eid-al-adha-svg-bundle/preview-1.jpg",
         "assets/previews/eid-al-adha-svg-bundle/preview-2.jpg",
         "assets/previews/eid-al-adha-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "halloween-kids-activity-pack",
+      "name": "Halloween Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/halloween-kids-activity-pack-cover.png",
+      "file": "ZIP with A4 PDF + US Letter PDF (40 pages each) + 4 colouring JPGs (300 DPI) + README",
+      "payhip_key": "8pKUx",
+      "buy_type": "embed",
+      "description": "Keep little hands busy this Halloween with 40 pages of friendly, not-scary fun for ages 4 to 8. The pack opens with 4 mazes — a ghost finding a pumpkin, a cat finding candy, a bat finding a haunted house, and a spider finding a witch hat — then 4 word searches packed with Halloween words, night words, animals, and treats. Four big colouring pages feature a smiling pumpkin, a friendly ghost, a black cat, and a haunted house, plus connect-the-dots bucket, ghost, moon, and pumpkin, and 4 spot-the-difference pictures with exactly 5 differences each. Tracing, counting, matching games, I Spy, Halloween bingo, a 12-item scavenger hunt, candy matching, word scramble, colour by number, odd one out, and finish the pattern keep the variety coming, and the pack closes with an answer key for parents and a Halloween Star certificate. Every page is simple line art drawn for this pack, with no year printed anywhere, so it works every Halloween. Print the A4 or US Letter PDF at home, or print the 4 colouring pages as separate 300 DPI JPGs. Personal use. Please note: the pages are simple programmatic line art, not hand-drawn. Not play-tested by a real child.",
+      "short": "40-page Halloween activity pack for ages 4–8: 4 mazes, 4 word searches, colouring pages, connect-the-dots, spot the difference, bingo and scavenger hunt.",
+      "seo_title": "Halloween Kids Activity Pack – 40 Printable Pages",
+      "meta": "40-page Halloween activity pack for ages 4–8: 4 mazes, 4 word searches, colouring pages, connect-the-dots, spot the difference, bingo and scavenger hunt.",
+      "keywords": [
+        "halloween kids activity pack",
+        "halloween activity pack printable",
+        "halloween activity book for kids",
+        "halloween mazes for kids",
+        "halloween word search for kids",
+        "halloween coloring pages",
+        "halloween connect the dots",
+        "halloween spot the difference",
+        "halloween bingo printable",
+        "halloween scavenger hunt",
+        "halloween printable activities",
+        "halloween activity pack ages 4 8"
+      ],
+      "included": [
+        "A4 PDF (40 pages)",
+        "US Letter PDF (40 pages)",
+        "4 colouring JPGs (2480×3508 px, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/halloween-kids-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/halloween-kids-activity-pack/preview-1.jpg",
+        "assets/previews/halloween-kids-activity-pack/preview-2.jpg",
+        "assets/previews/halloween-kids-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "babys-first-year-memory-book",
+      "name": "Baby's First Year Memory Book — 40 Pages",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 7,
+      "image": "assets/babys-first-year-memory-book-cover.png",
+      "file": "ZIP with 40-page PDF + README",
+      "payhip_key": "NuF59",
+      "buy_type": "embed",
+      "description": "Keep every moment of your baby's first year in one beautiful keepsake book. This 40-page printable journal opens with an All About Me page for your baby's name, birth details and first photo, then gives you one page for every month from Month One to Month Twelve, each with Date, Weight and Height lines, space for what your baby learned, their firsts that month and a memory to keep, plus a photo frame with a caption line. Nine milestone pages capture the first smile, first tooth, first steps, first words, first foods, first bath, first haircut, first laugh and first birthday, each with its own prompts and photo frame. Family and favourites pages, a height and weight growth chart, a firsts-at-a-glance checklist, a letter to your baby, eight photo frames, a favourite memories page, a twelve-month timeline and six notes pages finish the book. Everything is blank and write-in, with soft gender-neutral pastels, no year printed anywhere and no pre-filled details, so it works for any baby. Print at home on US Letter paper. Personal use. Please note: the art is programmatic flat vector-style art, not hand-drawn or photographic. Month pages share one layout with a different pastel band, number and motif each month. Printable only — no fillable fields or hyperlinks. No live print test was done.",
+      "short": "A 40-page baby's first year memory book: month pages for months one to twelve, first smile, first tooth, first steps, first words, birthday, photos and notes.",
+      "seo_title": "Baby's First Year Memory Book – 40 Printable Pages",
+      "meta": "A 40-page baby's first year memory book: month pages for months one to twelve, first smile, first tooth, first steps, first words, birthday, photos and notes.",
+      "keywords": [
+        "baby first year memory book",
+        "baby memory book printable",
+        "baby's first year book",
+        "printable baby memory book",
+        "baby milestone book",
+        "baby first year journal",
+        "baby keepsake book printable",
+        "first year baby book",
+        "baby memory journal printable",
+        "my first year baby book",
+        "baby first birthday memory book",
+        "printable baby keepsake journal"
+      ],
+      "included": [
+        "40-page US Letter PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/babys-first-year-memory-book-cover.png"
+      ],
+      "previews": [
+        "assets/previews/babys-first-year-memory-book/preview-1.jpg",
+        "assets/previews/babys-first-year-memory-book/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "graduation-wall-art",
+      "name": "Graduation Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/graduation-wall-art-cover.png",
+      "file": "ZIP with 40 JPGs (300 DPI) + 8 one-page US Letter PDFs + README",
+      "payhip_key": "APN5M",
+      "buy_type": "embed",
+      "description": "Celebrate a graduate with 8 graduation wall art posters made to print at home. The set includes a graduation cap with a gold tassel on deep navy saying You Did It!, a diploma scroll with laurel and a gold seal saying The Future Is Yours, a big gold star with a small graduation cap saying Reach For The Stars, an open book with stars rising from its pages and a cap resting on top saying Dream Big, Work Hard, a compass over mountains saying Adventure Awaits, a big coral heart under a graduation cap saying Proud Of You, a sunrise over hills and a winding path saying New Beginnings, and a sun with rays saying Shine Bright. Every poster comes in 5 sizes at 300 DPI: 4x5, 3x4, 2x3, 5x7 and US Letter, printing at 8 by 10, 8 by 10.7, 8 by 12, 8.3 by 11.7 and 8.5 by 11 inches, plus a one-page US Letter PDF per design. All wording is original, with no year or school name printed anywhere, so the set works for any graduation. Print on matte photo paper or cardstock, frame them for a party, or give them as a gift. Personal use. Please note: the art is flat code-drawn vector-style art, not hand-drawn or photographic. Native 300 DPI print sizes only — larger frames are ratio guidance only. No live print test was done.",
+      "short": "8 graduation wall art posters to print at home: a cap with tassel, diploma, stars, open book, compass, heart, sunrise and shining sun. 5 sizes each, any year.",
+      "seo_title": "Graduation Wall Art – 8 Printable Posters",
+      "meta": "8 graduation wall art posters to print at home: a cap with tassel, diploma, stars, open book, compass, heart, sunrise and shining sun. 5 sizes each, any year.",
+      "keywords": [
+        "graduation wall art printable",
+        "printable graduation posters",
+        "graduation posters printable",
+        "graduation wall decor",
+        "you did it graduation poster",
+        "graduation party decorations printable",
+        "graduation gift printable",
+        "dream big graduation poster",
+        "reach for the stars poster",
+        "graduation printables",
+        "graduation decor for party",
+        "proud of you graduation poster"
+      ],
+      "included": [
+        "40 JPGs (8 designs x 5 ratios, 300 DPI)",
+        "8 one-page US Letter PDFs",
+        "README.txt with print sizes, frame-size guide and printing tips"
+      ],
+      "gallery": [
+        "assets/graduation-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/graduation-wall-art/preview-1.jpg",
+        "assets/previews/graduation-wall-art/preview-2.jpg",
+        "assets/previews/graduation-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "fourth-of-july-party-kit",
+      "name": "Fourth of July Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/fourth-of-july-party-kit-cover.png",
+      "file": "ZIP with 20-page PDF + 66 PNGs (300 DPI) + README",
+      "payhip_key": "uF6t8",
+      "buy_type": "embed",
+      "description": "Throw a red, white and blue Fourth of July party with a complete printable party kit in navy, red, white, sky blue and gold. It includes 2 fill-in invitations (one with fireworks, one with a stylised flag), 24 banner flags spelling 4TH OF JULY plus 15 decorative flags, 24 cupcake toppers in 8 designs (star, firework, sparkler, stylised flag, rocket, balloon, bunting and cupcake), 4 half-fold thank-you cards, 12 photo booth props (star glasses, firework, 4th of July speech bubble, sparkler, stylised flag, rocket, balloon, Let's Celebrate the 4th! sign, bunting, Have Fun! sign, star and cupcake), 6 table signs (Welcome, Food Table, Dessert Table, Drinks Table, Games and Photo Booth), 24 gift tags and 2 party posters. The invitations leave guest name, date, time, place and host as blank lines to fill in by hand, and no year is printed anywhere, so the kit works for every Fourth of July. Print the 20-page US Letter PDF at home on cardstock, cut along the dashed guides, and tape the flags to ribbon, the toppers to toothpicks and the props to sticks. Individual 300 DPI PNGs of every piece are included for printing singles. Personal use. Please note: the flag is stylised — 13 stripes with a canton of 9 stars, not a replica of the US flag. The wording is printed into the designs and cannot be edited — fill-in lines are for handwriting. Gift tags are 8 PNGs (4 designs × 2 colourways; the third colourway is PDF-only). Buyer supplies string or ribbon, toothpicks and sticks. Not tested by physical printing.",
+      "short": "Fourth of July printable kit with invitations, a 4TH OF JULY banner, cupcake toppers, thank-you cards, photo booth props, table signs, gift tags and posters.",
+      "seo_title": "Fourth of July Party Printable Kit – Party Pack",
+      "meta": "Fourth of July printable kit with invitations, a 4TH OF JULY banner, cupcake toppers, thank-you cards, photo booth props, table signs, gift tags and posters.",
+      "keywords": [
+        "fourth of july party printable kit",
+        "fourth of july decorations printable",
+        "fourth of july invitations printable",
+        "fourth of july banner printable",
+        "fourth of july cupcake toppers",
+        "fourth of july thank you cards printable",
+        "fourth of july photo booth props",
+        "fourth of july table signs printable",
+        "fourth of july gift tags printable",
+        "fourth of july printables",
+        "patriotic party printable decorations",
+        "happy 4th of july party decor"
+      ],
+      "included": [
+        "20-page PDF (US Letter)",
+        "66 PNGs (300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/fourth-of-july-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/fourth-of-july-party-kit/preview-1.jpg",
+        "assets/previews/fourth-of-july-party-kit/preview-2.jpg",
+        "assets/previews/fourth-of-july-party-kit/preview-3.jpg"
       ],
       "badge": null
     }

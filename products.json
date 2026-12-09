@@ -61,7 +61,7 @@
       "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
       "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
-      "product_count": 17
+      "product_count": 18
     },
     {
       "slug": "stickers",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 27
+      "product_count": 28
     },
     {
       "slug": "spreadsheets",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 23
+      "product_count": 24
     },
     {
       "slug": "cards-stationery",
@@ -12252,6 +12252,136 @@
         "assets/previews/safari-animals-clipart/preview-1.jpg",
         "assets/previews/safari-animals-clipart/preview-2.jpg",
         "assets/previews/safari-animals-clipart/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "camping-kids-activity-pack",
+      "name": "Camping Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/camping-kids-activity-pack-cover.png",
+      "file": "ZIP with A4 PDF (40 pages) + US Letter PDF (40 pages) + 4 colouring JPGs (2480 x 3508 px, 300 DPI) + README",
+      "payhip_key": "WB7pR",
+      "buy_type": "embed",
+      "description": "Pitch a tent and gather round the campfire with this 40-page printable camping activity pack made for children aged 4 to 8. Four mazes lead a bear to its tent, a fox to its campfire, a rabbit to its lantern, and a deer to its canoe, from easy to super tricky, and four word searches cover camping friends, camping fun, camping things, and camping words. There are four colouring pages — a tent, a campfire, a bear, and a campsite scene — plus connect-the-dots, four spot-the-difference pictures with five differences each, tracing for CAMPING and FIRE, counting, matching games, two I Spy pictures, two bingo cards, a 12-item scavenger hunt to do at home, camping matching, a word scramble, colour by number, odd one out, and finish the pattern. An answer key for parents and a Camping Friend certificate finish the pack. No year is printed anywhere, so it works any year, and there are no people in the pack, only camping friends. All artwork is simple line art drawn for this pack, with no Christmas wording or pictures anywhere. Print at home on A4 or US Letter paper. Please note: the artwork is simple programmatic line art drawn in code — not hand-drawn. The pack was not play-tested by a real child, and no live print test was done. Word searches run across, down and diagonally only — no backwards words. The dashed owl on Tracing 1 is busy at small size. Some activity pages have generous white space below the activity.",
+      "short": "40-page camping activity pack for ages 4-8: mazes, word searches, colouring, spot the difference, bingo and games. Print it at home on A4 or US Letter paper.",
+      "seo_title": "Camping Kids Activity Pack – 40 Printable Pages",
+      "meta": "40-page camping activity pack for ages 4-8: mazes, word searches, colouring, spot the difference, bingo and games. Print it at home on A4 or US Letter paper.",
+      "keywords": [
+        "camping activity pack",
+        "camping activity pack for kids",
+        "camping printable activities",
+        "camping coloring pages for kids",
+        "camping maze printable",
+        "camping word search",
+        "camping bingo printable",
+        "camping kids activity book",
+        "printable camping activities ages 4-8",
+        "camping scavenger hunt",
+        "camping connect the dots",
+        "camping activity pack pdf"
+      ],
+      "included": [
+        "A4 PDF (40 pages)",
+        "US Letter PDF (40 pages)",
+        "4 colouring JPGs (2480 x 3508 px, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/camping-kids-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/camping-kids-activity-pack/preview-1.jpg",
+        "assets/previews/camping-kids-activity-pack/preview-2.jpg",
+        "assets/previews/camping-kids-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "construction-vehicles-coloring-pages",
+      "name": "Construction Vehicles Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/construction-vehicles-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480 x 3508 px, 300 DPI) + A4 PDF (25 pages) + US Letter PDF (25 pages) + README",
+      "payhip_key": "cwme4",
+      "buy_type": "embed",
+      "description": "Dig in with 25 printable construction vehicle colouring pages made for children. Every page is drawn in simple chunky black outlines that are easy for small hands to colour, with big friendly machines and nothing else to distract. The set includes an excavator, a bulldozer, a dump truck, a tower crane, a cement mixer truck, a forklift, a tractor and a road roller, plus an excavator at a building site, a bulldozer pushing dirt, a dump truck unloading, a tower crane lifting a steel beam, a cement mixer pouring onto a foundation, a forklift lifting a pallet of bricks, a tractor pulling a trailer and a road roller on a new road. There are also a building site scene, a road work scene, a bridge construction scene, traffic cones, a brick wall and bricks, a safety helmet and tools, a workers' tools scene with a wheelbarrow, and a grand-finale construction site, plus a \"BUILD\" lettering page to colour in. No people, no dates and no year are printed anywhere, so the pack works any year. Print at home on A4 or US Letter paper with crayons, coloured pencils or markers. Personal use. Please note: the artwork is simple programmatic line art drawn in code — not hand-drawn. Vehicles share track, cab and chassis constructions with different bodies and tools. The US Letter PDF is A4 artwork resized, so side margins differ slightly. The grand-finale vehicles are small (0.28–0.40 scale). No live print test was done.",
+      "short": "25 construction vehicle colouring pages for kids: excavator, bulldozer, dump truck, crane, cement mixer, forklift and tractor. Print at home, A4 or US Letter.",
+      "seo_title": "Construction Vehicles Coloring Pages – 25 Pages for Kids",
+      "meta": "25 construction vehicle colouring pages for kids: excavator, bulldozer, dump truck, crane, cement mixer, forklift and tractor. Print at home, A4 or US Letter.",
+      "keywords": [
+        "construction vehicles coloring pages",
+        "construction vehicles coloring pages for kids",
+        "construction coloring pages",
+        "excavator coloring pages",
+        "bulldozer coloring pages",
+        "dump truck coloring pages",
+        "crane coloring pages",
+        "cement mixer coloring pages",
+        "forklift coloring pages",
+        "tractor coloring pages",
+        "road roller coloring pages",
+        "printable construction coloring pages"
+      ],
+      "included": [
+        "25 JPGs (2480 x 3508 px, 300 DPI)",
+        "A4 PDF (25 pages)",
+        "US Letter PDF (25 pages)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/construction-vehicles-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/construction-vehicles-coloring-pages/preview-1.jpg",
+        "assets/previews/construction-vehicles-coloring-pages/preview-2.jpg",
+        "assets/previews/construction-vehicles-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "jungle-kids-storybook",
+      "name": "Jungle Kids Storybook — Milo's Jungle Adventure",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 6,
+      "image": "assets/jungle-kids-storybook-cover.png",
+      "file": "ZIP with 15-page PDF (US Letter) + README",
+      "payhip_key": "ZyNnC",
+      "buy_type": "embed",
+      "description": "Milo the monkey wakes up in his jungle home by the tall mango tree, ready for a jungle party with his friends. He climbs up to the tall mango tree and collects three golden mangoes that glow, then finds two smooth brown coconuts hiding under a big green leaf. Tula the toucan flies down from the bright sky with three red hibiscus flowers, and together they walk to the quiet river, where Sammy the sloth lives above the river. Milo gives Sammy a mango, Tula gives Sammy a flower, and Sammy gives each of them a smooth river stone. Then they find Jade the jaguar sitting all alone by the big fig tree, so each gives her a present, and Jade thanks them with three yellow bananas from the sunny banana grove. Back at the river they exchange last presents, and that evening all four friends share four cups of cool coconut juice under the stars. A secular story about friendship and kindness, with animal characters only and no romance. The 15-page US Letter PDF has one short paragraph and one colour illustration per story page, plus a colouring page and a draw-your-own page. Personal and classroom use. Please note: the artwork is flat vector-style illustration drawn in code — not hand-drawn and not photographic. One reusable drawing per character is used, with happy and sad face variants. Counted items are shown beside the characters rather than held. Sammy is absent from scene 9 and Milo and Tula are absent from scene 10 (the counts are still drawn exactly). The coconuts appear only on page 3, and the palm stays bright green even in the night scene. No live print test was done.",
+      "short": "A 15-page jungle storybook for ages 4-8: Milo the monkey, Tula the toucan, Sammy the sloth and Jade the jaguar share mangoes, flowers, stones and kindness.",
+      "seo_title": "Jungle Kids Storybook – Milo's Jungle Adventure",
+      "meta": "A 15-page jungle storybook for ages 4-8: Milo the monkey, Tula the toucan, Sammy the sloth and Jade the jaguar share mangoes, flowers, stones and kindness.",
+      "keywords": [
+        "jungle kids storybook",
+        "jungle storybook printable",
+        "kids jungle storybook",
+        "printable storybook ages 4-8",
+        "monkey toucan sloth jaguar story",
+        "jungle animals story for kids",
+        "jungle storybook pdf",
+        "friendship storybook kids",
+        "jungle coloring page",
+        "draw your own jungle picture",
+        "jungle animals read aloud story",
+        "printable jungle book"
+      ],
+      "included": [
+        "15-page PDF (US Letter)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/jungle-kids-storybook-cover.png"
+      ],
+      "previews": [
+        "assets/previews/jungle-kids-storybook/preview-1.jpg",
+        "assets/previews/jungle-kids-storybook/preview-2.jpg",
+        "assets/previews/jungle-kids-storybook/preview-3.jpg"
       ],
       "badge": null
     }

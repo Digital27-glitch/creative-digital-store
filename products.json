@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 16
+      "product_count": 17
     },
     {
       "slug": "colorful-prints",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 16
+      "product_count": 17
     },
     {
       "slug": "spreadsheets",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 26
+      "product_count": 27
     }
   ],
   "products": [
@@ -7494,6 +7494,138 @@
         "assets/previews/motivational-wall-art/preview-1.jpg",
         "assets/previews/motivational-wall-art/preview-2.jpg",
         "assets/previews/motivational-wall-art/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "cat-svg-bundle",
+      "name": "Cat SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/cat-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVGs + 20 PNGs (3000×3000) + 2-page contact-sheet PDF + README",
+      "payhip_key": "TW0MO",
+      "buy_type": "embed",
+      "description": "Show your love for cats with 20 black SVG cut files for cat lovers. The set includes a sitting cat with pointy ears, a happy cat face with whiskers, a sleeping cat curled up on its paws, a kitten playing with a ball of yarn, a cat with a heart, a cat sitting on a windowsill, a paw print, a cat wearing a bow tie, a fluffy long-haired cat, a kitten peeking out of a basket, a cat chasing a butterfly, a cat seen from behind with its ears and tail up, a cat with a fish, a cat house with ears on the roof, and a fish skeleton. Five lettering designs say Cat Mom, Purr-fect, Meow, Cat Lover and Paws & Whiskers in bold vector outlines with no text elements. Every SVG is one solid black layer that is easy to recolour in Cricut Design Space or Silhouette Studio, and every design comes with a matching transparent PNG at 3000 by 3000 pixels for print-and-cut, sublimation and cards. Cut them on vinyl, heat-transfer vinyl, cardstock or sticker paper for T-shirts, mugs, tote bags and decals. No year is printed anywhere, so the bundle works every year. Personal use. Please note: the designs are programmatic flat vector-style silhouettes, not hand-drawn. No live Cricut/Silhouette cut test was done; do a test cut on scrap first. SVG + PNG only — no EPS or DXF. Several designs cut as separate pieces. Whiskers are thin attached lines — cut at 4 inches or larger, or delete the whisker paths.",
+      "short": "20 cat SVG cut files for Cricut and Silhouette: sitting cat, sleeping cat, paw print, cat face, kitten in a basket, cat with fish — Cat Mom, Purr-fect, Meow.",
+      "seo_title": "Cat SVG Bundle – 20 Cut Files for Cricut & Silhouette",
+      "meta": "20 cat SVG cut files for Cricut and Silhouette: sitting cat, sleeping cat, paw print, cat face, kitten in a basket, cat with fish — Cat Mom, Purr-fect, Meow.",
+      "keywords": [
+        "cat svg bundle",
+        "cat svg cut files",
+        "cat svg for cricut",
+        "cat mom svg",
+        "paw print svg",
+        "cat face svg",
+        "cat silhouette svg",
+        "cat lover svg",
+        "kitten svg cut file",
+        "meow svg",
+        "purr-fect svg",
+        "cat svg bundle for cricut"
+      ],
+      "included": [
+        "20 SVGs (600 x 600 canvas)",
+        "20 PNGs (transparent background, 3000 x 3000 px)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/cat-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/cat-svg-bundle/preview-1.jpg",
+        "assets/previews/cat-svg-bundle/preview-2.jpg",
+        "assets/previews/cat-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "ocean-coloring-pages",
+      "name": "Ocean Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/ocean-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480×3508, 300 DPI) + A4 PDF + US Letter PDF + README",
+      "payhip_key": "Ra93C",
+      "buy_type": "embed",
+      "description": "Dive under the sea with 25 colouring pages made for young children. The pack covers the ocean favourites every kid asks for: a whale with a water spout, a dolphin, an octopus, a sea turtle, a clownfish with an anemone, a shark, a seahorse, a jellyfish, a starfish, a crab, a lobster, a coral reef scene, an underwater castle, a treasure chest, a submarine, a sailboat on waves, a beach with a bucket and spade, a surfer wave with an empty surfboard, a lighthouse, a seashell collection, a pufferfish, a stingray and a penguin on ice. One lettering page says Under the Sea in big outline letters to colour in, and the grand finale is a full ocean scene with a whale, a dolphin, a turtle and coral. Every page is a simple, chunky black outline on white with no grey shading, so it prints cleanly on any home printer. Print single pages as 300 DPI JPGs or use the ready-made A4 or US Letter PDFs. No year is printed anywhere, so the pack works any year. Personal use. Please note: the pages are simple programmatic line art, not hand-drawn. The US Letter PDF is the A4 artwork resized, so it has wider side margins. The surfboard on the surfer-wave page is empty — no surfer is drawn. No live print test was done.",
+      "short": "25 ocean coloring pages for kids: a whale with a spout, a dolphin, an octopus, a sea turtle, a clownfish, a shark, a seahorse, a jellyfish and a treasure chest.",
+      "seo_title": "Ocean Coloring Pages – 25 Printable Pages",
+      "meta": "25 ocean coloring pages for kids: a whale with a spout, a dolphin, an octopus, a sea turtle, a clownfish, a shark, a seahorse, a jellyfish and a treasure chest.",
+      "keywords": [
+        "ocean coloring pages",
+        "ocean coloring pages for kids",
+        "whale coloring page",
+        "dolphin coloring page",
+        "octopus coloring page",
+        "sea turtle coloring page",
+        "shark coloring page",
+        "under the sea coloring pages",
+        "printable ocean coloring pages",
+        "sea animals coloring pages",
+        "jellyfish coloring page",
+        "kids ocean activity"
+      ],
+      "included": [
+        "25 JPGs (2480×3508 px, 300 DPI)",
+        "A4 PDF (25 pages)",
+        "US Letter PDF (25 pages)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/ocean-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/ocean-coloring-pages/preview-1.jpg",
+        "assets/previews/ocean-coloring-pages/preview-2.jpg",
+        "assets/previews/ocean-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "baby-shower-cards",
+      "name": "Baby Shower Cards & Gift Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/baby-shower-cards-cover.png",
+      "file": "ZIP with 12-page cards PDF + 3-page gift tags PDF + 24 PNGs + README",
+      "payhip_key": "4ck5u",
+      "buy_type": "embed",
+      "description": "Celebrate a new arrival with 24 printable baby shower cards and gift tags. The 12 half-fold cards fold to 8.5 by 5.5 inches and feature a baby onesie, a rattle, a teddy bear, a baby bottle, a stork, a crescent moon with stars, a pram, a rubber duck, baby blocks, a rocking horse, balloons and tiny footprints, all in soft gender-neutral pastels of mint, peach, yellow, lavender and cream. The 12 gift tags repeat those motifs, each with a marked punch hole and To and From lines to fill in by hand. Every card is blank inside except for a small matching motif, so you can write your own message. The wording is only \"Oh Baby!\", \"Welcome Little One\", \"Congratulations\", \"For You\", \"With Love\", \"Sweet Baby\" and short original English greetings, with no images of people and no year printed anywhere, so the set works for any baby shower. Print at home on US Letter paper or cardstock and cut along the dashed guides. Personal use. Please note: the wording is printed into the artwork and cannot be edited. Card insides are blank except for a small matching motif. The art is flat programmatic art, not hand-drawn or photographic. No live print test was done — print one test sheet first.",
+      "short": "24 baby shower cards and gift tags: 12 half-fold cards with a onesie, rattle, teddy bear, bottle, stork, pram, duck, blocks and footprints, plus 12 gift tags.",
+      "seo_title": "Baby Shower Cards & Gift Tags – 24 Designs",
+      "meta": "24 baby shower cards and gift tags: 12 half-fold cards with a onesie, rattle, teddy bear, bottle, stork, pram, duck, blocks and footprints, plus 12 gift tags.",
+      "keywords": [
+        "baby shower cards printable",
+        "baby shower gift tags printable",
+        "printable baby shower cards",
+        "oh baby cards printable",
+        "baby shower greeting cards",
+        "baby shower tags printable",
+        "welcome little one cards",
+        "baby shower printables",
+        "printable baby gift tags",
+        "baby shower card set",
+        "gender neutral baby shower cards",
+        "baby shower party printables"
+      ],
+      "included": [
+        "12-page cards PDF (12 half-fold cards)",
+        "3-page gift tags PDF (4 tags per page)",
+        "24 PNGs (12 card fronts 2550×1650, 12 tags 750×1050, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/baby-shower-cards-cover.png"
+      ],
+      "previews": [
+        "assets/previews/baby-shower-cards/preview-1.jpg",
+        "assets/previews/baby-shower-cards/preview-2.jpg",
+        "assets/previews/baby-shower-cards/preview-3.jpg"
       ],
       "badge": null
     }

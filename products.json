@@ -61,7 +61,7 @@
       "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
       "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
-      "product_count": 14
+      "product_count": 15
     },
     {
       "slug": "stickers",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 24
+      "product_count": 25
     },
     {
       "slug": "spreadsheets",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 20
+      "product_count": 21
     },
     {
       "slug": "cards-stationery",
@@ -10956,6 +10956,136 @@
         "assets/previews/fruit-vegetable-clipart-bundle/preview-1.jpg",
         "assets/previews/fruit-vegetable-clipart-bundle/preview-2.jpg",
         "assets/previews/fruit-vegetable-clipart-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "pets-kids-activity-pack",
+      "name": "Pets Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/pets-kids-activity-pack-cover.png",
+      "file": "ZIP with A4 PDF (40 pages) + US Letter PDF (40 pages) + 4 colouring JPGs (2480 x 3508 px, 300 DPI) + README",
+      "payhip_key": "0haPI",
+      "buy_type": "embed",
+      "description": "Playtime with pets! This 40-page printable pets activity pack is made for children aged 4 to 8. Four mazes lead a dog to its bone, a cat to a yarn ball, a rabbit to its hutch, and a goldfish to its bowl, from easy to super tricky, and four word searches cover pets words, pet animals, at home with pets, and pet fun. There are four colouring pages — a dog, a cat, a rabbit, and a pets scene — plus connect-the-dots, four spot-the-difference pictures with five differences each, tracing for PETS and PAW, counting, matching games, two I Spy pictures, two bingo cards, a 12-item scavenger hunt to do at home, pets matching, a word scramble, colour by number, odd one out, and finish the pattern. An answer key for parents and a Pets Friend certificate finish the pack. No year is printed anywhere, so it works any year, and there are no people in the pack, only pets. All artwork is simple line art drawn for this pack. Print at home on A4 or US Letter paper. Please note: the artwork is simple programmatic line art, not hand-drawn. The dog's eye patch can read as a spot over one eye, and the cat's tail can read as a second body; the hamster and guinea pig read as round blobs at small sizes. The connect-the-dots outlines are smooth blobs, not detailed shapes. The pack has not been play-tested by a real child. No live print test was done.",
+      "short": "40-page pets activity pack for ages 4-8: mazes, word searches, colouring, spot the difference, bingo and games. Print it at home on A4 or US Letter paper.",
+      "seo_title": "Pets Kids Activity Pack – 40 Printable Pages",
+      "meta": "40-page pets activity pack for ages 4-8: mazes, word searches, colouring, spot the difference, bingo and games. Print it at home on A4 or US Letter paper.",
+      "keywords": [
+        "pets activity pack",
+        "pets activity pack for kids",
+        "pets printable activities",
+        "pets coloring pages for kids",
+        "pets maze printable",
+        "pets word search",
+        "pets bingo printable",
+        "pets kids activity book",
+        "printable pets activities ages 4-8",
+        "pets scavenger hunt",
+        "pets connect the dots",
+        "pets activity pack pdf"
+      ],
+      "included": [
+        "A4 PDF (40 pages)",
+        "US Letter PDF (40 pages)",
+        "4 colouring JPGs (2480 x 3508 px, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/pets-kids-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/pets-kids-activity-pack/preview-1.jpg",
+        "assets/previews/pets-kids-activity-pack/preview-2.jpg",
+        "assets/previews/pets-kids-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "desert-animals-coloring-pages",
+      "name": "Desert Animals Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/desert-animals-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480 x 3508 px, 300 DPI) + A4 PDF (25 pages) + US Letter PDF (25 pages) + README",
+      "payhip_key": "c7Qfa",
+      "buy_type": "embed",
+      "description": "Take a trip across the dunes with 25 printable desert animal colouring pages made for children. Every page is drawn in simple chunky black outlines that are easy for small hands to colour, with friendly desert animals and nothing else to distract. The set includes a camel, a fennec fox, a sand cat, a jerboa, a desert tortoise, a horned lizard, a scorpion, a rattlesnake, a roadrunner, a vulture, a gazelle, a camel with a calf, a fennec fox with two pups, a tortoise with a cactus flower, a horned lizard on a rock, a snake coiled, a roadrunner running, a vulture soaring, a gazelle leaping, an oasis scene, a cactus garden scene, a sand dunes scene, a desert sunset scene, and a grand-finale desert scene, plus a \"DESERT\" lettering page to colour in. No people, no dates and no year are printed anywhere, so the pack works any year. Print at home on A4 or US Letter paper with crayons, coloured pencils or markers. Personal use. Please note: the pages are simple programmatic line art, not hand-drawn. Animals share constructions — one camel build, one front-facing fox and jerboa build, and reused scene helpers. The US Letter PDF is A4 artwork resized, so its margins differ slightly from the A4 PDF. The perched vulture still reads a little penguin-like at small sizes, prickly-pear pads can read slightly grape-like, the coiled snake is a top-down ring view rather than a side view, and the scorpion's legs are thin bent lines. No live print test was done.",
+      "short": "25 desert colouring pages for kids: camel, fennec fox, sand cat, jerboa, tortoise, lizard, scorpion and rattlesnake. Print at home, A4 or US Letter, 300 DPI.",
+      "seo_title": "Desert Animals Coloring Pages – 25 Pages for Kids",
+      "meta": "25 desert colouring pages for kids: camel, fennec fox, sand cat, jerboa, tortoise, lizard, scorpion and rattlesnake. Print at home, A4 or US Letter, 300 DPI.",
+      "keywords": [
+        "desert animals coloring pages",
+        "desert animals coloring pages for kids",
+        "desert coloring pages",
+        "camel coloring pages",
+        "fennec fox coloring pages",
+        "sand cat coloring pages",
+        "desert tortoise coloring pages",
+        "rattlesnake coloring pages",
+        "roadrunner coloring pages",
+        "vulture coloring pages",
+        "gazelle coloring pages",
+        "printable desert coloring pages"
+      ],
+      "included": [
+        "25 JPGs (2480 x 3508 px, 300 DPI)",
+        "A4 PDF (25 pages)",
+        "US Letter PDF (25 pages)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/desert-animals-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/desert-animals-coloring-pages/preview-1.jpg",
+        "assets/previews/desert-animals-coloring-pages/preview-2.jpg",
+        "assets/previews/desert-animals-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "farm-kids-storybook",
+      "name": "Farm Kids Storybook — Milo's Farm Adventure",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 6,
+      "image": "assets/farm-kids-storybook-cover.png",
+      "file": "ZIP with 15-page PDF (US Letter) + README",
+      "payhip_key": "13cm4",
+      "buy_type": "embed",
+      "description": "Milo the piglet wakes up in his cosy barn home, ready for a farm party with his friends. He trots out to the green orchard and collects three red apples, then finds two ripe strawberries hiding under a green leaf. Daisy the cow comes ambling across the green meadow with three orange carrots, and together they trot and amble to the henhouse, where Clucky the hen lives among the soft golden straw. Milo gives Clucky an apple, Daisy gives Clucky a carrot, and Clucky gives each of them a brown egg. Then they find Rusty the horse standing all alone by the big oak tree, so each gives him a present, and Rusty thanks them with three golden ears of corn. Back at the henhouse they exchange last presents, and that evening all four friends share four cups of warm apple cider under the stars. The story is secular, about friendship and kindness, with animal characters only and no romance. The 15-page US Letter PDF has one short paragraph and one colour illustration per story page, plus a colouring page and a draw-your-own page. Personal and classroom use. Please note: the illustrations are drawn programmatically in code — flat vector-style art, not hand-drawn and not photographs. Each character uses one reusable drawing with happy and sad face variants. Counted items are shown beside the characters rather than held. Daisy is smaller than the others in three scenes so all characters fit, and Clucky is absent from one scene while Milo and Daisy are absent from another. Rusty's very long straight neck reads a little llama- or giraffe-like at small size, and the barn stays bright red even in the night scene. No live print test was done.",
+      "short": "A 15-page farm storybook for ages 4-8: Milo the piglet, Daisy the cow, Clucky the hen and Rusty the horse share apples, carrots and kindness at a farm party.",
+      "seo_title": "Farm Kids Storybook – Milo's Farm Adventure",
+      "meta": "A 15-page farm storybook for ages 4-8: Milo the piglet, Daisy the cow, Clucky the hen and Rusty the horse share apples, carrots and kindness at a farm party.",
+      "keywords": [
+        "farm kids storybook",
+        "farm storybook printable",
+        "kids farm storybook",
+        "printable storybook ages 4-8",
+        "piglet cow hen horse story",
+        "farm animals story for kids",
+        "farm storybook pdf",
+        "friendship storybook kids",
+        "farm coloring page",
+        "draw your own farm picture",
+        "barnyard animals read aloud story",
+        "printable farm book"
+      ],
+      "included": [
+        "15-page PDF (US Letter)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/farm-kids-storybook-cover.png"
+      ],
+      "previews": [
+        "assets/previews/farm-kids-storybook/preview-1.jpg",
+        "assets/previews/farm-kids-storybook/preview-2.jpg",
+        "assets/previews/farm-kids-storybook/preview-3.jpg"
       ],
       "badge": null
     }

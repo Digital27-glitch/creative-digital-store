@@ -91,7 +91,7 @@
       "meta": "Hand-lettered script alphabet artwork: individual letter SVGs and monogram frames for Cricut, invitations and gifts. Letter artwork, not a font.",
       "alt": "Fonts — hand-lettered script alphabet artwork",
       "image": "assets/categories/fonts.jpg",
-      "product_count": 3
+      "product_count": 4
     },
     {
       "slug": "patterns",
@@ -101,7 +101,7 @@
       "meta": "Seamless digital papers: Mediterranean olives, lemons and Moroccan tiles, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
       "alt": "Patterns & Backgrounds — Mediterranean seamless digital papers",
       "image": "assets/categories/patterns.jpg",
-      "product_count": 10
+      "product_count": 11
     },
     {
       "slug": "mockups",
@@ -141,7 +141,7 @@
       "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
       "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "courses",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 31
+      "product_count": 32
     }
   ],
   "products": [
@@ -9047,6 +9047,181 @@
         "assets/previews/notebook-mockups/preview-1.jpg",
         "assets/previews/notebook-mockups/preview-2.jpg",
         "assets/previews/notebook-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "get-well-soon-cards",
+      "name": "Get Well Soon Cards & Gift Tags — 24 Designs",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 6,
+      "image": "assets/get-well-soon-cards-cover.png",
+      "file": "ZIP with Get-Well-Soon-Cards.pdf (12 pages, US Letter) + Get-Well-Soon-Gift-Tags.pdf (3 pages, 4 tags per page) + 24 PNGs (300 DPI) + README",
+      "payhip_key": "HpGnx",
+      "buy_type": "embed",
+      "description": "Send a little comfort with this set of 12 printable get well soon cards and 12 gift tags in soft sage, blush, cream, dusty blue and gentle peach. The designs are gentle flowers, a teacup, a smiling sun, two birds, eucalyptus leaves, hearts, a stack of books, candles, a houseplant, a butterfly, stars and a warm folded blanket — no pictures of people anywhere. The greetings are Get Well Soon, Feel Better Soon, Thinking of You, Wishing You Comfort, Rest and Recover and Sending Love, printed on the front only, and every card inside is blank except for a small motif, for your own message. Each card prints on one US Letter sheet and folds to 8.5 by 5.5 inches, larger than A2. The 12 gift tags are 2.5 by 3.5 inches with a marked punch hole and To and From lines, four per US Letter page. The wording is printed into the artwork and cannot be edited, and no date or year is printed anywhere. All 24 designs are also included as separate 300 DPI PNGs. Print one test sheet first, then print at 100 percent on cardstock. Please note: the wording is printed into the artwork and cannot be edited. The artwork is flat programmatic illustration, not hand-drawn or photographic. No live print test was done; print one test sheet first. The gift tags print 4 per US Letter page.",
+      "short": "12 printable get well soon half-fold cards and 12 gift tags in soft sage, blush and dusty blue. Print at home on US Letter, blank insides for your message.",
+      "seo_title": "Get Well Soon Cards & Gift Tags – 24 Printable Designs",
+      "meta": "12 printable get well soon half-fold cards and 12 gift tags in soft sage, blush and dusty blue. Print at home on US Letter, blank insides for your message.",
+      "keywords": [
+        "get well soon cards printable",
+        "get well soon printable cards",
+        "printable get well soon cards",
+        "feel better soon cards printable",
+        "get well soon gift tags printable",
+        "thinking of you cards printable",
+        "get well soon card bundle",
+        "get well soon printable card set",
+        "get well soon cards pdf",
+        "sending love cards printable",
+        "get well soon cards and gift tags",
+        "printable get well cards for adults"
+      ],
+      "included": [
+        "Get-Well-Soon-Cards.pdf (12 pages, US Letter)",
+        "Get-Well-Soon-Gift-Tags.pdf (3 pages, 4 tags per page)",
+        "12 card-front PNGs (2550 x 1650 px, 300 DPI)",
+        "12 gift-tag PNGs (750 x 1050 px, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/get-well-soon-cards-cover.png"
+      ],
+      "previews": [
+        "assets/previews/get-well-soon-cards/preview-1.jpg",
+        "assets/previews/get-well-soon-cards/preview-2.jpg",
+        "assets/previews/get-well-soon-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "geometric-digital-papers",
+      "name": "Geometric Digital Papers — 24 Seamless Patterns",
+      "category": "patterns",
+      "category_label": "Patterns & Backgrounds",
+      "price": 5,
+      "image": "assets/geometric-digital-papers-cover.png",
+      "file": "ZIP with 24 JPGs (3600 x 3600 px, 300 DPI) + 24 PNGs (3600 x 3600 px, 300 DPI, solid backgrounds) + 1-page contact-sheet PDF + README",
+      "payhip_key": "1UMD4",
+      "buy_type": "embed",
+      "description": "Fill your next project with clean, modern geometry. This pack gives you 24 seamless digital papers in six geometric families — triangles, circles and dots, diamonds, stripes and chevrons, hexagons, and squares and grids — each in four colourways: navy and cream, terracotta and cream, sage and cream, and mustard and cream, all on a warm cream base. Every pattern is 3600 by 3600 pixels at 300 DPI, so it prints crisply at 12 by 12 inches and scales down beautifully for cards, stickers, labels and journal pages. The patterns are truly seamless: tile them side by side in Canva, Photoshop, Illustrator or Procreate and the join will not show. Each design comes as both a JPG for printing and everyday use and a PNG with a solid background at the same size. The artwork is flat vector-style art drawn in code, not hand-drawn and not photographic, and the pack is perfect for scrapbooking, gift wrap, party printables, sublimation, fabric and wallpaper mock-ups, and digital backgrounds. No year is printed anywhere, so the pack works every year. Please note: the artwork is flat vector-style art drawn in code, not hand-painted or photographic. The same layout is reused across the four colourways of each family. The hexagons sit on a square 600 px lattice, not a true offset honeycomb. Seamlessness was established by an exact 2x2 periodicity test and visual inspection, not a live in-app tile test in Canva, Photoshop or Procreate.",
+      "short": "24 seamless geometric digital papers in navy, terracotta, sage and mustard: triangles, circles, diamonds, chevrons, hexagons and grids. 3600 x 3600 px, 300 DPI.",
+      "seo_title": "Geometric Digital Papers – 24 Seamless Patterns",
+      "meta": "24 seamless geometric digital papers in navy, terracotta, sage and mustard: triangles, circles, diamonds, chevrons, hexagons and grids. 3600 x 3600 px, 300 DPI.",
+      "keywords": [
+        "geometric digital papers",
+        "seamless digital papers",
+        "geometric pattern pack",
+        "triangle digital paper",
+        "hexagon pattern paper",
+        "diamond pattern paper",
+        "chevron digital paper",
+        "geometric scrapbook paper",
+        "seamless pattern bundle",
+        "printable geometric paper",
+        "navy terracotta sage mustard patterns",
+        "digital paper pack 300 dpi"
+      ],
+      "included": [
+        "24 JPGs (3600 x 3600 px, 300 DPI)",
+        "24 PNGs (3600 x 3600 px, 300 DPI, solid backgrounds)",
+        "1-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/geometric-digital-papers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/geometric-digital-papers/preview-1.jpg",
+        "assets/previews/geometric-digital-papers/preview-2.jpg",
+        "assets/previews/geometric-digital-papers/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "retro-groovy-alphabet",
+      "name": "Retro Groovy Alphabet SVG Pack — 62 Letters",
+      "category": "fonts",
+      "category_label": "Fonts",
+      "price": 7,
+      "image": "assets/retro-groovy-alphabet-cover.png",
+      "file": "ZIP with 62 SVGs (600 x 600 canvas) + 62 PNGs (transparent, 3000 x 3000 px) + 2-page contact-sheet PDF + README",
+      "payhip_key": "gpF6b",
+      "buy_type": "embed",
+      "description": "Spell it groovy with 62 thick, rounded, bubbly letters for Cricut and Silhouette: A to Z in capitals, a to z in lowercase, and the digits 0 to 9. Each letter is a black silhouette with soft wavy edges. Some letters carry a small flower or a four-point star on top, and lowercase i and j have a flower in place of the dot. Every letter is a separate SVG cut file with a matching transparent PNG at 3000 by 3000 pixels. Place letters one at a time to spell names, banners, slogans and titles, then recolour the single black layer to any colour in your software. The letters share one size scale — capitals taller than lowercase — and every letter is centred in its own canvas, so they line up when resized the same way. A two-page contact sheet shows all 62 letters. Please note these letters are artwork, not an installable font: no installable file is included, and you place each letter by hand. The artwork is flat programmatic vector art drawn in code, not hand-drawn, and no live cut test has been performed. No year is printed anywhere, so the pack works every year. Please note: these letters are artwork, NOT an installable font — no TTF, OTF, EPS or DXF file is included. No live Cricut/Silhouette cut test was done; cut at 2 inches or larger. The counters are narrow by design and can fill in at very small cut sizes. The i and j flowers are separate pieces above the stem.",
+      "short": "62 retro groovy alphabet SVG cut files for Cricut and Silhouette: A-Z, a-z and 0-9, thick bubbly letters with wavy edges, flowers and stars. Black SVG + PNG.",
+      "seo_title": "Retro Groovy Alphabet SVG Pack – 62 Letters for Cricut",
+      "meta": "62 retro groovy alphabet SVG cut files for Cricut and Silhouette: A-Z, a-z and 0-9, thick bubbly letters with wavy edges, flowers and stars. Black SVG + PNG.",
+      "keywords": [
+        "retro groovy alphabet svg",
+        "groovy alphabet svg",
+        "retro alphabet svg bundle",
+        "groovy letters svg",
+        "alphabet svg for cricut",
+        "groovy alphabet svg for silhouette",
+        "retro letter svg",
+        "bubbly alphabet svg",
+        "groovy svg letters",
+        "alphabet cut files",
+        "retro groovy letters",
+        "svg alphabet bundle"
+      ],
+      "included": [
+        "62 SVGs (600 x 600 canvas)",
+        "62 PNGs (transparent background, 3000 x 3000 px)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/retro-groovy-alphabet-cover.png"
+      ],
+      "previews": [
+        "assets/previews/retro-groovy-alphabet/preview-1.jpg",
+        "assets/previews/retro-groovy-alphabet/preview-2.jpg",
+        "assets/previews/retro-groovy-alphabet/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "subscriptions-bills-tracker-2027",
+      "name": "Subscriptions & Bills Tracker Spreadsheet 2027",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 8,
+      "image": "assets/subscriptions-bills-tracker-2027-cover.png",
+      "file": "ZIP with 1 XLSX workbook (13 tabs: 12 monthly tabs + Summary, 152 formulas) + 2-page quick-start PDF guide + README",
+      "payhip_key": "pXgJm",
+      "buy_type": "embed",
+      "description": "Keep every subscription and bill in one place for the whole of 2027. This spreadsheet gives you 12 monthly tabs, January to December, plus a Summary tab that adds everything up for the year. Each monthly tab has columns for the name, category, due day, amount in dollars, a Paid marker, and notes, with automatic totals for the month: total due, total paid, and what is still to pay. The Summary tab shows a month-by-month table, yearly totals, the average, highest and lowest month, and a flag for any month that still has unpaid items. It also breaks your yearly spend down by category, so you can see what streaming, housing, utilities and the rest cost you over a year. The file works in Excel and Google Sheets, uses no macros, and comes with a two-page quick-start guide. Every monthly tab is filled with labelled sample rows so you can see how the totals work before replacing them with your own subscriptions and bills. Please note: due days are capped at 28 so the same number works in every month, including February — a bill genuinely due on the 29th–31st must be entered as the 28th or noted in Notes. Category totals on the Summary tab match category names exactly; a buyer who renames a category must use the same spelling everywhere. Amounts are in USD only. This tracker is not financial advice. All sample rows are labelled sample data — replace them with your own subscriptions and bills.",
+      "short": "Track every subscription and bill in 2027 with 12 monthly tabs and a yearly summary: totals, paid and unpaid amounts, and spend by category in Excel & Sheets.",
+      "seo_title": "Subscriptions & Bills Tracker Spreadsheet 2027",
+      "meta": "Track every subscription and bill in 2027 with 12 monthly tabs and a yearly summary: totals, paid and unpaid amounts, and spend by category in Excel & Sheets.",
+      "keywords": [
+        "subscriptions tracker spreadsheet",
+        "bills tracker spreadsheet",
+        "subscription tracker Excel",
+        "bills tracker Excel",
+        "monthly bills spreadsheet",
+        "subscription tracker Google Sheets",
+        "bills tracker 2027",
+        "subscription spreadsheet",
+        "household bills tracker",
+        "track subscriptions spreadsheet",
+        "yearly bills tracker",
+        "finance tracker spreadsheet"
+      ],
+      "included": [
+        "1 XLSX workbook (13 tabs: 12 monthly tabs + Summary, 152 formulas)",
+        "2-page quick-start PDF guide",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/subscriptions-bills-tracker-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/subscriptions-bills-tracker-2027/preview-1.jpg",
+        "assets/previews/subscriptions-bills-tracker-2027/preview-2.jpg"
       ],
       "badge": null
     }

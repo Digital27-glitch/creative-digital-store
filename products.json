@@ -91,7 +91,7 @@
       "meta": "Hand-lettered script alphabet artwork: individual letter SVGs and monogram frames for Cricut, invitations and gifts. Letter artwork, not a font.",
       "alt": "Fonts — hand-lettered script alphabet artwork",
       "image": "assets/categories/fonts.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "patterns",
@@ -111,7 +111,7 @@
       "meta": "T-shirt mockups: flat lay, folded and hanger shots of a plain unbranded tee, with transparent placement overlays for Canva & Photoshop.",
       "alt": "Mockups — flat-lay t-shirt mockups",
       "image": "assets/categories/mockups.jpg",
-      "product_count": 8
+      "product_count": 9
     },
     {
       "slug": "social-media",
@@ -151,7 +151,7 @@
       "meta": "Original mini-courses: written PDF lessons + printable worksheets — no video. Learn planning, spreadsheets and selling digital products.",
       "alt": "Courses — original PDF mini-courses",
       "image": "assets/categories/courses.jpg",
-      "product_count": 11
+      "product_count": 12
     },
     {
       "slug": "kids",
@@ -9352,6 +9352,136 @@
         "assets/previews/autumn-kids-storybook/preview-1.jpg",
         "assets/previews/autumn-kids-storybook/preview-2.jpg",
         "assets/previews/autumn-kids-storybook/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "tumbler-mockups",
+      "name": "Tumbler Mockup Pack — 20 Studio Mockups",
+      "category": "mockups",
+      "category_label": "Mockups",
+      "price": 7,
+      "image": "assets/tumbler-mockups-cover.png",
+      "file": "ZIP with 20 JPG mockups (2200 x 2200 px, 300 DPI) + 20 transparent PNG placement overlays + 2-page how-to PDF + README",
+      "payhip_key": "83Vrm",
+      "buy_type": "embed",
+      "description": "Show your tumbler designs on a tall straight tumbler with a lid and a bent straw, in 20 studio mockups across 8 scenes: a plain studio wall, a wooden desk, a coffee table, a sofa, a window with daylight, a bookshelf, a flat lay with a coffee cup, and a flat lay on a bed. The tumblers come in black, white, navy, sage, blush and graphite, with straws in cream, white, gold, terracotta, navy and sage. Some are shown straight on, some at a slight three-quarter angle, one is a large close-up, and four are flat-lay views with the tumbler lying on its side. Every mockup comes with a matching transparent PNG overlay that marks the front design panel with a dashed outline and corner marks, so you can place your design exactly in Canva or Photoshop with the included 2-page guide. The mockups are flat vector-style illustrations drawn in code, not pictures of a real tumbler, and the design art inside each panel is plain abstract art you can replace with your own. No year is printed anywhere, so the pack works every year. Always check your design on a real tumbler before you publish it. Please note: the mockups are flat vector-style illustrations drawn in code — not photos of a real tumbler and not AI-generated. The 20 files are built from 8 base scenes, not 20 separate shoots. No live device test was done; the guide tells buyers to check their design on a real tumbler before publishing. The three-quarter angle is a slight shear, not true perspective, and the flat-lay design panel is a wide short rectangle, not the tall panel of the upright views.",
+      "short": "20 studio tumbler mockups with placement overlays: tall straight tumblers with lids and straws in 6 colours, 8 scenes, straight-on, close-up and flat-lay views.",
+      "seo_title": "Tumbler Mockup Pack – 20 Studio Tumbler Mockups",
+      "meta": "20 studio tumbler mockups with placement overlays: tall straight tumblers with lids and straws in 6 colours, 8 scenes, straight-on, close-up and flat-lay views.",
+      "keywords": [
+        "tumbler mockup pack",
+        "tumbler mockup with straw",
+        "straight tumbler mockup",
+        "tumbler design mockup",
+        "tumbler mockup png overlay",
+        "sublimation tumbler mockup",
+        "20 oz tumbler mockup",
+        "tumbler mockup for Etsy",
+        "tumbler product mockup",
+        "flat lay tumbler mockup",
+        "tumbler mockup bundle",
+        "drink tumbler mockup"
+      ],
+      "included": [
+        "20 JPG mockups (2200 x 2200 px, 300 DPI)",
+        "20 transparent PNG placement overlays",
+        "2-page how-to PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/tumbler-mockups-cover.png"
+      ],
+      "previews": [
+        "assets/previews/tumbler-mockups/preview-1.jpg",
+        "assets/previews/tumbler-mockups/preview-2.jpg",
+        "assets/previews/tumbler-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "facebook-marketing-beginners",
+      "name": "Facebook Marketing for Beginners — 12-Lesson PDF Course",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/facebook-marketing-beginners-cover.png",
+      "file": "ZIP with 17-page main PDF (12 lessons + glossary + pre-launch checklist) + 4-page worksheets PDF (6 worksheets) + README",
+      "payhip_key": "9rIM6",
+      "buy_type": "embed",
+      "description": "Learn Facebook marketing from scratch with a practical TEXT/PDF course — written lessons you read, with NO video lessons at all. Twelve lessons take you from a brand-new Page to a steady routine that brings people to your posts, your shop or your blog. You will set up a clear Page, understand how the News Feed chooses what to show, find your niche and audience, choose content pillars and plan your week, film short videos with your phone, write hooks that win the first 3 seconds, find and grow in Facebook Groups, write captions, hashtags and posting times, go live, and understand Facebook Shop and affiliate basics in general terms. The analytics lesson explains your numbers with a worked example using clearly labelled made-up numbers, and the final lesson covers the most common beginner mistakes and a 4-week action plan. Every lesson ends with a short practice task, and six printable worksheets help you plan your Page, niche, pillars, posts and captions. No experience is needed, and the course makes no promises about income, sales or results. This is an independent teaching guide, not affiliated with or endorsed by Facebook, and it includes no screenshots of the Facebook interface. Please note: this is a TEXT/PDF course — there are no video lessons and no screenshots of the Facebook interface. The worked analytics example uses labelled made-up numbers; check Facebook for current figures. The course makes no promises about income, sales or results, and is not affiliated with or endorsed by Facebook. Lesson 10 covers Shop and affiliate basics in general terms only. Worksheet 6's 4-week tracker table splits across pages 3 and 4 with a repeated header.",
+      "short": "Learn Facebook marketing from scratch: 12 lessons on the News Feed, niche, pillars, filming, hooks, Groups, captions, live and Shop. Text/PDF course, no video.",
+      "seo_title": "Facebook Marketing for Beginners: 12-Lesson PDF Course",
+      "meta": "Learn Facebook marketing from scratch: 12 lessons on the News Feed, niche, pillars, filming, hooks, Groups, captions, live and Shop. Text/PDF course, no video.",
+      "keywords": [
+        "facebook marketing for beginners",
+        "facebook course pdf",
+        "learn facebook marketing",
+        "facebook page setup",
+        "facebook news feed",
+        "facebook groups marketing",
+        "facebook captions hashtags",
+        "facebook hooks",
+        "facebook shop basics",
+        "facebook analytics basics",
+        "facebook marketing pdf course",
+        "facebook for small business"
+      ],
+      "included": [
+        "17-page main PDF (12 lessons + glossary + pre-launch checklist)",
+        "4-page worksheets PDF (6 worksheets)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/facebook-marketing-beginners-cover.png"
+      ],
+      "previews": [
+        "assets/previews/facebook-marketing-beginners/preview-1.jpg",
+        "assets/previews/facebook-marketing-beginners/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "watercolor-botanical-alphabet",
+      "name": "Watercolor Botanical Alphabet SVG Pack — 62 Letters",
+      "category": "fonts",
+      "category_label": "Fonts",
+      "price": 7,
+      "image": "assets/watercolor-botanical-alphabet-cover.png",
+      "file": "ZIP with 62 SVGs (600 x 600 canvas) + 62 PNGs (transparent, 3000 x 3000 px) + 2-page contact-sheet PDF + README",
+      "payhip_key": "KuVqP",
+      "buy_type": "embed",
+      "description": "62 serif letters for Cricut and Silhouette: A to Z in capitals, a to z in lowercase, and the digits 0 to 9. Each black silhouette wears a botanical accent — a five-petal daisy, a curling vine with leaves, or a short sprig — and lowercase i and j have a flower in place of the dot. Every letter is a separate SVG cut file with a transparent PNG at 3000 by 3000 pixels. Spell names, banners and titles one letter at a time, then recolour the single black layer to any colour. Soft sage, dusty rose, terracotta, lavender and dusty blue suit the style. One shared size scale — capitals taller than lowercase — with every letter centred in its own canvas, so they line up when resized the same way. A two-page contact sheet shows all 62 letters. Note: these letters are artwork, not an installable font — no installable file is included, so place each letter by hand. Flat vector-style art in a watercolor palette, drawn in code, not real watercolor paint; no live cut test has been performed. Cut at 4 inches or larger, so thin vine stems do not tear. No year is printed anywhere. Please note: these letters are artwork, NOT an installable font — no TTF, OTF, EPS or DXF file is included. The art is flat vector-style art in a watercolor palette, drawn in code, not hand-drawn and not real watercolor paint. No live Cricut/Silhouette cut test was done; cut at 4 inches or larger because vine stems are thin. Noto Serif Display's O, o, 0, 6 and 9 keep a slightly pointed bottom. There is no kerning or baseline file — letters are placed side by side by hand.",
+      "short": "62 watercolor botanical alphabet SVG cut files for Cricut and Silhouette: A-Z, a-z and 0-9, serif letters with leaves, flowers and vines. Black SVG + PNG.",
+      "seo_title": "Watercolor Botanical Alphabet SVG Pack – 62 Letters",
+      "meta": "62 watercolor botanical alphabet SVG cut files for Cricut and Silhouette: A-Z, a-z and 0-9, serif letters with leaves, flowers and vines. Black SVG + PNG.",
+      "keywords": [
+        "watercolor botanical alphabet svg",
+        "botanical alphabet svg",
+        "watercolor alphabet svg",
+        "floral alphabet svg",
+        "botanical letters svg",
+        "alphabet svg for cricut",
+        "floral alphabet svg for silhouette",
+        "watercolor letters svg bundle",
+        "botanical svg letters",
+        "leafy alphabet svg",
+        "flower alphabet svg cut files",
+        "svg alphabet bundle"
+      ],
+      "included": [
+        "62 SVGs (600 x 600 canvas)",
+        "62 PNGs (transparent background, 3000 x 3000 px)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/watercolor-botanical-alphabet-cover.png"
+      ],
+      "previews": [
+        "assets/previews/watercolor-botanical-alphabet/preview-1.jpg",
+        "assets/previews/watercolor-botanical-alphabet/preview-2.jpg",
+        "assets/previews/watercolor-botanical-alphabet/preview-3.jpg"
       ],
       "badge": null
     }

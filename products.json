@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 12
+      "product_count": 13
     },
     {
       "slug": "colorful-prints",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 10
+      "product_count": 11
     },
     {
       "slug": "spreadsheets",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 9
+      "product_count": 10
     },
     {
       "slug": "cards-stationery",
@@ -5460,6 +5460,138 @@
         "assets/previews/easter-cards/preview-1.jpg",
         "assets/previews/easter-cards/preview-2.jpg",
         "assets/previews/easter-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-svg-bundle",
+      "name": "Summer SVG Bundle — 22 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/summer-svg-bundle-cover.png",
+      "file": "ZIP with 22 SVG + 22 PNG (3000×3000) + 2-page contact-sheet PDF + README",
+      "payhip_key": "F3GpR",
+      "buy_type": "embed",
+      "description": "Fill your summer crafts with 22 single-colour black SVG cut files, each with a matching transparent PNG at 3000 by 3000 pixels. The set covers the whole season: a sun, sunglasses, a beach umbrella, a beach ball, an ice cream cone, a popsicle with a bite taken out, a watermelon slice, a lemonade glass with a straw and lemon slice, a palm tree, a starfish, a seashell, a crab, a surfboard, flip-flops, a sailboat, a pineapple, a sunflower, a picnic basket, a camping tent and a bonfire, plus 'Hello Summer' and 'Summer Vibes' lettering drawn as true vector outlines. Every design is one solid black layer, so it recolours in one click in Cricut Design Space or Silhouette Studio and cuts cleanly on vinyl, heat-transfer vinyl, cardstock and sticker paper. The PNGs work for print-and-cut, sublimation mock-ups, cards and party printables. No year is printed on any design, so the bundle works every summer. Perfect for T-shirts, mugs, beach bags, party decorations, greeting cards and scrapbooks. Please note: no live Cricut/Silhouette cut test was performed. SVG and PNG only — no EPS or DXF files. The designs are flat programmatic vector silhouettes, not hand-drawn artwork. A few designs cut as separate pieces: the beach ball cuts as three panels, the flip-flop straps are cut-out holes, and the watermelon flesh is a separate piece from the rind.",
+      "short": "22 summer SVG cut files for Cricut and Silhouette: sun, sunglasses, beach umbrella, beach ball, ice cream cone, popsicle, watermelon and lemonade glass.",
+      "seo_title": "Summer SVG Bundle – 22 Cut Files for Cricut",
+      "meta": "22 summer SVG cut files for Cricut and Silhouette: sun, sunglasses, beach umbrella, beach ball, ice cream cone, popsicle, watermelon and lemonade glass.",
+      "keywords": [
+        "summer svg bundle",
+        "summer cut files for cricut",
+        "beach svg bundle",
+        "summer svg for cricut",
+        "popsicle svg",
+        "watermelon svg",
+        "sunflower svg",
+        "crab svg",
+        "sailboat svg",
+        "summer vibes svg",
+        "hello summer svg",
+        "summer svg files for silhouette"
+      ],
+      "included": [
+        "22 SVG cut files (600×600 viewBox, single-colour black)",
+        "22 matching transparent PNGs (3000×3000, RGBA)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/summer-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-svg-bundle/preview-1.jpg",
+        "assets/previews/summer-svg-bundle/preview-2.jpg",
+        "assets/previews/summer-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "mothers-day-activity-pack",
+      "name": "Mother's Day Activity Pack for Kids — 24 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/mothers-day-activity-pack-cover.png",
+      "file": "ZIP with 24-page A4 PDF + 24-page US Letter PDF + 2 colouring JPGs (300 DPI) + README",
+      "payhip_key": "zU8Ea",
+      "buy_type": "embed",
+      "description": "Make Mother's Day extra special with this 24-page printable activity pack for children aged 4 to 8. Inside are two mazes, two word searches, two colouring pages, connect-the-dots, spot the difference, tracing, counting, a matching game, I Spy, bingo, a word scramble, colour by number, odd one out, finish the pattern, and a fill-in letter to Mom — plus an answer key for parents and a Super Star certificate to finish. Every page is filled with flowers, hearts, teacups, sunflowers, birds, gifts, and butterflies, with \"I Love Mom\" and \"Best Mom\" lettering to colour. The two colouring pages are also included as separate 300 DPI JPGs for easy printing, and you get both A4 and US Letter PDFs so it prints perfectly anywhere. No year is printed anywhere, so the pack works every Mother's Day, and there are no pictures of people and nothing scary. Just print at home, hand your child some crayons, and let them make something Mom will treasure. Please note: the artwork is simple programmatic line art, not hand-drawn. The pack has not been play-tested by a real child. Word-search words run across, down or diagonally only — no backwards words. There are no pictures of people.",
+      "short": "A 24-page Mother's Day activity pack for ages 4–8: mazes, word searches, colouring, connect-the-dots, spot the difference, I Spy, bingo and a letter to Mom.",
+      "seo_title": "Mother's Day Activity Pack for Kids – 24 Pages",
+      "meta": "A 24-page Mother's Day activity pack for ages 4–8: mazes, word searches, colouring, connect-the-dots, spot the difference, I Spy, bingo and a letter to Mom.",
+      "keywords": [
+        "mother's day activity pack",
+        "mother's day printables for kids",
+        "mother's day coloring pages",
+        "mother's day word search",
+        "mother's day maze for kids",
+        "mother's day bingo",
+        "mother's day activity book",
+        "printable mother's day gift",
+        "mother's day crafts for kids",
+        "i spy mother's day",
+        "mother's day connect the dots",
+        "mother's day certificate"
+      ],
+      "included": [
+        "24-page A4 PDF",
+        "24-page US Letter PDF",
+        "2 colouring JPGs (300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/mothers-day-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/mothers-day-activity-pack/preview-1.jpg",
+        "assets/previews/mothers-day-activity-pack/preview-2.jpg",
+        "assets/previews/mothers-day-activity-pack/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "eid-al-adha-coloring-pages",
+      "name": "Eid al-Adha Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/eid-al-adha-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480×3508, 300 DPI) + 25-page A4 PDF + 25-page US Letter PDF + README",
+      "payhip_key": "EhTRI",
+      "buy_type": "embed",
+      "description": "Celebrate Eid al-Adha with 25 printable colouring pages made for kids and families. The set is full of festive animals: a cute sheep, a lamb wearing a flower crown, a goat with a bow, and a camel with a patterned saddle blanket, plus a page with all three animals together. There are mosques with domes and minarets, a mosque at night under a crescent moon, lanterns, a crescent moon with stars, gift boxes under bunting, balloons, a date palm with a bowl of dates, a teapot with cups, a prayer mat, a star mandala, geometric tiles, an arch window, a henna-style floral pattern and an Eid feast table with dates and sweets. Four pages have big outline words to colour in: \"Eid Mubarak\", \"Happy Eid\", \"Eid al-Adha\" and \"Blessed Eid\", all in Latin script. Every page is a black outline on white, ready to print. The art is festive Islamic art only: no images of people, no religious text or verses and no Arabic calligraphy, and no date or year is printed on any page, so the set works every Eid al-Adha. Print the whole set from the A4 or US Letter PDF, or print single JPG pages. Please note: the artwork is simple programmatic line art drawn with PIL, not hand-drawn illustration. Some pages are intentionally simple, and overlapping outlines are part of the style. The US Letter PDF is the A4 artwork resized, so margins differ slightly. The pages have not been tested by physical printing.",
+      "short": "25 Eid al-Adha colouring pages: cute sheep, lambs, goats and camels, mosques, lanterns, gift boxes, balloons, dates, teapots and four colour-in greeting pages.",
+      "seo_title": "Eid al-Adha Coloring Pages – 25 Printable Pages",
+      "meta": "25 Eid al-Adha colouring pages: cute sheep, lambs, goats and camels, mosques, lanterns, gift boxes, balloons, dates, teapots and four colour-in greeting pages.",
+      "keywords": [
+        "eid al-adha coloring pages",
+        "eid coloring pages for kids",
+        "sheep coloring page",
+        "eid al-adha printable",
+        "islamic coloring pages",
+        "eid mubarak coloring page",
+        "camel coloring page",
+        "mosque coloring page",
+        "eid activities for kids",
+        "printable eid coloring book",
+        "lamb coloring page",
+        "eid al-adha kids activity"
+      ],
+      "included": [
+        "25 JPGs (2480×3508 px, 300 DPI)",
+        "25-page A4 PDF",
+        "25-page US Letter PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/eid-al-adha-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/eid-al-adha-coloring-pages/preview-1.jpg",
+        "assets/previews/eid-al-adha-coloring-pages/preview-2.jpg",
+        "assets/previews/eid-al-adha-coloring-pages/preview-3.jpg"
       ],
       "badge": null
     }

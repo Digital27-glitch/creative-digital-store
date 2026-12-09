@@ -21,7 +21,7 @@
       "meta": "Printable boho wall art: coordinated poster sets in 5 print sizes at 300 DPI. Terracotta, sage and sand botanical prints for your gallery wall.",
       "alt": "Colorful Prints — boho printable wall art posters",
       "image": "assets/categories/colorful-prints.jpg",
-      "product_count": 13
+      "product_count": 14
     },
     {
       "slug": "planners",
@@ -61,7 +61,7 @@
       "meta": "Ebooks and digital books: Echo of the Mountain, a contemporary romance and cross-cultural family saga set in Morocco's Atlas Mountains and Marrakech.",
       "alt": "Books & eBooks — Echo of the Mountain novel",
       "image": "assets/categories/books.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "stickers",
@@ -111,7 +111,7 @@
       "meta": "T-shirt mockups: flat lay, folded and hanger shots of a plain unbranded tee, with transparent placement overlays for Canva & Photoshop.",
       "alt": "Mockups — flat-lay t-shirt mockups",
       "image": "assets/categories/mockups.jpg",
-      "product_count": 4
+      "product_count": 5
     },
     {
       "slug": "social-media",
@@ -151,7 +151,7 @@
       "meta": "Original mini-courses: written PDF lessons + printable worksheets — no video. Learn planning, spreadsheets and selling digital products.",
       "alt": "Courses — original PDF mini-courses",
       "image": "assets/categories/courses.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "kids",
@@ -7323,6 +7323,177 @@
         "assets/previews/bridal-shower-kit/preview-1.jpg",
         "assets/previews/bridal-shower-kit/preview-2.jpg",
         "assets/previews/bridal-shower-kit/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "easter-bunny-storybook",
+      "name": "Easter Kids Storybook: The Bunny Who Lost His Basket",
+      "category": "books",
+      "category_label": "Books & eBooks",
+      "price": 6,
+      "image": "assets/easter-bunny-storybook-cover.png",
+      "file": "ZIP with 15-page US Letter PDF + README",
+      "payhip_key": "38OlS",
+      "buy_type": "embed",
+      "description": "Hop into spring with Milo the bunny and his basket of eggs. On the morning of the spring egg hunt, Milo paints ten eggs in red, blue, yellow and pink, puts on his blue scarf and hops out into the sunshine. He hides a red egg behind a tall red tulip, a blue egg beside a yellow one, a yellow egg under a white daisy, and a pink egg behind a stone. By the pond he meets Daisy the duckling, and they splash and chase butterflies until he forgets his basket. When he hops back to the tulip patch, his basket is gone, so he searches under every tulip and behind every stone. A little yellow chick by the big oak tree has kept the basket safe. Milo counts his eggs, gives the chick a pink egg as a thank-you, and hops home with a new friend. The 15-page US Letter PDF has 12 colour story pages, a Colour the Bunny page, and a Draw Your Own Bunny page with a dotted starter and three fill-in lines. The artwork is original flat vector-style art drawn in code. No year is printed anywhere, so it works every Easter. Personal use. Please note: the illustrations are programmatic flat vector-style art drawn in code, not hand-drawn and not photographs. Milo is one reusable drawing with happy, worried and sad face variants, not 12 individually drawn poses. The story says Milo paints ten eggs, but only four hiding places are shown in the story pages; the rest are understood to be in the basket. No live print test was done.",
+      "short": "A printable Easter storybook for ages 4-8: Milo the bunny paints ten eggs, loses his basket by the pond, and finds it again with help from a yellow chick.",
+      "seo_title": "Easter Kids Storybook – The Bunny Who Lost His Basket",
+      "meta": "A printable Easter storybook for ages 4-8: Milo the bunny paints ten eggs, loses his basket by the pond, and finds it again with help from a yellow chick.",
+      "keywords": [
+        "easter storybook printable",
+        "easter bunny storybook",
+        "easter storybook for kids",
+        "printable easter storybook",
+        "bunny storybook printable",
+        "easter books for kids",
+        "easter bedtime story printable",
+        "spring storybook for kids",
+        "easter egg hunt story",
+        "bunny story for preschoolers",
+        "printable storybook for kids",
+        "easter colouring storybook"
+      ],
+      "included": [
+        "15-page US Letter PDF (cover + 12 story pages + colouring page + draw-your-own page)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/easter-bunny-storybook-cover.png"
+      ],
+      "previews": [
+        "assets/previews/easter-bunny-storybook/preview-1.jpg",
+        "assets/previews/easter-bunny-storybook/preview-2.jpg",
+        "assets/previews/easter-bunny-storybook/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "pinterest-marketing-beginners",
+      "name": "Pinterest Marketing for Beginners — 12-Lesson PDF Course",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/pinterest-marketing-beginners-cover.png",
+      "file": "ZIP with main PDF (21 pages) + worksheets PDF (4 pages) + README",
+      "payhip_key": "KA57m",
+      "buy_type": "embed",
+      "description": "This is a TEXT / PDF course — NO video. Pinterest Marketing for Beginners is a 12-lesson written course that takes you from a brand-new profile to a steady stream of traffic to your shop or blog. It covers what Pinterest is and what it is not, setting up a clear searchable profile, boards that make sense, pins that get saved, idea pins that build trust and followers, keywords and Pinterest SEO, designing pins that stop the scroll, scheduling and staying consistent, reading your analytics, driving traffic to your shop or blog, the most common beginner mistakes, and a 4-week action plan. Every lesson ends with a short practice task, and six worksheets help you set up your profile, plan boards and pins, find keywords, track analytics and follow your four weeks. This is an independent guide, not affiliated with or endorsed by Pinterest, with no screenshots of any platform interface and no promises of sales or income. All fee, price and statistic figures are labelled examples with made-up numbers — check Pinterest for current figures before you rely on them. Please note: this is a TEXT / PDF course with NO video lessons and no screenshots of any platform interface. All fee, price and statistic figures are labelled made-up examples; check Pinterest for current figures before relying on them. The course is an independent guide, not affiliated with or endorsed by Pinterest, and makes no promises of sales or income.",
+      "short": "Learn Pinterest marketing in 12 written lessons: profiles, boards, pins, idea pins, keywords, design, scheduling and analytics — text/PDF course, no video.",
+      "seo_title": "Pinterest Marketing for Beginners – PDF Course, No Video",
+      "meta": "Learn Pinterest marketing in 12 written lessons: profiles, boards, pins, idea pins, keywords, design, scheduling and analytics — text/PDF course, no video.",
+      "keywords": [
+        "pinterest marketing for beginners",
+        "pinterest marketing course pdf",
+        "how to use pinterest for business",
+        "pinterest seo guide",
+        "pinterest marketing for etsy sellers",
+        "pinterest pins that get clicks",
+        "pinterest for bloggers",
+        "pinterest traffic course",
+        "idea pins guide",
+        "pinterest board ideas",
+        "pinterest marketing pdf",
+        "how to grow on pinterest"
+      ],
+      "included": [
+        "Main PDF (21 pages, 12 lessons + glossary appendix + pre-launch checklist)",
+        "Worksheets PDF (4 pages, 6 worksheets)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/pinterest-marketing-beginners-cover.png"
+      ],
+      "previews": [
+        "assets/previews/pinterest-marketing-beginners/preview-1.jpg",
+        "assets/previews/pinterest-marketing-beginners/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "book-mockups",
+      "name": "Book Mockup Pack — 20 Studio Mockups",
+      "category": "mockups",
+      "category_label": "Mockups",
+      "price": 7,
+      "image": "assets/book-mockups-cover.png",
+      "file": "ZIP with 20 JPGs (2200×2200, 300 DPI) + 20 PNG overlays + 2-page how-to PDF + README",
+      "payhip_key": "Mch6g",
+      "buy_type": "embed",
+      "description": "Show off your book cover with 20 studio mockup illustrations made for authors and sellers. The pack shows a generic unbranded hardcover-style book with a spine and page edges in ten colours — navy, terracotta, cream, sage, mustard, black, blush, teal, wine and forest green — across eight scenes: a plain studio wall, a wooden desk, a bookshelf, a coffee table, a bedside table with a lamp, a reading chair, a window, and a flat lay with glasses and a coffee cup. Some books face straight on, some sit at a slight three-quarter angle, one is a close-up and two lie flat, so you can pick the view that suits your listing. Every mockup comes with a matching transparent placement overlay that marks the front cover with a dashed outline and corner marks, and a two-page guide shows the steps in Canva and Photoshop. The cover art inside each book is plain abstract art with no real title or author name, ready to be replaced with your own cover. The mockups are original flat vector-style illustrations drawn in code, not pictures of a real book. No year is printed anywhere, so the pack works every year. Personal use. Please note: these are programmatic PIL illustrations, not photographs and not AI-generated. The 20 files are variations on 8 base scenes, not 20 separate shoots. The three-quarter angle is a slight shear of the flat cover, not true perspective. No live print test was done; the guide advises making one real test print before selling.",
+      "short": "20 book mockup illustrations for authors: hardcover-style books in navy, terracotta, cream, sage and mustard across 8 scenes, with placement overlays.",
+      "seo_title": "Book Mockup Pack – 20 Studio Mockups",
+      "meta": "20 book mockup illustrations for authors: hardcover-style books in navy, terracotta, cream, sage and mustard across 8 scenes, with placement overlays.",
+      "keywords": [
+        "book mockup",
+        "book cover mockup",
+        "book mockup template",
+        "ebook cover mockup",
+        "paperback mockup",
+        "hardcover mockup",
+        "book cover mockup for authors",
+        "book mockup canva",
+        "book marketing mockup",
+        "book cover mockup template",
+        "book mockup pack",
+        "author book mockup"
+      ],
+      "included": [
+        "20 JPGs (2200×2200 px, 300 DPI)",
+        "20 transparent PNG placement overlays",
+        "2-page how-to PDF (Canva + Photoshop)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/book-mockups-cover.png"
+      ],
+      "previews": [
+        "assets/previews/book-mockups/preview-1.jpg",
+        "assets/previews/book-mockups/preview-2.jpg",
+        "assets/previews/book-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "motivational-wall-art",
+      "name": "Motivational Wall Art — 8 Posters",
+      "category": "colorful-prints",
+      "category_label": "Colorful Prints",
+      "price": 6,
+      "image": "assets/motivational-wall-art-cover.png",
+      "file": "ZIP with 40 JPGs (8 designs × 5 sizes, 300 DPI) + 8 PDFs + README",
+      "payhip_key": "9YQwb",
+      "buy_type": "embed",
+      "description": "Fill your walls with encouragement with 8 motivational wall art posters in bright, cheerful colours. The set includes a sunrise over rolling hills that says Dream Big, Start Small; snow-capped mountain peaks with Keep Going; a big gold star under a night sky with Reach For The Stars; layered ocean waves with Progress Over Perfection; a growing plant in a terracotta pot with Small Steps Every Day; bold geometric shapes with Believe In Yourself; a rainbow with a heart that says Do It With Heart; and a crescent moon over dark hills with Today Is Your Day. Every line is original, written for this set, with no quoted or attributed sayings. Each poster comes in five sizes at 300 DPI, so it fits the frames you already own, and eight ready-to-print US Letter PDFs are included. The artwork is original flat vector-style art drawn in code. Print at home on cardstock or matte photo paper and hang them in the bedroom, the home office, the classroom or the kids' room for a daily reminder to keep going. Personal use. Please note: the artwork is flat code-drawn vector-style art, not hand-drawn or photographic. Native 300 DPI print sizes only (8×10 / 8×10.7 / 8×12 / 8.3×11.7 / 8.5×11 in); larger frames are ratio guidance only. No live print test was done.",
+      "short": "8 motivational wall art posters in bright colours: sunrise, mountains, stars, ocean waves, a growing plant, geometric shapes, a rainbow and a crescent moon.",
+      "seo_title": "Motivational Wall Art – 8 Inspiring Posters",
+      "meta": "8 motivational wall art posters in bright colours: sunrise, mountains, stars, ocean waves, a growing plant, geometric shapes, a rainbow and a crescent moon.",
+      "keywords": [
+        "motivational wall art",
+        "motivational wall art printable",
+        "inspirational wall art printable",
+        "motivational posters printable",
+        "positive wall art printable",
+        "inspirational posters for office",
+        "dream big wall art",
+        "keep going poster",
+        "believe in yourself poster",
+        "rainbow wall art printable",
+        "crescent moon wall art",
+        "classroom motivational posters"
+      ],
+      "included": [
+        "40 JPGs (8 designs × 5 sizes, 300 DPI)",
+        "8 PDFs (US Letter, 1 page each)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/motivational-wall-art-cover.png"
+      ],
+      "previews": [
+        "assets/previews/motivational-wall-art/preview-1.jpg",
+        "assets/previews/motivational-wall-art/preview-2.jpg",
+        "assets/previews/motivational-wall-art/preview-3.jpg"
       ],
       "badge": null
     }

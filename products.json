@@ -71,7 +71,7 @@
       "meta": "Digital planner stickers for GoodNotes & Notability: 300 functional PNG stickers with transparent backgrounds, plus printable sheets. Instant download.",
       "alt": "Stickers — digital planner sticker packs",
       "image": "assets/categories/stickers.jpg",
-      "product_count": 6
+      "product_count": 7
     },
     {
       "slug": "png-clip-art",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 13
+      "product_count": 14
     },
     {
       "slug": "spreadsheets",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 11
+      "product_count": 12
     },
     {
       "slug": "cards-stationery",
@@ -6201,6 +6201,137 @@
         "assets/previews/etsy-for-beginners/preview-1.jpg",
         "assets/previews/etsy-for-beginners/preview-2.jpg",
         "assets/previews/etsy-for-beginners/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "easter-stickers",
+      "name": "Easter Digital Stickers — 200 Stickers",
+      "category": "stickers",
+      "category_label": "Stickers",
+      "price": 5,
+      "image": "assets/easter-stickers-cover.png",
+      "file": "ZIP with 200 transparent PNGs (1200×1200) + 10-page US Letter sheets PDF + README",
+      "payhip_key": "pnldt",
+      "buy_type": "embed",
+      "description": "Hop into Easter with 200 cute digital stickers made for planners, journals, cards and crafts. The set is packed with spring favourites: smiling bunnies with long ears, bows and flower crowns, decorated Easter eggs in stripes, dots, zigzags, flowers and checks, fluffy yellow chicks hatching from cracked eggs, woolly lambs with bows, tulips in pots and bouquets, sunny daffodils, bunches of carrots, woven Easter baskets full of eggs and flowers, and colourful butterflies, some with a tiny bee friend. Twenty lettering badges say Happy Easter, Hop-py Easter, Egg-cited! and Happy Spring, so cards and planner pages are ready in seconds. Every sticker is a transparent PNG at 1200 by 1200 pixels, so it sits cleanly on any page in GoodNotes, Notability or Canva, and a 10-page printable sheet set with dashed cut guides is included for print-and-cut fun. The artwork is original flat vector-style art drawn in code, in soft pastel pink, lavender, mint, sky blue and sunny yellow, and no year is printed on any sticker, so the set works every Easter. Personal use. Please note: the artwork is programmatic flat vector-style illustration, not hand-drawn. Stickers are 1200×1200 pixels, not 2000×2000. The sheets embed 400 px JPEG thumbnails of the stickers rather than the full PNGs, so print quality at sheet scale is about 260 DPI. No physical print test or GoodNotes/Notability import test was done.",
+      "short": "200 Easter digital stickers: bunnies, decorated eggs, chicks, lambs, tulips, daffodils, carrots, baskets and butterflies, plus Happy Easter lettering badges.",
+      "seo_title": "Easter Digital Stickers – 200 Cute Stickers",
+      "meta": "200 Easter digital stickers: bunnies, decorated eggs, chicks, lambs, tulips, daffodils, carrots, baskets and butterflies, plus Happy Easter lettering badges.",
+      "keywords": [
+        "easter digital stickers",
+        "easter stickers for planners",
+        "cute easter stickers",
+        "bunny stickers",
+        "easter egg stickers",
+        "chick stickers",
+        "happy easter stickers",
+        "easter stickers goodnotes",
+        "easter printable stickers",
+        "spring stickers",
+        "easter basket stickers",
+        "tulip stickers"
+      ],
+      "included": [
+        "200 transparent PNG stickers (1200×1200, RGBA)",
+        "10-page US Letter sheets PDF (20 stickers per page, dashed cut guides)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/easter-stickers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/easter-stickers/preview-1.jpg",
+        "assets/previews/easter-stickers/preview-2.jpg",
+        "assets/previews/easter-stickers/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "autumn-coloring-pages",
+      "name": "Autumn Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/autumn-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480×3508, 300 DPI) + 25-page A4 PDF + 25-page US Letter PDF + README",
+      "payhip_key": "CyIqK",
+      "buy_type": "embed",
+      "description": "Fall into colouring with 25 printable autumn pages made for kids and families. The set is full of cosy fall days: a big maple leaf, an oak leaf with acorns, a big acorn, a pumpkin, a mushroom, a fox, a hedgehog, an owl on a branch, a squirrel holding an acorn, a big apple with a half apple, a wheat sheaf, a corn cob, a sunflower, a harvest lantern, a garden rake with a pile of leaves, a rain umbrella, a rain boot, a cosy scarf, a steaming coffee mug, an apple orchard tree with a basket of apples, a woodland deer, and a scarecrow. Two pages have big outline words to colour in: \"Hello Autumn\" and \"Happy Fall\". The grand finale brings it all together in one autumn woodland scene with a tree, a pumpkin, a fox, a mushroom and falling leaves. Every page is a black outline on white, ready to print, and no date or year is printed on any page, so the set works every autumn. Print the whole set from the A4 or US Letter PDF, or print single JPG pages. Please note: the pages are simple programmatic line art drawn with PIL, not hand-drawn illustration. Some pages are intentionally sparse. The US Letter PDF is the A4 artwork resized, so its margins differ slightly. No live print test was done.",
+      "short": "25 autumn colouring pages: maple leaf, oak leaf, acorn, pumpkin, mushroom, fox, hedgehog, owl, squirrel, apple, sunflower and two colour-in greeting pages.",
+      "seo_title": "Autumn Coloring Pages – 25 Printable Pages",
+      "meta": "25 autumn colouring pages: maple leaf, oak leaf, acorn, pumpkin, mushroom, fox, hedgehog, owl, squirrel, apple, sunflower and two colour-in greeting pages.",
+      "keywords": [
+        "autumn coloring pages",
+        "fall coloring pages for kids",
+        "autumn coloring pages printable",
+        "pumpkin coloring page",
+        "fox coloring page",
+        "hedgehog coloring page",
+        "owl coloring page",
+        "squirrel coloring page",
+        "maple leaf coloring page",
+        "autumn activities for kids",
+        "printable fall coloring book",
+        "scarecrow coloring page"
+      ],
+      "included": [
+        "25 JPGs (2480×3508, 300 DPI)",
+        "25-page A4 PDF",
+        "25-page US Letter PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/autumn-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/autumn-coloring-pages/preview-1.jpg",
+        "assets/previews/autumn-coloring-pages/preview-2.jpg",
+        "assets/previews/autumn-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "spring-kids-activity-pack",
+      "name": "Spring Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/spring-kids-activity-pack-cover.png",
+      "file": "ZIP with 40-page A4 PDF + 40-page US Letter PDF + 4 colouring JPGs (300 DPI) + README",
+      "payhip_key": "EgA1i",
+      "buy_type": "embed",
+      "description": "Keep children busy all spring with this 40-page printable activity pack for ages 4 to 8. It opens with four mazes — easy, medium, tricky and super tricky — where a bunny finds a tulip, a chick finds an egg, a lamb finds a butterfly and a ladybug finds a daffodil. Four word searches cover spring words, spring animals, spring fun and spring treats, and four colouring pages feature a bunny, a chick, a tulip and a ladybug. There are connect-the-dots, spot the difference with five differences in every picture, tracing, counting, matching games, two I Spy scenes, two spring bingo cards, a 12-item spring scavenger hunt to do outside, flower matching, a word scramble, colour by number, odd one out and finish the pattern. An answer key for parents and a Spring Star certificate complete the pack. No year is printed anywhere, so it works every spring. Print the whole pack or just the pages your child wants today, at home on A4 or US Letter paper. Please note: the artwork is simple programmatic line art drawn with PIL/ReportLab, not hand-drawn illustration, and the pack was not play-tested by a real child. Word searches run across, down and diagonally only — no backwards words.",
+      "short": "40-page spring activity pack for ages 4-8: 4 mazes, 4 word searches, colouring, connect-the-dots, spot the difference, I Spy, bingo and a scavenger hunt.",
+      "seo_title": "Spring Kids Activity Pack – 40 Printable Pages",
+      "meta": "40-page spring activity pack for ages 4-8: 4 mazes, 4 word searches, colouring, connect-the-dots, spot the difference, I Spy, bingo and a scavenger hunt.",
+      "keywords": [
+        "spring kids activity pack",
+        "spring printable activities for kids",
+        "spring colouring pages for kids",
+        "kids maze book printable",
+        "spring word search for kids",
+        "spring activity book ages 4-8",
+        "printable spring games for kids",
+        "spring bingo for kids",
+        "spring scavenger hunt printable",
+        "kids activity pack pdf",
+        "spring activity pack printable",
+        "flower matching game printable"
+      ],
+      "included": [
+        "40-page A4 PDF",
+        "40-page US Letter PDF",
+        "4 colouring JPGs (2480×3508, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/spring-kids-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/spring-kids-activity-pack/preview-1.jpg",
+        "assets/previews/spring-kids-activity-pack/preview-2.jpg",
+        "assets/previews/spring-kids-activity-pack/preview-3.jpg"
       ],
       "badge": null
     }

@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 17
+      "product_count": 18
     },
     {
       "slug": "colorful-prints",
@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 16
+      "product_count": 17
     },
     {
       "slug": "templates",
@@ -171,7 +171,7 @@
       "meta": "Printable Valentine's Day cards & gift tags: 12 half-fold greeting cards with inside messages and 12 gift tags, plus 24 individual 300 DPI PNGs. Print at home.",
       "alt": "Cards & Stationery — printable greeting cards and gift tags",
       "image": "assets/categories/cards-stationery.jpg",
-      "product_count": 27
+      "product_count": 28
     }
   ],
   "products": [
@@ -7626,6 +7626,133 @@
         "assets/previews/baby-shower-cards/preview-1.jpg",
         "assets/previews/baby-shower-cards/preview-2.jpg",
         "assets/previews/baby-shower-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "summer-party-kit",
+      "name": "Summer Party Printable Kit",
+      "category": "cards-stationery",
+      "category_label": "Cards & Stationery",
+      "price": 7,
+      "image": "assets/summer-party-kit-cover.png",
+      "file": "ZIP with 20-page PDF + 66 PNGs (300 DPI) + README",
+      "payhip_key": "7uVZS",
+      "buy_type": "embed",
+      "description": "Throw a sunny summer party with a complete printable party kit in coral, teal, sunny yellow, aqua and sand. It includes 2 fill-in invitations (one with a smiling sun, one with a palm tree), 24 banner flags spelling SUMMER PARTY plus 12 decorative flags, 24 cupcake toppers in 8 designs (sun, beach ball, ice cream, watermelon slice, lemonade, sunglasses, palm tree and starfish), 4 half-fold thank-you cards, 12 photo booth props (sunglasses, sun, Summer Party speech bubble, ice cream, watermelon slice, beach ball, lemonade, Let's Celebrate Summer! sign, palm tree, Have Fun! sign, starfish and flip-flops), 6 table signs (Welcome, Food Table, Dessert Table, Drinks Table, Games and Photo Booth), 24 gift tags and 2 party posters. The invitations leave guest name, date, time, place and host as blank lines to fill in by hand, and no year is printed anywhere, so the kit works for every summer party. Print the 20-page US Letter PDF at home on cardstock, cut along the dashed guides, and tape the flags to ribbon, the toppers to toothpicks and the props to sticks. Individual 300 DPI PNGs of every piece are included for printing singles. Personal use. Please note: the wording is printed into the designs and cannot be edited — fill-in lines are for handwriting. Gift tags are 8 PNGs (4 designs × 2 colourways; the third colourway is PDF-only). Buyer supplies string or ribbon, toothpicks and sticks. Not tested by physical printing. The art is flat programmatic art, not hand-drawn or photographic.",
+      "short": "Summer party printable kit with invitations, a SUMMER PARTY banner, cupcake toppers, thank-you cards, photo booth props, table signs, gift tags and posters.",
+      "seo_title": "Summer Party Printable Kit – Party Pack",
+      "meta": "Summer party printable kit with invitations, a SUMMER PARTY banner, cupcake toppers, thank-you cards, photo booth props, table signs, gift tags and posters.",
+      "keywords": [
+        "summer party printable kit",
+        "summer party decorations printable",
+        "summer party invitations printable",
+        "summer party banner printable",
+        "summer party cupcake toppers",
+        "summer party thank you cards printable",
+        "summer party photo booth props",
+        "summer party table signs printable",
+        "summer party gift tags printable",
+        "summer party printables",
+        "beach party printable decorations",
+        "lets celebrate summer party decor"
+      ],
+      "included": [
+        "20-page PDF (US Letter)",
+        "66 PNGs (300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/summer-party-kit-cover.png"
+      ],
+      "previews": [
+        "assets/previews/summer-party-kit/preview-1.jpg",
+        "assets/previews/summer-party-kit/preview-2.jpg",
+        "assets/previews/summer-party-kit/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "homeschool-planner-2027",
+      "name": "Homeschool Planner 2027-28",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/homeschool-planner-2027-cover.png",
+      "file": "ZIP with 41-page PDF",
+      "payhip_key": "dy2V9",
+      "buy_type": "embed",
+      "description": "Plan your whole homeschool year with this 41-page printable planner for August 2027 to July 2028. It opens with a year at a glance showing all twelve months and a school-year overview with the first day, last day, and day count of every month, plus blank tables for your family's own holidays, breaks, and important dates. The heart of the planner is sixteen undated weekly lesson plans, Monday to Friday across six subjects, with space for objectives, materials, and notes — print a fresh copy every week, all year long. Two child profiles record each child's subjects, goals, and strengths, and two unit planners help you build a unit from its big question to its assessment. Trackers cover attendance, grades and assessments, reading, field trips, curriculum and resources, supplies and budget, extracurricular activities, and daily chores and routines, with meeting and co-op notes, an end-of-year review, and lined notes pages to finish. Everything is blank and write-in, with no dates, holidays, or prices pre-filled, so it fits any family, any curriculum, and any schedule. Print at home on US Letter paper. Personal use. Please note: this planner is NOT hyperlinked and NOT fillable — print and write. Only 16 weekly lesson-plan pages are included; a full school year has about 36–40 weeks, so you reprint the weekly page. Child profiles, attendance and activity logs are sized for 2 children. No school-specific dates, holidays or prices are pre-filled.",
+      "short": "A 41-page printable homeschool planner for August 2027 to July 2028: 16 undated weekly lesson plans, attendance and grade trackers, a reading log, and more.",
+      "seo_title": "Homeschool Planner 2027-28 – 41 Printable Pages",
+      "meta": "A 41-page printable homeschool planner for August 2027 to July 2028: 16 undated weekly lesson plans, attendance and grade trackers, a reading log, and more.",
+      "keywords": [
+        "homeschool planner printable",
+        "homeschool planner 2027 2028",
+        "printable homeschool planner",
+        "homeschool lesson planner",
+        "weekly homeschool planner",
+        "homeschool organization printable",
+        "homeschool attendance tracker",
+        "homeschool reading log",
+        "homeschool unit planner",
+        "printable lesson plan template",
+        "homeschool curriculum planner",
+        "homeschool mom planner"
+      ],
+      "included": [
+        "41-page US Letter PDF"
+      ],
+      "gallery": [
+        "assets/homeschool-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/homeschool-planner-2027/preview-1.jpg",
+        "assets/previews/homeschool-planner-2027/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "eid-al-adha-svg-bundle",
+      "name": "Eid al-Adha SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/eid-al-adha-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVGs + 20 PNGs (3000×3000) + 2-page contact-sheet PDF + README",
+      "payhip_key": "rXNG0",
+      "buy_type": "embed",
+      "description": "Celebrate Eid al-Adha with 20 original single-colour cut files made for Cricut and Silhouette. This bundle includes 15 festive icons and 5 ready-made lettering designs, all drawn as clean black silhouettes that cut beautifully on vinyl, heat-transfer vinyl, cardstock and sticker paper. You get a cute lamb face and a full standing lamb, a crescent moon with stars, a lantern, a mosque dome with minarets, an eight-pointed geometric star, a gift box with bow, a bowl of dates, a star and crescent ornament, a Moroccan-style arch frame, a camel silhouette, a balloon bunch, a cupcake with a star topper, a henna-style paisley motif and a pair of hanging lanterns. The lettering designs say Eid Mubarak, Happy Eid, Eid al-Adha, Blessed Eid and Eid Joy, drawn as true vector outlines so they cut cleanly at any size. Every design comes as an SVG and a transparent PNG at 3000 by 3000 pixels, plus a two-page contact sheet and a README with cutting tips. Recolour the single black layer to any colour in your cutting software. No date or year is printed, so the bundle works every Eid. Perfect for Eid cards, party decorations, T-shirts, mugs, gift tags and family crafts. Please note: the designs are programmatic flat vector-style silhouettes, not hand-drawn. No live Cricut/Silhouette cut test was done; do a test cut on scrap first. SVG + PNG only — no EPS or DXF. Several designs cut as separate pieces. Thin strings hold the balloon bunch, hanging lanterns and ornament together — cut those at 4 inches or larger, or delete the string paths.",
+      "short": "20 Eid al-Adha SVG cut files for Cricut and Silhouette: lambs, crescent moon, lanterns, mosque, camel and Eid Mubarak lettering. SVG plus transparent PNG.",
+      "seo_title": "Eid al-Adha SVG Bundle: 20 Cricut Cut Files",
+      "meta": "20 Eid al-Adha SVG cut files for Cricut and Silhouette: lambs, crescent moon, lanterns, mosque, camel and Eid Mubarak lettering. SVG plus transparent PNG.",
+      "keywords": [
+        "eid al-adha svg",
+        "eid svg bundle",
+        "eid mubarak svg",
+        "cricut eid cut files",
+        "silhouette eid designs",
+        "lamb svg",
+        "crescent moon svg",
+        "lantern svg",
+        "mosque svg",
+        "islamic svg bundle",
+        "eid al-adha clipart",
+        "eid party printables"
+      ],
+      "included": [
+        "20 SVGs (600 x 600 canvas)",
+        "20 PNGs (transparent background, 3000 x 3000 px)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/eid-al-adha-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/eid-al-adha-svg-bundle/preview-1.jpg",
+        "assets/previews/eid-al-adha-svg-bundle/preview-2.jpg",
+        "assets/previews/eid-al-adha-svg-bundle/preview-3.jpg"
       ],
       "badge": null
     }

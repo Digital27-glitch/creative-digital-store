@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 19
+      "product_count": 20
     },
     {
       "slug": "colorful-prints",
@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 17
+      "product_count": 18
     },
     {
       "slug": "templates",
@@ -161,7 +161,7 @@
       "meta": "Printable kids activity packs for ages 4–8: mazes, word searches, colouring pages, connect the dots, spot the difference, tracing and counting. Print at home.",
       "alt": "Kids Activities — printable activity packs for ages 4–8",
       "image": "assets/categories/kids.jpg",
-      "product_count": 13
+      "product_count": 14
     },
     {
       "slug": "cards-stationery",
@@ -8054,6 +8054,135 @@
         "assets/previews/thanksgiving-cards/preview-1.jpg",
         "assets/previews/thanksgiving-cards/preview-2.jpg",
         "assets/previews/thanksgiving-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "student-planner-2027",
+      "name": "Student Planner 2027-28",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/student-planner-2027-cover.png",
+      "file": "ZIP with 40-page PDF (US Letter, 612 x 792 pt) + README",
+      "payhip_key": "iaeTI",
+      "buy_type": "embed",
+      "description": "Stay on top of the whole school year with this 40-page printable student planner for August 2027 to July 2028. It opens with a year at a glance with 12 real mini calendars and a school-year overview, then a class timetable for 7 periods, Monday to Friday, and a subject list for 10 subjects with teacher, room and materials. The heart of the planner is 16 undated weekly homework planners: write homework in by subject and day, note tests and quizzes, and tick work off as it is done. Print a fresh copy every week and reprint the trackers whenever one fills up. Two assignment trackers, an exam schedule, a study planner with revision sessions, and two grade trackers split by semester keep marks and deadlines in one place. Two reading logs, two project planners, semester goal pages for Fall 2027 and Spring 2028, a study habit tracker, an end-of-year review and four notes pages complete the set. No holidays or term dates are pre-filled, so it fits any school. US Letter, print at home. Please note: this is a print-and-write planner — it is NOT hyperlinked and NOT fillable. It includes 16 weekly homework-planner pages, so reprint them as often as you like for the full year. No school holidays or term dates are pre-filled — write in your own school's dates. No live GoodNotes/Notability import test was done.",
+      "short": "40-page student planner for 2027-28: 16 undated weekly homework planners, class timetable, assignment, exam and grade trackers, reading log and goals.",
+      "seo_title": "Student Planner 2027-28: Homework, Exams & Grades",
+      "meta": "40-page student planner for 2027-28: 16 undated weekly homework planners, class timetable, assignment, exam and grade trackers, reading log and goals.",
+      "keywords": [
+        "student planner 2027",
+        "student planner printable",
+        "homework planner printable",
+        "school planner 2027-28",
+        "student planner pdf",
+        "assignment tracker printable",
+        "exam planner printable",
+        "grade tracker printable",
+        "weekly homework planner",
+        "school year planner printable",
+        "student organizer printable",
+        "back to school planner"
+      ],
+      "included": [
+        "40-page PDF (US Letter, 612 x 792 pt)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/student-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/student-planner-2027/preview-1.jpg",
+        "assets/previews/student-planner-2027/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "wedding-svg-bundle",
+      "name": "Wedding SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/wedding-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVGs + 20 PNGs (3000 x 3000 px) + 2-page contact-sheet PDF + README",
+      "payhip_key": "g9sYh",
+      "buy_type": "embed",
+      "description": "Make your wedding crafts with 20 single-colour cut files made for Cricut and Silhouette. This bundle includes 15 wedding icons and 5 lettering designs, all drawn as black silhouettes that cut beautifully on vinyl, heat-transfer vinyl, cardstock and sticker paper. You get wedding rings, bride and groom silhouettes holding hands, a three-tier wedding cake with a heart topper, a wedding bouquet, two champagne glasses, two doves beak to beak, a heart pierced by an arrow, a church chapel, wedding bells, a bridal gown, a groom's tuxedo, a floral arch, a wedding car with trailing cans, a Just Married sign and a solitaire diamond ring. The lettering designs say Mr & Mrs, Just Married, I Do, Happily Ever After and Love, drawn as true vector outlines so they cut cleanly at any size. Every design comes as an SVG and a transparent PNG at 3000 by 3000 pixels, plus a two-page contact sheet and a README with cutting tips. Recolour the single black layer to any colour in your cutting software. No date, year or couple names are printed, so the bundle works for any wedding. Perfect for invitations, wedding cards, T-shirts, mugs, decorations, gift tags and keepsakes. Please note: the designs are programmatic flat vector-style silhouettes, not hand-drawn. No live Cricut/Silhouette cut test was done; do a test cut on scrap first. SVG + PNG only — no EPS or DXF. Several designs cut as separate pieces. Thin strings hold the bouquet stems, cake-topper sticks, bell strings and wedding-car can strings together — cut those at 4 inches or larger, or delete the string paths.",
+      "short": "20 wedding SVG cut files for Cricut and Silhouette: rings, bride and groom, wedding cake, bouquet, doves, chapel, bells, gown, tuxedo and Mr & Mrs lettering.",
+      "seo_title": "Wedding SVG Bundle: 20 Cricut Cut Files",
+      "meta": "20 wedding SVG cut files for Cricut and Silhouette: rings, bride and groom, wedding cake, bouquet, doves, chapel, bells, gown, tuxedo and Mr & Mrs lettering.",
+      "keywords": [
+        "wedding svg bundle",
+        "wedding svg",
+        "wedding cut files cricut",
+        "mr and mrs svg",
+        "just married svg",
+        "wedding rings svg",
+        "bridal gown svg",
+        "wedding cake svg",
+        "wedding bouquet svg",
+        "wedding bells svg",
+        "diamond ring svg",
+        "wedding clipart svg"
+      ],
+      "included": [
+        "20 SVGs (600 x 600 canvas)",
+        "20 PNGs (transparent background, 3000 x 3000 px)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/wedding-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/wedding-svg-bundle/preview-1.jpg",
+        "assets/previews/wedding-svg-bundle/preview-2.jpg",
+        "assets/previews/wedding-svg-bundle/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "thanksgiving-kids-activity-pack",
+      "name": "Thanksgiving Kids Activity Pack — 40 Pages",
+      "category": "kids",
+      "category_label": "Kids Activities",
+      "price": 6,
+      "image": "assets/thanksgiving-kids-activity-pack-cover.png",
+      "file": "ZIP with 40-page A4 PDF + 40-page US Letter PDF + 4 colouring JPGs (2480 x 3508 px, 300 DPI) + README",
+      "payhip_key": "Ox8UI",
+      "buy_type": "embed",
+      "description": "Keep little hands busy this Thanksgiving with 40 printable activity pages for children aged 4 to 8. This pack includes 4 mazes — help the turkey find the pumpkin pie, the squirrel find the acorn, the fox find the cornucopia and the deer find the apple basket — plus 4 word searches with Thanksgiving words, autumn words, Thanksgiving food and autumn animals, and 4 colouring pages of a turkey, a pumpkin, a cornucopia and autumn leaves. There are also 4 connect-the-dots pictures, 4 spot-the-difference scenes with 5 differences each, tracing pages, counting games, picture matching, two I Spy scenes, two Thanksgiving bingo cards, a scavenger hunt, food matching, a word scramble, colour by number, odd one out and finish the pattern. An answer key for parents and a Thanksgiving Star certificate complete the pack. All artwork is simple line art drawn for this pack, with no pictures of people and no year printed anywhere, so it works every Thanksgiving. Print at home on A4 or US Letter paper at 100 percent and use crayons, pencils or markers. Personal use. Please note: the artwork is simple programmatic line art, not hand-drawn. The mazes use fresh layouts (seeds 1901–1904), not reused from any other pack. Not play-tested by a real child; younger children may need a grown-up's help with the trickier mazes and the word searches.",
+      "short": "40-page Thanksgiving activity pack for ages 4–8: 4 mazes, 4 word searches, 4 colouring pages, connect-the-dots, spot the difference, bingo and a certificate.",
+      "seo_title": "Thanksgiving Kids Activity Pack – 40 Fun Pages",
+      "meta": "40-page Thanksgiving activity pack for ages 4–8: 4 mazes, 4 word searches, 4 colouring pages, connect-the-dots, spot the difference, bingo and a certificate.",
+      "keywords": [
+        "thanksgiving kids activity pack",
+        "thanksgiving activity pack printable",
+        "thanksgiving printables for kids",
+        "thanksgiving coloring pages kids",
+        "thanksgiving mazes for kids",
+        "thanksgiving word search kids",
+        "thanksgiving bingo printable",
+        "thanksgiving scavenger hunt kids",
+        "fall activity pack kids",
+        "autumn activity pack kids",
+        "thanksgiving puzzles for kids",
+        "printable thanksgiving activities"
+      ],
+      "included": [
+        "40-page A4 PDF",
+        "40-page US Letter PDF",
+        "4 colouring JPGs (2480 x 3508 px, 300 DPI)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/thanksgiving-kids-activity-pack-cover.png"
+      ],
+      "previews": [
+        "assets/previews/thanksgiving-kids-activity-pack/preview-1.jpg",
+        "assets/previews/thanksgiving-kids-activity-pack/preview-2.jpg",
+        "assets/previews/thanksgiving-kids-activity-pack/preview-3.jpg"
       ],
       "badge": null
     }

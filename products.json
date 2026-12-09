@@ -11,7 +11,7 @@
       "meta": "SVG cutting files for Cricut & Silhouette: quote bundles, alphabets and more. Single-colour, cut-ready SVG, PNG, DXF and EPS files. Instant download.",
       "alt": "SVG Cutting Files — quote and alphabet cut files for Cricut",
       "image": "assets/categories/svg-cutting-files.jpg",
-      "product_count": 21
+      "product_count": 22
     },
     {
       "slug": "colorful-prints",
@@ -111,7 +111,7 @@
       "meta": "T-shirt mockups: flat lay, folded and hanger shots of a plain unbranded tee, with transparent placement overlays for Canva & Photoshop.",
       "alt": "Mockups — flat-lay t-shirt mockups",
       "image": "assets/categories/mockups.jpg",
-      "product_count": 9
+      "product_count": 10
     },
     {
       "slug": "social-media",
@@ -151,7 +151,7 @@
       "meta": "Original mini-courses: written PDF lessons + printable worksheets — no video. Learn planning, spreadsheets and selling digital products.",
       "alt": "Courses — original PDF mini-courses",
       "image": "assets/categories/courses.jpg",
-      "product_count": 12
+      "product_count": 13
     },
     {
       "slug": "kids",
@@ -9785,6 +9785,136 @@
         "assets/previews/ocean-kids-storybook/preview-1.jpg",
         "assets/previews/ocean-kids-storybook/preview-2.jpg",
         "assets/previews/ocean-kids-storybook/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "hoodie-mockups",
+      "name": "Hoodie Mockup Pack — 20 Studio Mockups",
+      "category": "mockups",
+      "category_label": "Mockups",
+      "price": 7,
+      "image": "assets/hoodie-mockups-cover.png",
+      "file": "ZIP with 20 JPG mockups (2200 x 2200 px, 300 DPI) + 20 transparent PNG placement overlays + 2-page how-to PDF + README",
+      "payhip_key": "p5sBM",
+      "buy_type": "embed",
+      "description": "Show your hoodie designs on a clean, professional mockup with this pack of 20 studio mockups in 8 scenes: a plain studio wall, a wooden desk, a sofa, a window with daylight, a bookshelf, a flat lay, a hoodie on a hanger, and a folded stack of hoodies. The generic unbranded pullover hoodies come in black, white, navy, sage, blush and graphite, shown straight on, at a slight three-quarter angle, as a close-up, and lying flat in four flat-lay views. Every mockup is a 2200 by 2200 pixel JPG at 300 DPI, and every one comes with a matching transparent PNG placement overlay that marks the chest design panel with a dashed outline and corner marks, so you can drop your design in place in Canva or Photoshop in seconds. The design art inside each panel is plain abstract art you replace with your own design. The mockups are flat vector-style illustrations drawn in code, not pictures of a real hoodie, and a 2-page guide explains placing your design, matching the angle, and checking it on a real hoodie before you publish. No year is printed anywhere, so the pack works every year. Please note: the mockups are flat vector-style illustrations drawn in code — not photos of a real hoodie and not AI-generated. The 20 files are built from 8 base scenes, not 20 separate shoots. The three-quarter angle is a slight shear, not true perspective, and the flat-lay design panel is a wide short rectangle. The drawstrings hang over the top of the chest panel, so designs sit under them. No live device test was done; the guide tells buyers to check designs on a real hoodie before publishing.",
+      "short": "20 hoodie mockups in 8 scenes — studio, desk, sofa, window light, bookshelf, flat lay, hanger, folded stack — plus transparent overlays for Canva and Photoshop.",
+      "seo_title": "Hoodie Mockup Pack – 20 Studio Mockups",
+      "meta": "20 hoodie mockups in 8 scenes — studio, desk, sofa, window light, bookshelf, flat lay, hanger, folded stack — plus transparent overlays for Canva and Photoshop.",
+      "keywords": [
+        "hoodie mockup pack",
+        "hoodie mockups",
+        "hoodie mockup bundle",
+        "pullover hoodie mockup",
+        "hoodie mockup for Canva",
+        "hoodie mockup for Photoshop",
+        "hoodie mockup with overlay",
+        "print on demand hoodie mockup",
+        "hoodie flat lay mockup",
+        "hoodie product mockup",
+        "hoodie listing mockup",
+        "hoodie mockup transparent overlay"
+      ],
+      "included": [
+        "20 JPGs (2200 x 2200 px, 300 DPI)",
+        "20 transparent PNG overlays (2200 x 2200 px)",
+        "2-page how-to PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/hoodie-mockups-cover.png"
+      ],
+      "previews": [
+        "assets/previews/hoodie-mockups/preview-1.jpg",
+        "assets/previews/hoodie-mockups/preview-2.jpg",
+        "assets/previews/hoodie-mockups/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "linkedin-marketing-beginners",
+      "name": "LinkedIn Marketing for Beginners — 12-Lesson PDF Course",
+      "category": "courses",
+      "category_label": "Courses",
+      "price": 9,
+      "image": "assets/linkedin-marketing-beginners-cover.png",
+      "file": "ZIP with 19-page main PDF (12 lessons + glossary + pre-launch checklist) + 4-page worksheets PDF (6 worksheets) + README",
+      "payhip_key": "1BSAy",
+      "buy_type": "embed",
+      "description": "This is a TEXT and PDF course — there are NO video lessons. You learn by reading twelve short written lessons and doing the steps in your own LinkedIn account, with a practice task at the end of every lesson and six printable worksheets to plan with. Lesson one sets up a profile people trust, with a clear headline, photo and About section, then you learn how the LinkedIn feed chooses what to show, how to find your niche and audience, and how to plan your week around three to five content pillars. Later lessons teach you to write posts that get read to the end, to write hooks that win the first two lines, to use Groups and real networking, to handle comments, hashtags and posting times, to go live and use short video, and to understand Company Pages and lead basics in general terms. The final lessons explain analytics with a worked example using clearly labelled made-up numbers, list the most common beginner mistakes, and give you a simple four-week action plan. A glossary and a pre-launch checklist are included, and no previous experience with LinkedIn or marketing is needed. Please note: this is a TEXT/PDF course — there are no video lessons and no screenshots of the LinkedIn interface. The worked analytics example uses labelled made-up numbers; check LinkedIn for current figures. The course makes no promises about income, sales or results, and is not affiliated with or endorsed by LinkedIn. Lesson 10 covers Company Pages and lead basics in general terms only. The main PDF is 19 pages — each lesson starts on a new page and Lessons 1, 9 and 10 run to two pages.",
+      "short": "Learn LinkedIn from scratch with a 12-lesson text and PDF course: profile setup, feed, hooks, Groups, video, analytics and a 4-week plan. No video lessons.",
+      "seo_title": "LinkedIn Marketing for Beginners – 12-Lesson PDF Course",
+      "meta": "Learn LinkedIn from scratch with a 12-lesson text and PDF course: profile setup, feed, hooks, Groups, video, analytics and a 4-week plan. No video lessons.",
+      "keywords": [
+        "linkedin marketing for beginners",
+        "linkedin marketing course",
+        "linkedin course for beginners",
+        "learn linkedin marketing",
+        "linkedin profile setup guide",
+        "linkedin content strategy",
+        "linkedin hooks examples",
+        "linkedin groups networking",
+        "linkedin analytics basics",
+        "linkedin live and video tips",
+        "linkedin posting times",
+        "linkedin pdf course"
+      ],
+      "included": [
+        "19-page main PDF (12 lessons + glossary + pre-launch checklist)",
+        "4-page worksheets PDF (6 worksheets)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/linkedin-marketing-beginners-cover.png"
+      ],
+      "previews": [
+        "assets/previews/linkedin-marketing-beginners/preview-1.jpg",
+        "assets/previews/linkedin-marketing-beginners/preview-2.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "butterfly-svg-bundle",
+      "name": "Butterfly SVG Bundle — 20 Cut Files",
+      "category": "svg-cutting-files",
+      "category_label": "SVG Cutting Files",
+      "price": 7,
+      "image": "assets/butterfly-svg-bundle-cover.png",
+      "file": "ZIP with 20 SVGs (600 x 600 canvas) + 20 PNGs (transparent, 3000 x 3000 px) + 2-page contact-sheet PDF + README",
+      "payhip_key": "NJK6s",
+      "buy_type": "embed",
+      "description": "Add a flutter of wings to your next craft project with 20 original butterfly SVG cut files, each one a single-colour black design that is ready to upload to Cricut Design Space or Silhouette Studio. The bundle includes a butterfly front view, a resting side view, a monarch with spotted wings, a butterfly with flowers, a butterfly on a flower, a butterfly and bee, a butterfly and ladybug, a butterfly with leaves, a butterfly in a circle frame, a butterfly with stars, a caterpillar, a cocoon, a flower, a leaf sprig and a pair of butterfly wings, plus five lettering designs that read BUTTERFLY, FLY, GARDEN, BLOOM and BEAUTIFUL BUTTERFLY. Every design also comes as a transparent PNG at 3000 by 3000 pixels for print and cut, sublimation mock-ups, cards and party printables. The single black layer recolours in one click, so you can cut in vinyl, heat-transfer vinyl or cardstock in any colour you like. No date or year is printed anywhere, so the bundle works every year. Please note: these are flat programmatic silhouettes, not hand-drawn. The front-view butterflies are chubby plain ovals, the monarch wings are angular polygons, the side-view wings have no vein detail, and the caterpillar segments merge into one body. No live Cricut/Silhouette cut test was done. SVG and PNG only — no EPS or DXF. Thin lines are flagged in the README: cut at 4 inches or larger, or delete those paths.",
+      "short": "20 butterfly SVG cut files for Cricut and Silhouette, plus transparent PNGs. Monarch, bee, ladybug, caterpillar and lettering for vinyl, HTV and cards.",
+      "seo_title": "Butterfly SVG Bundle – 20 Cut Files for Cricut",
+      "meta": "20 butterfly SVG cut files for Cricut and Silhouette, plus transparent PNGs. Monarch, bee, ladybug, caterpillar and lettering for vinyl, HTV and cards.",
+      "keywords": [
+        "butterfly svg bundle",
+        "butterfly svg for cricut",
+        "butterfly cut files",
+        "monarch butterfly svg",
+        "butterfly silhouette svg",
+        "butterfly and flower svg",
+        "caterpillar svg cut file",
+        "butterfly lettering svg",
+        "garden svg bundle",
+        "butterfly vinyl decal svg",
+        "butterfly svg for silhouette",
+        "butterfly svg bundle for crafters"
+      ],
+      "included": [
+        "20 SVGs (600 x 600 canvas)",
+        "20 PNGs (transparent background, 3000 x 3000 px)",
+        "2-page contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/butterfly-svg-bundle-cover.png"
+      ],
+      "previews": [
+        "assets/previews/butterfly-svg-bundle/preview-1.jpg",
+        "assets/previews/butterfly-svg-bundle/preview-2.jpg",
+        "assets/previews/butterfly-svg-bundle/preview-3.jpg"
       ],
       "badge": null
     }

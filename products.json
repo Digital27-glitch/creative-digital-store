@@ -31,7 +31,7 @@
       "meta": "Digital planners for 2027 for GoodNotes & Notability: hyperlinked daily, weekly and monthly planners with habit, budget and meal trackers, plus sticker packs.",
       "alt": "Planners & Journals — hyperlinked digital planners for 2027",
       "image": "assets/categories/planners.jpg",
-      "product_count": 15
+      "product_count": 16
     },
     {
       "slug": "templates",
@@ -71,7 +71,7 @@
       "meta": "Digital planner stickers for GoodNotes & Notability: 300 functional PNG stickers with transparent backgrounds, plus printable sheets. Instant download.",
       "alt": "Stickers — digital planner sticker packs",
       "image": "assets/categories/stickers.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "png-clip-art",
@@ -131,7 +131,7 @@
       "meta": "Printable coloring books: 50 bold and easy pages for kids and adults. Pure black-and-white line art, PDF + JPG at 300 DPI. Instant download.",
       "alt": "Coloring Pages — easy bold coloring book pages",
       "image": "assets/categories/coloring-pages.jpg",
-      "product_count": 14
+      "product_count": 15
     },
     {
       "slug": "spreadsheets",
@@ -6719,6 +6719,134 @@
         "assets/previews/eid-al-fitr-cards/preview-1.jpg",
         "assets/previews/eid-al-fitr-cards/preview-2.jpg",
         "assets/previews/eid-al-fitr-cards/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "dinosaur-coloring-pages",
+      "name": "Dinosaur Coloring Pages — 25 Pages",
+      "category": "coloring-pages",
+      "category_label": "Coloring Pages",
+      "price": 5,
+      "image": "assets/dinosaur-coloring-pages-cover.png",
+      "file": "ZIP with 25 JPGs (2480×3508, 300 DPI) + A4 PDF (25 pages) + US Letter PDF (25 pages) + README",
+      "payhip_key": "T8h4M",
+      "buy_type": "embed",
+      "description": "Roar into colouring fun with 25 dinosaur colouring pages made for young children. The pack covers the favourites every kid asks for: a toothy T. rex, a triceratops with its big frill and three horns, a stegosaurus with plates down its back, a long-necked brontosaurus, a speedy velociraptor, a flying pterodactyl, an ankylosaurus with its club tail, a spinosaurus with its tall sail, and a towering brachiosaurus. There are story scenes too: a baby dinosaur hatching from a cracked egg, a dinosaur family with a baby and an egg, a dinosaur by a volcano, palm trees, a desert cactus, a rainbow, flowers, a birthday cake, a balloon, a footprint trail, a nest full of eggs, a moonlit night, a lake, and a big tree, plus a jungle grand finale. Two lettering pages say Rawr-some Day and Dino-mite! in big outline letters to colour in. Every page is a simple, chunky black outline on white with no grey shading, so it prints cleanly on any home printer. Print single pages as 300 DPI JPGs or use the ready-made A4 or US Letter PDFs. No year is printed anywhere, so the pack works any year. Personal use. Please note: the artwork is simple programmatic PIL line art, not hand-drawn — all dinosaurs share one cute side-view body, with each species distinguished by its plates, frill, horns, sail, crest, neck or tail. No live print test was done.",
+      "short": "25 dinosaur coloring pages for kids: T. rex, triceratops, stegosaurus, brontosaurus, velociraptor, pterodactyl, baby dino hatching, volcano and rainbow.",
+      "seo_title": "Dinosaur Coloring Pages – 25 Printable Pages",
+      "meta": "25 dinosaur coloring pages for kids: T. rex, triceratops, stegosaurus, brontosaurus, velociraptor, pterodactyl, baby dino hatching, volcano and rainbow.",
+      "keywords": [
+        "dinosaur coloring pages",
+        "dinosaur coloring pages for kids",
+        "t rex coloring page",
+        "triceratops coloring page",
+        "stegosaurus coloring page",
+        "dinosaur coloring book printable",
+        "cute dinosaur coloring pages",
+        "printable dinosaur coloring pages",
+        "dinosaur colouring pages",
+        "kids dinosaur activity",
+        "brontosaurus coloring page",
+        "pterodactyl coloring page"
+      ],
+      "included": [
+        "25 JPGs (2480×3508 px, 300 DPI)",
+        "A4 PDF (25 pages)",
+        "US Letter PDF (25 pages)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/dinosaur-coloring-pages-cover.png"
+      ],
+      "previews": [
+        "assets/previews/dinosaur-coloring-pages/preview-1.jpg",
+        "assets/previews/dinosaur-coloring-pages/preview-2.jpg",
+        "assets/previews/dinosaur-coloring-pages/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "autumn-stickers",
+      "name": "Autumn Digital Stickers — 200 Stickers",
+      "category": "stickers",
+      "category_label": "Stickers",
+      "price": 5,
+      "image": "assets/autumn-stickers-cover.png",
+      "file": "ZIP with 200 PNGs (1200×1200, RGBA, transparent) + 10-page printable sheets PDF + README",
+      "payhip_key": "gNoT0",
+      "buy_type": "embed",
+      "description": "Fill your autumn planners and journals with 200 digital stickers in ten sets of twenty. The set covers the whole season: red, orange and gold maple leaves in singles, pairs, trios and branches, scalloped oak leaves, acorns plain, with leaves or with a cute face, pumpkins plain and jack-o'-lantern, spotted toadstool mushrooms in singles and clusters, geometric fox faces and full sitting foxes, hedgehogs with an apple or a leaf on their back, wide-eyed owls perched on a branch, and squirrels holding acorns with big bushy tails. Twenty lettering badges say Hello Autumn, Happy Fall, Pumpkin Spice and Autumn Vibes. Every sticker is a transparent PNG at 1200 by 1200 pixels, ready for GoodNotes, Notability, Canva or Procreate, and a 10-page US Letter PDF prints twenty stickers per sheet with dashed cut guides. The artwork is original flat vector-style art drawn in code, with no images of people and no year printed anywhere, so the pack works every autumn. Personal use. Please note: the artwork is original flat vector-style art drawn in code, not hand-drawn. Stickers are 1200 by 1200 pixels, not 2000 by 2000. The printable sheets embed 400 px thumbnails, about 260 DPI at sheet scale. No physical print or GoodNotes import test was done.",
+      "short": "200 autumn digital stickers: maple and oak leaves, acorns, pumpkins, mushrooms, foxes, hedgehogs, owls and squirrels as PNGs, plus 10 printable sheets.",
+      "seo_title": "Autumn Digital Stickers – 200 Fall Stickers",
+      "meta": "200 autumn digital stickers: maple and oak leaves, acorns, pumpkins, mushrooms, foxes, hedgehogs, owls and squirrels as PNGs, plus 10 printable sheets.",
+      "keywords": [
+        "autumn digital stickers",
+        "fall stickers png",
+        "autumn stickers transparent",
+        "maple leaf stickers",
+        "pumpkin stickers",
+        "fox stickers",
+        "owl stickers",
+        "hedgehog stickers",
+        "squirrel stickers",
+        "autumn planner stickers",
+        "fall digital stickers",
+        "autumn clipart stickers"
+      ],
+      "included": [
+        "200 PNGs (1200×1200 px, RGBA, transparent) in 10 set folders",
+        "10-page printable sheets PDF (US Letter, 20 stickers per sheet, dashed cut guides)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/autumn-stickers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/autumn-stickers/preview-1.jpg",
+        "assets/previews/autumn-stickers/preview-2.jpg",
+        "assets/previews/autumn-stickers/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "wedding-planner-2027",
+      "name": "Wedding Planner & Checklist 2027",
+      "category": "planners",
+      "category_label": "Planners & Journals",
+      "price": 8,
+      "image": "assets/wedding-planner-2027-cover.png",
+      "file": "ZIP with 48-page US Letter PDF + README",
+      "payhip_key": "L98Zj",
+      "buy_type": "embed",
+      "description": "Plan your 2027 wedding from the first yes to the last dance with this 48-page printable planner. The 12-month countdown checklist gives you one page per stage, from 12 months before the wedding through to wedding week, with checkboxes and space for notes at every stage. Twelve real monthly calendars for 2027 — every weekday verified against the real 2027 calendar — let you mark venue visits, tastings, fittings and deadlines at a glance. The budget planner covers 16 categories with blank amounts for you to fill in, plus a payment schedule for deposits and final balances, so there are no pre-filled prices anywhere. Track 60 guests with RSVP, meal choice and table number, compare up to three venues side by side, sketch the seating plan for eight tables, and follow a two-page wedding day timeline from getting ready to the send-off. There is also a dress and outfit checklist, a music and readings planner, a 30-shot photography list, a gift and thank-you tracker, a honeymoon planner, a wedding week checklist, an emergency kit list and notes pages. Printable only, not fillable or hyperlinked — print it on US Letter paper and write on it by hand. Personal use. Please note: printable only, not fillable or hyperlinked. The monthly calendars are two per page, not 12 full pages. The guest list holds 60 guests and the seating plan holds 8 tables of 8 seats — larger weddings need extra printed copies of those pages. The timeline times are blank, with no example times given. No live print test was done.",
+      "short": "Plan your 2027 wedding with this 48-page printable planner: a 12-month countdown checklist, 12 monthly calendars, budget planner, guest list and seating plan.",
+      "seo_title": "Wedding Planner & Checklist 2027 – 48 Pages",
+      "meta": "Plan your 2027 wedding with this 48-page printable planner: a 12-month countdown checklist, 12 monthly calendars, budget planner, guest list and seating plan.",
+      "keywords": [
+        "wedding planner 2027",
+        "wedding planner printable",
+        "wedding checklist printable",
+        "wedding planning binder",
+        "2027 wedding planner",
+        "printable wedding planner",
+        "wedding countdown checklist",
+        "wedding budget planner printable",
+        "wedding guest list tracker",
+        "wedding seating plan printable",
+        "wedding day timeline printable",
+        "wedding planner pdf"
+      ],
+      "included": [
+        "48-page US Letter PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/wedding-planner-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/wedding-planner-2027/preview-1.jpg",
+        "assets/previews/wedding-planner-2027/preview-2.jpg"
       ],
       "badge": null
     },

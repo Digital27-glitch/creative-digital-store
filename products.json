@@ -41,7 +41,7 @@
       "meta": "Business templates: investor-ready pitch decks in 6 colour themes, 40 slides each, editable PowerPoint + PDF. Present with confidence.",
       "alt": "Templates — business pitch deck templates",
       "image": "assets/categories/templates.jpg",
-      "product_count": 7
+      "product_count": 8
     },
     {
       "slug": "cv-resume",
@@ -51,7 +51,7 @@
       "meta": "ATS-friendly resume templates: 5 designs with matching cover letters and references pages in Word & PDF, US Letter & A4. Land more interviews.",
       "alt": "CV & Resume Templates — ATS-friendly resume designs",
       "image": "assets/categories/cv-resume.jpg",
-      "product_count": 1
+      "product_count": 2
     },
     {
       "slug": "books",
@@ -81,7 +81,7 @@
       "meta": "Transparent PNG clip art: watercolor wildflowers and more at 300 DPI. Ready for crafts, invitations, sublimation and digital design.",
       "alt": "PNG Images & Clip Art — watercolor wildflower clipart",
       "image": "assets/categories/png-clip-art.jpg",
-      "product_count": 8
+      "product_count": 9
     },
     {
       "slug": "fonts",
@@ -141,7 +141,7 @@
       "meta": "Budget spreadsheets & money planners for 2027 for Excel & Google Sheets: monthly budgets, bill trackers, debt snowball, savings goals, net worth and more.",
       "alt": "Spreadsheets & Budget Trackers — money planner spreadsheets for 2027",
       "image": "assets/categories/spreadsheets.jpg",
-      "product_count": 8
+      "product_count": 9
     },
     {
       "slug": "courses",
@@ -9482,6 +9482,179 @@
         "assets/previews/watercolor-botanical-alphabet/preview-1.jpg",
         "assets/previews/watercolor-botanical-alphabet/preview-2.jpg",
         "assets/previews/watercolor-botanical-alphabet/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "teacher-resume-templates",
+      "name": "Teacher Resume Templates — 6 Designs + Cover Letters",
+      "category": "cv-resume",
+      "category_label": "CV & Resume Templates",
+      "price": 7,
+      "image": "assets/teacher-resume-templates-cover.png",
+      "file": "ZIP with 6 DOCX resumes + 6 DOCX cover letters + 12 PDFs (US Letter, 1 page each) + README",
+      "payhip_key": "IURqw",
+      "buy_type": "embed",
+      "description": "Apply with confidence using six teacher resume templates, each with a matching cover letter in the same style. The designs are Classic, Modern, Minimal, Elegant, Bold, and Compact — all clean, one-page, US Letter layouts built to be ATS-friendly, with plain paragraphs only and no tables, no text boxes, and no graphics for hiring software to trip over. Every resume has the sections schools expect: Professional Summary, Teaching Experience with three roles, Education, Certifications, Skills, and References. Every cover letter has a date placeholder and space for the hiring manager, school, and position. All files use placeholders only — [Your Full Name], [School Name], [Start Year], and the rest — so there is no invented personal data to clean up; just type over each bracket with your own details. Each design comes as an editable DOCX and a matching PDF, so you can edit in Word or Google Docs and send the PDF. A README explains how to edit, how to keep the resume to one page, and how to tailor it to each job posting. Please note: the files were built with python-docx and checked via LibreOffice headless PDF conversion — they were not tested inside real Microsoft Word, so fonts and spacing may render slightly differently in Word or Google Docs; the supplied PDFs show the intended layout. All six designs share the same sections and placeholder content; only the layout, fonts and colours differ. Cover letters use bracketed prompts for the middle paragraphs — fill them in for each application.",
+      "short": "Six teacher resume templates with matching cover letters in editable DOCX and PDF. Clean, ATS-friendly one-page layouts in six styles, with placeholders only.",
+      "seo_title": "Teacher Resume Templates – 6 Designs + Cover Letters",
+      "meta": "Six teacher resume templates with matching cover letters in editable DOCX and PDF. Clean, ATS-friendly one-page layouts in six styles, with placeholders only.",
+      "keywords": [
+        "teacher resume template",
+        "teacher resume templates docx",
+        "teacher cv template",
+        "teacher cover letter template",
+        "teacher resume template word",
+        "editable teacher resume",
+        "teacher resume pdf",
+        "teacher job application template",
+        "elementary teacher resume template",
+        "teacher resume bundle",
+        "teacher cover letter docx",
+        "ats friendly teacher resume"
+      ],
+      "included": [
+        "6 teacher resume templates in DOCX (Classic, Modern, Minimal, Elegant, Bold, Compact)",
+        "6 matching cover letters in DOCX",
+        "12 matching PDFs (one per document, US Letter, 1 page each)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/teacher-resume-templates-cover.png"
+      ],
+      "previews": [
+        "assets/previews/teacher-resume-templates/preview-1.jpg",
+        "assets/previews/teacher-resume-templates/preview-2.jpg",
+        "assets/previews/teacher-resume-templates/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "grocery-budget-tracker-2027",
+      "name": "Grocery Budget Tracker Spreadsheet 2027",
+      "category": "spreadsheets",
+      "category_label": "Spreadsheets & Budget Trackers",
+      "price": 8,
+      "image": "assets/grocery-budget-tracker-2027-cover.png",
+      "file": "ZIP with .xlsx spreadsheet (13 tabs: 12 monthly + Summary) + 2-page quick-start guide (PDF) + README",
+      "payhip_key": "AiDyo",
+      "buy_type": "embed",
+      "description": "Keep your grocery spending under control for the whole of 2027. This spreadsheet gives you 12 monthly tabs, January to December, plus a Summary tab that adds everything up for the year. Each monthly tab records the shop date, the store, the category, each item, the quantity and the unit price, and works out the total for you, with automatic totals at the bottom: total spent, your monthly budget, what is left, the number of shops, the number of items and the average shop. The Summary tab shows a month-by-month table, yearly totals, the average, highest and lowest month, and a flag for any month that went over budget. It also breaks your yearly spend down by category - produce, dairy and eggs, meat and fish, bakery, pantry, frozen, household and beverages - so you can see where the money really goes. The file works in Excel and Google Sheets, uses no macros, and comes with a two-page quick-start guide. Every monthly tab is filled with labelled sample shops so you can see how the totals work before replacing them with your own grocery shopping. Please note: the shop date is written only on the first item row of each shop, and the number of shops counts filled-in dates — two shops on the same day at different stores count as one shop. Amounts are in USD only, and category names must match exactly for the Summary breakdown. December is deliberately over budget ($439.90 against a $400 budget, with turkey and holiday baking) so the over-budget flag is demonstrated. Recalculation was verified in LibreOffice only — no live Excel or Google Sheets test was done.",
+      "short": "Track grocery spending all year with this 2027 spreadsheet: 12 monthly tabs, a yearly summary, spend by category and an over-budget flag. Excel & Google Sheets.",
+      "seo_title": "Grocery Budget Tracker Spreadsheet 2027",
+      "meta": "Track grocery spending all year with this 2027 spreadsheet: 12 monthly tabs, a yearly summary, spend by category and an over-budget flag. Excel & Google Sheets.",
+      "keywords": [
+        "grocery budget tracker spreadsheet",
+        "grocery budget spreadsheet 2027",
+        "grocery spending tracker Excel",
+        "food budget tracker spreadsheet",
+        "grocery budget planner",
+        "monthly grocery budget tracker",
+        "grocery expense tracker",
+        "grocery shopping budget spreadsheet",
+        "food spending tracker Google Sheets",
+        "grocery budget template Excel",
+        "track grocery spending spreadsheet",
+        "yearly grocery budget tracker"
+      ],
+      "included": [
+        "Grocery-Budget-Tracker-2027.xlsx — 13 tabs: 12 monthly tabs + Summary, 1,183 formulas, 8 categories, sample shops included",
+        "Grocery-Budget-Tracker-2027-Quick-Start-Guide.pdf — 2 pages, A4",
+        "README.txt — how to use the tracker"
+      ],
+      "gallery": [
+        "assets/grocery-budget-tracker-2027-cover.png"
+      ],
+      "previews": [
+        "assets/previews/grocery-budget-tracker-2027/preview-1.jpg",
+        "assets/previews/grocery-budget-tracker-2027/preview-2.jpg",
+        "assets/previews/grocery-budget-tracker-2027/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "gift-certificate-templates",
+      "name": "Printable Gift Certificate Templates — 12 Designs",
+      "category": "templates",
+      "category_label": "Templates",
+      "price": 6,
+      "image": "assets/gift-certificate-templates-cover.png",
+      "file": "ZIP with 12-slide editable PPTX (16:9) + 12 PNG previews (3000 x 3000 px, 300 DPI) + README",
+      "payhip_key": "a0E9k",
+      "buy_type": "embed",
+      "description": "Give a gift that feels personal with 12 printable gift certificate templates in one editable PowerPoint file. Each design is a different look: blush floral, teal geometric, elegant gold, sage botanical, midnight stars, dusty rose hearts, lavender ribbons, sky balloons, warm coffee, mint spa, amber books and autumn leaves. Every certificate says Gift Certificate and has blank lines for To, From, Amount and Message, with a second line under Message for longer notes, so one set covers birthdays, thank-yous, holidays, salons, cafes, bookshops and small businesses. Open the file in PowerPoint or Google Slides, click any text box and type — no business name, price, expiry date or signature is printed, so you add only what you need. Print at home on card stock, or use the included 3000 by 3000 pixel previews at 300 DPI. The artwork is flat vector-style illustration drawn in software, not hand-drawn, and no live print test was done, so print one test copy first. Please note: the PNG previews are renders made with PIL (DejaVu fonts) while the PowerPoint file uses Georgia and Calibri — the layout and wording match, but they are not pixel-identical, and fonts may be substituted if the buyer lacks Georgia or Calibri. There is no Canva link — PowerPoint only. 16:9 slides printed on portrait paper leave white space above and below.",
+      "short": "12 printable gift certificate templates in one editable PowerPoint file: floral, gold, stars, hearts, balloons, coffee, spa, books and more. Type, print, gift.",
+      "seo_title": "Printable Gift Certificate Templates – 12 Editable Designs",
+      "meta": "12 printable gift certificate templates in one editable PowerPoint file: floral, gold, stars, hearts, balloons, coffee, spa, books and more. Type, print, gift.",
+      "keywords": [
+        "printable gift certificate templates",
+        "editable gift certificate template",
+        "gift certificate template printable",
+        "gift certificate powerpoint template",
+        "blank gift certificate template",
+        "printable gift voucher template",
+        "gift certificate template for small business",
+        "birthday gift certificate template",
+        "gift certificate template for spa",
+        "coffee gift certificate template",
+        "gift certificate design template",
+        "printable gift certificate for birthday"
+      ],
+      "included": [
+        "Gift-Certificate-Templates-12-Designs.pptx — 12 slides, 16:9, one editable certificate per slide",
+        "12 PNG preview images (one per design) — 3000 x 3000 px, 300 DPI",
+        "README.txt — how to edit in PowerPoint and Google Slides, and how to print"
+      ],
+      "gallery": [
+        "assets/gift-certificate-templates-cover.png"
+      ],
+      "previews": [
+        "assets/previews/gift-certificate-templates/preview-1.jpg",
+        "assets/previews/gift-certificate-templates/preview-2.jpg",
+        "assets/previews/gift-certificate-templates/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "butterfly-garden-clipart",
+      "name": "Butterfly & Garden Clipart Bundle — 40 Transparent PNGs",
+      "category": "png-clip-art",
+      "category_label": "PNG Images & Clip Art",
+      "price": 6,
+      "image": "assets/butterfly-garden-clipart-cover.png",
+      "file": "ZIP with 40 transparent PNGs (3000 x 3000 px) + contact-sheet PNG + README",
+      "payhip_key": "tm6sR",
+      "buy_type": "embed",
+      "description": "Bring the garden into your next craft project with 40 butterfly and garden clipart images on transparent backgrounds. The bundle has four butterflies in orange, blue, purple and pink, four flowers — a white daisy, a pink tulip, a sunflower and a rose — four bees, four leaves, including an orange and red autumn pair, four watering cans in teal, terracotta, purple and yellow, four ladybugs including one on a green leaf and one with its wings open, four snails, four mushrooms including a trio, four garden pots with plants, flowers, herbs and a sunflower, and four garden tools: a trowel, a hand fork, a spade and a rake. Every image is 3000 by 3000 pixels, so it stays sharp from a small sticker up to a full-page print, and the transparent background layers cleanly over any colour or photo in Canva, Photoshop, Procreate or Cricut Design Space. A contact sheet shows all 40 designs at a glance. No year is printed anywhere, so the pack works every year. The artwork is flat vector-style art drawn in code, not hand-drawn, and no live test in design software has been performed. PNG only — no SVG files are included. Please note: designs in each subject share one construction and differ by colourway, pose and detail. Snail shells are concentric circles, not true spirals; the rose is concentric circles, and the spade D-grip is slightly angular.",
+      "short": "40 butterfly and garden clipart PNGs with transparent backgrounds: butterflies, flowers, bees, ladybugs, snails, mushrooms, pots and tools. 3000 x 3000 px.",
+      "seo_title": "Butterfly & Garden Clipart Bundle – 40 Transparent PNGs",
+      "meta": "40 butterfly and garden clipart PNGs with transparent backgrounds: butterflies, flowers, bees, ladybugs, snails, mushrooms, pots and tools. 3000 x 3000 px.",
+      "keywords": [
+        "butterfly garden clipart",
+        "garden clipart png",
+        "butterfly clipart transparent",
+        "garden png bundle",
+        "flower clipart png",
+        "bee clipart png",
+        "ladybug clipart",
+        "mushroom clipart png",
+        "snail clipart png",
+        "watering can clipart",
+        "garden tools clipart",
+        "spring clipart bundle"
+      ],
+      "included": [
+        "40 PNG files (transparent, 3000 x 3000 px)",
+        "Contact-sheet PNG",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/butterfly-garden-clipart-cover.png"
+      ],
+      "previews": [
+        "assets/previews/butterfly-garden-clipart/preview-1.jpg",
+        "assets/previews/butterfly-garden-clipart/preview-2.jpg",
+        "assets/previews/butterfly-garden-clipart/preview-3.jpg"
       ],
       "badge": null
     }

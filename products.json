@@ -71,7 +71,7 @@
       "meta": "Digital planner stickers for GoodNotes & Notability: 300 functional PNG stickers with transparent backgrounds, plus printable sheets. Instant download.",
       "alt": "Stickers — digital planner sticker packs",
       "image": "assets/categories/stickers.jpg",
-      "product_count": 10
+      "product_count": 12
     },
     {
       "slug": "png-clip-art",
@@ -101,7 +101,7 @@
       "meta": "Seamless digital papers: Mediterranean olives, lemons and Moroccan tiles, 12x12 in at 300 DPI in JPG & PNG. Tile-tested, no visible seams.",
       "alt": "Patterns & Backgrounds — Mediterranean seamless digital papers",
       "image": "assets/categories/patterns.jpg",
-      "product_count": 9
+      "product_count": 10
     },
     {
       "slug": "mockups",
@@ -8484,6 +8484,135 @@
         "assets/previews/valentines-kids-storybook/preview-1.jpg",
         "assets/previews/valentines-kids-storybook/preview-2.jpg",
         "assets/previews/valentines-kids-storybook/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "easter-digital-papers",
+      "name": "Easter Digital Papers — 24 Seamless Patterns",
+      "category": "patterns",
+      "category_label": "Patterns & Backgrounds",
+      "price": 5,
+      "image": "assets/easter-digital-papers-cover.png",
+      "file": "ZIP with 24 patterns as JPG + PNG (48 files, 3600 x 3600 px, 300 DPI) + contact-sheet PDF + README",
+      "payhip_key": "szbmE",
+      "buy_type": "embed",
+      "description": "Brighten your Easter and spring projects with 24 original seamless digital papers in soft spring pastels. The pack covers six families in four colourways each: a decorated eggs lattice with stripes, dots, zigzags and hearts; cute bunnies with carrots and eggs; tulips, daffodils and spring blossoms; carrots in a diamond lattice; cheerful chicks with eggs and stars; and spring vines with leaves and blossoms. Every pattern comes as a JPG and a PNG at 3600 by 3600 pixels and 300 DPI, so each one prints at 12 by 12 inches and tiles side by side in Canva, Photoshop, Procreate or Cricut Design Space with no visible join. The four colourways are pastel pink and cream, mint and cream, sky blue and cream, and lavender and cream. The artwork is flat vector-style art drawn in code, motifs only with no people, no religious text and no wording, and no year is printed anywhere, so the pack works every Easter and spring. Use them for cards, gift wrap, party printables, scrapbooking, sublimation, fabric and wallpaper mock-ups, and digital backgrounds. Download instantly and start creating. Please note: the artwork is flat vector-style art drawn in code, not hand-drawn or photographic. Motifs repeat across designs with different colours and layouts. The bunny, chick and vine families are deliberately airy scattered-motif papers, not dense fills. The PNGs have solid backgrounds, not transparent ones.",
+      "short": "24 Easter digital papers with seamless patterns: decorated eggs, bunnies, tulips, carrots, chicks and spring vines in pastel pink, mint, sky blue and lavender.",
+      "seo_title": "Easter Digital Papers: 24 Seamless Patterns",
+      "meta": "24 Easter digital papers with seamless patterns: decorated eggs, bunnies, tulips, carrots, chicks and spring vines in pastel pink, mint, sky blue and lavender.",
+      "keywords": [
+        "easter digital paper",
+        "easter seamless pattern",
+        "easter pattern bundle",
+        "spring digital paper",
+        "easter bunny pattern",
+        "easter egg pattern",
+        "pastel easter paper",
+        "spring seamless pattern",
+        "easter scrapbook paper",
+        "cute easter pattern",
+        "spring floral pattern",
+        "easter printable paper"
+      ],
+      "included": [
+        "24 patterns as JPG + PNG (48 files, 3600 x 3600 px, 300 DPI, solid backgrounds)",
+        "Contact-sheet PDF",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/easter-digital-papers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/easter-digital-papers/preview-1.jpg",
+        "assets/previews/easter-digital-papers/preview-2.jpg",
+        "assets/previews/easter-digital-papers/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "eid-al-adha-stickers",
+      "name": "Eid al-Adha Stickers — 200 Stickers",
+      "category": "stickers",
+      "category_label": "Stickers",
+      "price": 5,
+      "image": "assets/eid-al-adha-stickers-cover.png",
+      "file": "ZIP with 200 PNGs (transparent background, 1200 x 1200 px) + 10-page printable sheets PDF + README",
+      "payhip_key": "PCYlp",
+      "buy_type": "embed",
+      "description": "Celebrate Eid al-Adha with 200 original digital stickers made for planners, journals, cards, party printables and scrapbooking. Every sticker is a 1200 by 1200 pixel PNG with a transparent background, so it layers cleanly over any colour or photo in GoodNotes, Notability, Canva, Procreate or your favourite planner app. The pack covers ten festive subjects with twenty designs each: cute lamb faces and standing lambs, crescent moons with stars, colourful lanterns, mosque domes with minarets and pointed arch frames, bowls of dates and steaming teapots with cups, gift boxes with bows, camels with saddle blankets, star and crescent ornaments and henna-style paisley, plus balloon bunches and cupcakes with star toppers. The art is flat vector style in warm gold, teal, emerald, coral and purple with bold outlines. No words and no year are printed on any sticker, and there are no people, no religious text, no Arabic calligraphy and no slaughter imagery, so the set works every Eid al-Adha. A ten-page printable sheets PDF is included, with twenty stickers per US Letter sheet and dashed cut guides for print-and-cut on sticker paper. Download instantly and start decorating. Please note: the stickers are programmatic flat vector-style art, not hand-drawn and not photographs. The printable sheets embed 400 px thumbnails (about 260 DPI), not the full 1200 px PNGs. No physical print test or GoodNotes import test was done.",
+      "short": "200 Eid al-Adha digital stickers: lambs, crescent moons, lanterns, mosques, bowls of dates, teapots, gifts, camels, ornaments and cupcakes. Transparent PNGs.",
+      "seo_title": "Eid al-Adha Stickers – 200 Digital Stickers",
+      "meta": "200 Eid al-Adha digital stickers: lambs, crescent moons, lanterns, mosques, bowls of dates, teapots, gifts, camels, ornaments and cupcakes. Transparent PNGs.",
+      "keywords": [
+        "eid al-adha stickers",
+        "eid stickers",
+        "eid al-adha digital stickers",
+        "lamb stickers",
+        "islamic stickers",
+        "eid stickers printable",
+        "eid al-adha clipart",
+        "crescent moon stickers",
+        "lantern stickers",
+        "mosque stickers",
+        "eid stickers for kids",
+        "digital stickers png"
+      ],
+      "included": [
+        "200 PNGs (transparent background, 1200 x 1200 px, RGBA)",
+        "10-page printable sheets PDF (US Letter)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/eid-al-adha-stickers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/eid-al-adha-stickers/preview-1.jpg",
+        "assets/previews/eid-al-adha-stickers/preview-2.jpg",
+        "assets/previews/eid-al-adha-stickers/preview-3.jpg"
+      ],
+      "badge": null
+    },
+    {
+      "slug": "mothers-day-stickers",
+      "name": "Mother's Day Stickers — 200 Stickers",
+      "category": "stickers",
+      "category_label": "Stickers",
+      "price": 5,
+      "image": "assets/mothers-day-stickers-cover.png",
+      "file": "ZIP with 200 PNGs (transparent background, 1200 x 1200 px) + 10-page printable sheets PDF + README",
+      "payhip_key": "A9KWY",
+      "buy_type": "embed",
+      "description": "Make Mother's Day cards, gifts and planner pages with 200 original digital stickers in a soft rose pink, blush, lavender, peach, sage and gold palette. Every sticker is a 1200 by 1200 pixel transparent PNG, so it layers cleanly over any colour or photo in GoodNotes, Notability, Canva, Procreate or Cricut Design Space. The ten sets of twenty cover roses, tulips, hearts with crowns, wings and flowers, bouquets and vases, a tea party with teapots, teacups, cake slices and macarons, garden friends with butterflies, bees, ladybugs and sunflowers, lettering that says Mom, Best Mom, Love You Mom, Happy Mother's Day and Thank You Mom, gifts and jewellery with perfume, necklaces, rings, handbags and gift boxes, breakfast in bed with trays, coffee, croissants and vases of flowers, and frames, greeting cards and balloons. The art is flat vector-style digital illustration made programmatically, not hand-drawn and not photographs, and only the lettering set has words on the stickers. No year is printed anywhere, so the pack works every Mother's Day, and there are no images of people. A ten-page printable US Letter sheet set with dashed cut guides is included for print-and-cut. Download instantly and start decorating. Please note: the lettering is DejaVu Sans Bold glyph shapes, not hand lettering, and appears in one set only. The printable sheets embed 400 px thumbnails (about 260 DPI), not the full 1200 px PNGs. No physical print test or GoodNotes import test was done.",
+      "short": "200 Mother's Day digital stickers: roses, tulips, hearts, bouquets, tea party, garden friends, lettering, gifts, breakfast in bed and frames. Transparent PNGs.",
+      "seo_title": "Mother's Day Stickers – 200 Digital Stickers",
+      "meta": "200 Mother's Day digital stickers: roses, tulips, hearts, bouquets, tea party, garden friends, lettering, gifts, breakfast in bed and frames. Transparent PNGs.",
+      "keywords": [
+        "mothers day stickers",
+        "mothers day digital stickers",
+        "mothers day stickers png",
+        "happy mothers day stickers",
+        "mom stickers",
+        "best mom stickers",
+        "mothers day planner stickers",
+        "mothers day clipart",
+        "mothers day stickers printable",
+        "mothers day stickers for goodnotes",
+        "mom stickers digital",
+        "mothers day gifts stickers"
+      ],
+      "included": [
+        "200 PNGs (transparent background, 1200 x 1200 px, RGBA)",
+        "10-page printable sheets PDF (US Letter)",
+        "README.txt"
+      ],
+      "gallery": [
+        "assets/mothers-day-stickers-cover.png"
+      ],
+      "previews": [
+        "assets/previews/mothers-day-stickers/preview-1.jpg",
+        "assets/previews/mothers-day-stickers/preview-2.jpg",
+        "assets/previews/mothers-day-stickers/preview-3.jpg"
       ],
       "badge": null
     }

@@ -11,7 +11,7 @@
 
 <script>
   function loadCatalogue(cb) {
-    fetch("__PREFIX__products.json").then(function (r) { return r.json(); })
+    fetch("products.json").then(function (r) { return r.json(); })
       .then(function (data) { cb(data.products || []); })
       .catch(function () { cb([]); });
   }
